@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>家庭教育 · 资源图书馆</title>
+  <meta name="description" content="一个以圣经视角为本的家庭教育资料库，汇集儿童教育、青少年教养、父母角色与信仰恩典类书籍、课程与讲座。" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- 导航 -->
+  <nav class="nav">
+    <div class="wrap">
+      <div class="brand">
+        <span class="logo">❤</span>
+        <span>家庭教育</span>
+      </div>
+      <div class="nav-links">
+        <a href="#home">首页</a>
+        <a href="#books">书库</a>
+        <a href="#courses">课程</a>
+        <a href="#lectures">讲座</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 首页 / Hero -->
+  <header class="hero" id="home">
+    <div class="wrap">
+      <h1>以<span class="accent">真理</span>与<span class="accent">恩典</span><br />建造下一代</h1>
+      <p>这里汇集了 41 本家庭教育好书、3 套系统课程与 1 场主题讲座，按儿童、青少年、父母角色与信仰恩典分类整理，助你在家建立以圣经为本的教养生活。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#books">📖 浏览书库</a>
+        <a class="btn btn-ghost" href="#lectures">▶ 观看讲座</a>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="num" id="stat-books">0</div><div class="label">本精选好书</div></div>
+        <div class="stat"><div class="num" id="stat-courses">0</div><div class="label">套系统课程</div></div>
+        <div class="stat"><div class="num" id="stat-lectures">0</div><div class="label">场主题讲座</div></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 书库 -->
+  <section class="block" id="books">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>书籍图书馆</h2>
+        <div class="sub">按主题筛选，或直接搜索书名、作者与关键词。</div>
+        <div class="bar"></div>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips"></div>
+        <label class="search">
+          <span class="ico">🔍</span>
+          <input id="search" type="text" placeholder="搜索书名 / 作者 / 关键词" />
+        </label>
+      </div>
+
+      <div class="book-grid" id="book-grid"></div>
+    </div>
+  </section>
+
+  <!-- 课程 -->
+  <section class="block" id="courses" style="background:var(--bg-soft)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>系统课程</h2>
+        <div class="sub">可下载的亲子教育课程讲义，含带领者手册，适合家庭或小组共学。</div>
+        <div class="bar"></div>
+      </div>
+      <div class="course-grid" id="course-grid"></div>
+    </div>
+  </section>
+
+  <!-- 讲座 -->
+  <section class="block" id="lectures">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>主题讲座</h2>
+        <div class="sub">在线观看或下载收藏。</div>
+        <div class="bar"></div>
+      </div>
+      <div id="lecture-box"></div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="wrap">
+      <div>
+        <div style="font-weight:800;font-size:1.1rem">家庭教育 · 资源图书馆</div>
+        <div class="muted" style="margin-top:6px">以圣经视角陪伴每一个家庭</div>
+      </div>
+      <div class="muted">本地资料库 · 所有资源版权归原作者与出版方所有</div>
+    </div>
+  </footer>
+
+  <!-- 书籍介绍弹窗 -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close aria-label="关闭">×</button>
+      <div class="modal-cover" id="modal-cover"></div>
+      <div class="modal-body">
+        <span class="modal-cat" id="modal-cat"></span>
+        <h3 id="modal-title"></h3>
+        <div class="modal-author" id="modal-author"></div>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-actions">
+          <button class="btn-read" id="modal-read">📖 阅读</button>
+          <a class="btn-download" id="modal-download" target="_blank" rel="noopener">⬇ 下载</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 站内阅读器 -->
+  <div class="reader" id="reader" hidden>
+    <div class="reader-bar">
+      <span id="reader-title"></span>
+      <button id="reader-close">✕ 关闭</button>
+    </div>
+    <iframe id="reader-frame" title="阅读器"></iframe>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

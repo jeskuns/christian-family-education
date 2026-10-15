@@ -1,0 +1,45 @@
+# 大视频不入库（用户要求）
+*.mp4
+*.webm
+*.mov
+*.avi
+*.mkv
+*.flv
+*.wmv
+*.m4v
+*.ts
+
+# Cloudflare Pages 单文件硬上限 20MB，以下超大 PDF 既不出库也不部署
+# （否则 wrangler pages deploy 会因单文件超限直接中止整个部署）
+books/006 《做儿女心管家》上册.pdf
+books/007 《做儿女心管家》下册.pdf
+books/025 《读懂青春期孩子的心》.pdf
+books/026 《倾听家暴少年心》.pdf
+books/027 《如何说少年才会听》.pdf
+books/029 《教养青少年的十大错误》第二版.pdf
+books/030 《玩出品格力》.pdf
+books/032 《伴青少年度过挣扎期》.pdf
+books/036 《让青少年到我这里来》.pdf
+books/037 《问出好问题》.pdf
+books/040 《青少年的压力我懂》.pdf
+books/042 《以家庭为本的青少年事工》马可▪德夫里斯.pdf
+courses/青春的契机/青春的契机56009kb.pdf
+
+# 依赖
+node_modules/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 日志
+*.log
+
+# 本地密钥
+.env
+.env.*
+*.pem
+*.key
