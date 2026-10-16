@@ -6,7 +6,8 @@
   const chipsBox = document.getElementById("chips");
   const searchInput = document.getElementById("search");
   const courseBox = document.getElementById("course-grid");
-  const lectureBox = document.getElementById("lecture-box");
+  const topicGrid = document.getElementById("topic-grid");
+  const topicLectures = document.getElementById("topic-lectures");
   const methodGrid = document.getElementById("method-grid");
   const faithGrid = document.getElementById("faith-grid");
   const churchGrid = document.getElementById("church-grid");
@@ -26,6 +27,7 @@
 
   // ---- 分类筛选条 ----
   function renderChips() {
+    if (!chipsBox) return;
     const items = [{ key: "all", name: "全部", icon: "📚" }].concat(
       Object.keys(CATEGORIES).map((k) => ({
         key: k, name: CATEGORIES[k].name, icon: CATEGORIES[k].icon,
@@ -48,6 +50,7 @@
 
   // ---- 书籍卡片（直接链接到文件） ----
   function renderBooks() {
+    if (!bookGrid) return;
     const kw = keyword.trim().toLowerCase();
     const list = BOOKS.filter((b) => {
       const okCat = activeCat === "all" || b.category === activeCat;
@@ -101,6 +104,7 @@
 
   // ---- 课程 ----
   function renderCourses() {
+    if (!courseBox) return;
     courseBox.innerHTML = COURSES.map((co) => {
       const files = co.files
         .map(
@@ -123,19 +127,54 @@
     }).join("");
   }
 
-  // ---- 讲座 ----
-  function renderLectures() {
-    lectureBox.innerHTML = LECTURES.map(
-      (le) => `
-      <div class="lecture-card">
-        <video controls preload="metadata" src="${link(le.file)}"></video>
-        <div class="lecture-meta">
-          <h3>${esc(le.title)}</h3>
-          <p>${esc(le.desc)}</p>
-          <div class="local-note">视频文件超过 20MB，线上未部署；翻页课件可正常查看，完整视频请从本地资料库播放。</div>
+  // ---- 主题讲座：主题卡片 ----
+  function renderTopics() {
+    if (!topicGrid || !window.TOPICS) return;
+    topicGrid.innerHTML = window.TOPICS.map(
+      (t) => `
+      <a class="topic-card" href="${encodeURI(t.page)}">
+        <div class="topic-cover" style="background-image:url('${esc(t.cover)}')">
+          <span class="topic-icon">${esc(t.icon)}</span>
         </div>
-      </div>`
+        <div class="topic-body">
+          <h3>${esc(t.title)}</h3>
+          <p>${esc(t.desc)}</p>
+          <span class="topic-go">进入主题 →</span>
+        </div>
+      </a>`
     ).join("");
+  }
+
+  // ---- 主题内讲座列表（用于 topics/*.html） ----
+  function lectureCard(le) {
+    const speaker = le.speaker ? `<span class="lec-speaker">主讲：${esc(le.speaker)}</span>` : "";
+    const source = le.source ? `<span class="lec-source">${esc(le.source)}</span>` : "";
+    let media;
+    if (le.file && !le.localOnly) {
+      media = `<video controls preload="metadata" src="${link(le.file)}"></video>`;
+    } else if (le.file && le.localOnly) {
+      media = `<video controls preload="metadata" src="${link(le.file)}"></video>
+        <div class="local-note">视频文件较大，线上未部署；本地资料库可正常播放，或见下方来源标注在各平台观看。</div>`;
+    } else {
+      media = `<div class="lec-pending"><span class="emo">🎬</span><div class="t">视频待补充</div>
+        <div class="muted">${esc(le.source || "可于对应平台或本地资料库观看")}</div></div>`;
+    }
+    return `<div class="lecture-card">
+      ${media}
+      <div class="lecture-meta">
+        <h3>${esc(le.title)}</h3>
+        <p>${esc(le.desc)}</p>
+        <div class="lec-tags">${speaker}${source}</div>
+      </div>
+    </div>`;
+  }
+  function renderTopicLectures() {
+    if (!topicLectures || !window.LECTURES) return;
+    const tid = topicLectures.dataset.topic;
+    const list = window.LECTURES.filter((l) => l.topic === tid);
+    topicLectures.innerHTML = list.length
+      ? list.map(lectureCard).join("")
+      : `<div class="empty">该主题内容整理中，敬请期待。</div>`;
   }
 
   // ---- 教育方法 / 信仰根基 ----
@@ -159,7 +198,8 @@
   renderChips();
   renderBooks();
   renderCourses();
-  renderLectures();
+  renderTopics();
+  renderTopicLectures();
   renderMethods();
 
   const statBooks = document.getElementById("stat-books");
@@ -168,7 +208,7 @@
   const statMethods = document.getElementById("stat-methods");
   if (statBooks) statBooks.textContent = BOOKS.length;
   if (statCourses) statCourses.textContent = COURSES.length;
-  if (statLectures) statLectures.textContent = LECTURES.length;
+  if (statLectures) statLectures.textContent = (window.TOPICS ? window.TOPICS.length : 0);
   if (statMethods) {
     const total = (window.METHODS ? window.METHODS.length : 0) +
                   (window.CHURCH_EDU ? window.CHURCH_EDU.length : 0);

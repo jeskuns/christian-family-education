@@ -4,37 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>家庭教育 · 资源图书馆</title>
-  <meta name="description" content="一个以圣经视角为本的家庭教育资料库，汇集儿童教育、青少年教养、父母角色与信仰恩典类书籍、课程与讲座，并梳理世界与基督教世界的主要教育理念。" />
+  <meta name="description" content="以圣经视角为本的家庭教育资源库：教育方法、书库、系统课程与主题讲座。" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <!-- 导航 -->
-  <nav class="nav">
-    <div class="wrap">
-      <div class="brand">
-        <span class="logo">❤</span>
-        <span>家庭教育</span>
-      </div>
-      <div class="nav-links">
-        <a href="#home">首页</a>
-        <a href="#methods">教育方法</a>
-        <a href="#faith">信仰根基</a>
-        <a href="#books">书库</a>
-        <a href="#courses">课程</a>
-        <a href="#lectures">讲座</a>
-      </div>
-    </div>
-  </nav>
+  <div id="nav-root" data-page="index"></div>
 
-  <!-- 首页 / Hero -->
-  <header class="hero" id="home">
+  <header class="hero">
     <div class="wrap">
       <h1>以<span class="accent">真理</span>与<span class="accent">恩典</span><br />建造下一代</h1>
-      <p>这里汇集了 41 本家庭教育好书、3 套系统课程与 1 场主题讲座，按儿童、青少年、父母角色与信仰恩典分类整理；并梳理了世界与基督教世界两千年的主要教育理念与方法，助你在家建立以圣经为本的教养生活。</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="#methods">🧭 看教育方法</a>
-        <a class="btn btn-ghost" href="#books">📖 浏览书库</a>
-      </div>
+      <p>一个以圣经视角为本的家庭教育资源库。我们汇集精选好书、系统课程与主题讲座，并梳理世界与基督教世界两千年的主要教育理念，助你在家建立以圣经为本的教养生活。</p>
 
       <div class="hero-strip">
         <img src="assets/img/montessori.jpg" alt="蒙台梭利教育" loading="lazy">
@@ -47,99 +26,46 @@
       <div class="stats">
         <div class="stat"><div class="num" id="stat-books">0</div><div class="label">本精选好书</div></div>
         <div class="stat"><div class="num" id="stat-courses">0</div><div class="label">套系统课程</div></div>
-        <div class="stat"><div class="num" id="stat-lectures">0</div><div class="label">场主题讲座</div></div>
+        <div class="stat"><div class="num" id="stat-lectures">0</div><div class="label">个讲座主题</div></div>
         <div class="stat"><div class="num" id="stat-methods">0</div><div class="label">种教育方法</div></div>
       </div>
     </div>
   </header>
 
-  <!-- 教育理念与方法 -->
-  <section class="block" id="methods">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>世界主要教育理念与方法</h2>
-        <div class="sub">从苏格拉底、孔子到今天，人类对「如何教、如何学」给出了十二种深刻答案。它们彼此竞争，也彼此补充——理解它们，才能为孩子选择真正合适的路。</div>
-        <div class="bar"></div>
-      </div>
-      <div class="m-grid" id="method-grid"></div>
+  <main class="wrap entry-wrap">
+    <div class="section-head center">
+      <h2>从这里开始</h2>
+      <div class="sub">四个入口，覆盖「理念—阅读—学习—听讲」的完整路径。</div>
+      <div class="bar"></div>
     </div>
-  </section>
-
-  <!-- 基督教教育的根基 -->
-  <section class="block faith-block" id="faith">
-    <div class="wrap">
-      <div class="section-head light">
-        <h2>基督教世界的教育根基</h2>
-        <div class="sub">基督教教育立在两块基石上：一是圣经对「如何教养下一代」的亲自教导，二是两千年教会历史中发展出的教育方法与书籍。</div>
-        <div class="bar"></div>
-      </div>
-
-      <div class="subpart">
-        <div class="subpart-head">
-          <span class="dot"></span>
-          <h3>一、圣经的教导</h3>
-          <span class="subpart-sub">神亲自吩咐的教养之道</span>
-        </div>
-        <div class="f-grid" id="faith-grid"></div>
-      </div>
-
-      <div class="subpart">
-        <div class="subpart-head">
-          <span class="dot gold"></span>
-          <h3>二、教会历史中的教育方法与书籍</h3>
-          <span class="subpart-sub">两千年教会实践的积淀</span>
-        </div>
-        <div class="m-grid" id="church-grid"></div>
-      </div>
+    <div class="entry-grid">
+      <a class="entry" href="methods.html">
+        <span class="entry-icon">🧭</span>
+        <h3>教育方法</h3>
+        <p>世界十二种教育理念，与基督教教育的两块基石：圣经的教导、教会历史中的教育方法与书籍。</p>
+        <span class="entry-go">查看方法 →</span>
+      </a>
+      <a class="entry" href="books.html">
+        <span class="entry-icon">📖</span>
+        <h3>书库</h3>
+        <p>41 本家庭教育好书，按儿童、青少年、父母角色与信仰恩典分类，可在线阅读或下载。</p>
+        <span class="entry-go">浏览书库 →</span>
+      </a>
+      <a class="entry" href="courses.html">
+        <span class="entry-icon">🎓</span>
+        <h3>系统课程</h3>
+        <p>亲子教育儿童篇、青少年篇与《青春的契机》，每套配有图文导读与可下载讲义。</p>
+        <span class="entry-go">进入课程 →</span>
+      </a>
+      <a class="entry" href="lectures.html">
+        <span class="entry-icon">🎤</span>
+        <h3>主题讲座</h3>
+        <p>按主题组织的讲座与课程，如「AI 时代的家庭教育」「沈奕斐的家庭教育讲座」。</p>
+        <span class="entry-go">观看讲座 →</span>
+      </a>
     </div>
-  </section>
+  </main>
 
-  <!-- 书库 -->
-  <section class="block" id="books">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>书籍图书馆</h2>
-        <div class="sub">点击封面即可打开 / 下载对应书籍。按主题筛选，或直接搜索书名、作者与关键词。</div>
-        <div class="bar"></div>
-      </div>
-
-      <div class="toolbar">
-        <div class="chips" id="chips"></div>
-        <label class="search">
-          <span class="ico">🔍</span>
-          <input id="search" type="text" placeholder="搜索书名 / 作者 / 关键词" />
-        </label>
-      </div>
-
-      <div class="book-grid" id="book-grid"></div>
-    </div>
-  </section>
-
-  <!-- 课程 -->
-  <section class="block" id="courses" style="background:var(--bg-soft)">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>系统课程</h2>
-        <div class="sub">每套课程配有图文导读页，梳理课程大纲、核心概念与讨论作业；讲义与手册可下载，适合家庭或小组共学。</div>
-        <div class="bar"></div>
-      </div>
-      <div class="course-grid" id="course-grid"></div>
-    </div>
-  </section>
-
-  <!-- 讲座 -->
-  <section class="block" id="lectures">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>主题讲座</h2>
-        <div class="sub">在线观看或下载收藏。</div>
-        <div class="bar"></div>
-      </div>
-      <div id="lecture-box"></div>
-    </div>
-  </section>
-
-  <!-- 页脚 -->
   <footer class="footer">
     <div class="wrap">
       <div>
@@ -151,7 +77,7 @@
   </footer>
 
   <script src="assets/js/data.js"></script>
-  <script src="assets/js/methods.js"></script>
   <script src="assets/js/app.js"></script>
+  <script src="assets/js/nav.js"></script>
 </body>
 </html>
