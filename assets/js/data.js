@@ -98,13 +98,23 @@ const COURSES = [
 // 讲座清单（topic 对应下方 TOPICS 的主题；localOnly 表示视频未随仓库上线，本地/各平台可看）
 const LECTURES = [
   {
+    id: 9,
+    topic: "ai-family",
+    title: "AI 时代的家庭教育 · 翻页课件",
+    speaker: "沈奕斐",
+    source: "图文翻页课件 · 15 页",
+    desc: "按讲座字幕整理的 15 页翻页课件：AI 时代家庭教育的处境、沈奕斐完整讲座视频、内容总结与问题研讨，可逐页翻阅、全屏观看。",
+    page: "lectures/AI时代的家庭教育/AI时代的家庭教育-翻页课件.html",
+    localOnly: true,
+  },
+  {
     id: 1,
     topic: "ai-family",
     title: "AI 时代下的家庭教育",
     speaker: "",
     source: "本地讲座录像",
     desc: "探讨人工智能浪潮中，家庭如何守住教育的本质与亲子关系的温度；当知识获取越来越廉价，父母的角色正从「知识传递者」转向「价值与关系的陪伴者」。",
-    file: "lectures/AI时代下的家庭教育.mp4",
+    file: "lectures/AI时代的家庭教育/AI时代下的家庭教育.mp4",
     localOnly: true,
   },
   {

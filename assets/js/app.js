@@ -129,8 +129,8 @@
 
   // ---- 主题讲座：主题卡片 ----
   function renderTopics() {
-    if (!topicGrid || !window.TOPICS) return;
-    topicGrid.innerHTML = window.TOPICS.map(
+    if (!topicGrid || !TOPICS) return;
+    topicGrid.innerHTML = TOPICS.map(
       (t) => `
       <a class="topic-card" href="${encodeURI(t.page)}">
         <div class="topic-cover" style="background-image:url('${esc(t.cover)}')">
@@ -150,7 +150,13 @@
     const speaker = le.speaker ? `<span class="lec-speaker">主讲：${esc(le.speaker)}</span>` : "";
     const source = le.source ? `<span class="lec-source">${esc(le.source)}</span>` : "";
     let media;
-    if (le.file && !le.localOnly) {
+    if (le.page) {
+      media = `<a class="lec-page" href="${link(le.page)}" target="_blank" rel="noopener">
+        <span class="emo">📑</span>
+        <div class="t">翻页课件 · 点击查看</div>
+        <div class="muted">逐页翻阅的图文课件（新标签页打开）</div>
+      </a>`;
+    } else if (le.file && !le.localOnly) {
       media = `<video controls preload="metadata" src="${link(le.file)}"></video>`;
     } else if (le.file && le.localOnly) {
       media = `<video controls preload="metadata" src="${link(le.file)}"></video>
@@ -169,9 +175,9 @@
     </div>`;
   }
   function renderTopicLectures() {
-    if (!topicLectures || !window.LECTURES) return;
+    if (!topicLectures || !LECTURES) return;
     const tid = topicLectures.dataset.topic;
-    const list = window.LECTURES.filter((l) => l.topic === tid);
+    const list = LECTURES.filter((l) => l.topic === tid);
     topicLectures.innerHTML = list.length
       ? list.map(lectureCard).join("")
       : `<div class="empty">该主题内容整理中，敬请期待。</div>`;
@@ -208,7 +214,7 @@
   const statMethods = document.getElementById("stat-methods");
   if (statBooks) statBooks.textContent = BOOKS.length;
   if (statCourses) statCourses.textContent = COURSES.length;
-  if (statLectures) statLectures.textContent = (window.TOPICS ? window.TOPICS.length : 0);
+  if (statLectures) statLectures.textContent = (TOPICS ? TOPICS.length : 0);
   if (statMethods) {
     const total = (window.METHODS ? window.METHODS.length : 0) +
                   (window.CHURCH_EDU ? window.CHURCH_EDU.length : 0);
