@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>青春的契机 — 家庭教育资源库</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <style>
+    :root { --ac: #9b6cc4; --ac-soft: rgba(155,108,196,.13); }
+    .cp-hero { padding: 76px 0 56px; background:
+      radial-gradient(900px 380px at 88% -10%, rgba(155,108,196,.17), transparent),
+      radial-gradient(700px 320px at 4% 12%, rgba(63,127,176,.13), transparent); }
+    .cp-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--ac-soft); color: var(--ac);
+      font-weight: 800; font-size: .85rem; padding: 7px 16px; border-radius: 999px; margin-bottom: 18px; }
+    .cp-hero h1 { font-size: 2.7rem; margin: 0 0 10px; }
+    .cp-hero h1 em { font-style: normal; color: var(--ac); }
+    .cp-hero .sub { font-size: 1.2rem; color: var(--ink-soft); font-weight: 600; margin: 0 0 14px; }
+    .cp-hero .lede { max-width: 760px; color: var(--ink-soft); margin: 0 0 22px; }
+    .cp-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
+    .cp-meta span { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 7px 15px; font-size: .88rem; font-weight: 600; color: var(--ink-soft); }
+    .cp-cta { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-ac { background: var(--ac); color: #fff; box-shadow: var(--shadow); }
+    .cp-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: -30px 0 60px; }
+    .cp-stat { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; box-shadow: var(--shadow); }
+    .cp-stat .num { font-size: 2rem; font-weight: 800; color: var(--ac); }
+    .cp-stat .label { color: var(--ink-soft); font-weight: 600; font-size: .92rem; }
+    .cp-sec { padding: 64px 0; }
+    .cp-sec.alt { background: var(--bg-soft); }
+    .section-head h2 { font-size: 1.85rem; margin: 0 0 6px; }
+    .section-head .bar { width: 46px; height: 5px; border-radius: 4px; background: var(--ac); margin-bottom: 14px; }
+    .section-head .sub { color: var(--ink-soft); margin: 0 0 30px; }
+    .quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .quotes .q { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px; box-shadow: var(--shadow); }
+    .quotes .q .mark { font-size: 2rem; color: var(--ac); line-height: 1; }
+    .quotes .q p { font-size: 1.02rem; margin: 8px 0 12px; font-weight: 600; }
+    .quotes .q .who { color: var(--ink-soft); font-size: .82rem; }
+    .part { margin-bottom: 34px; }
+    .part-head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .part-head .tag { background: var(--ac); color: #fff; font-weight: 800; border-radius: 10px; padding: 8px 14px; font-size: .95rem; white-space: nowrap; }
+    .part-head h3 { margin: 0; font-size: 1.3rem; }
+    .part-head .rng { color: var(--ink-soft); font-size: .88rem; font-weight: 600; }
+    .chs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .ch { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); }
+    .ch .no { font-size: .8rem; font-weight: 800; color: var(--ac); letter-spacing: 1px; }
+    .ch h4 { margin: 6px 0 8px; font-size: 1.08rem; }
+    .ch p { color: var(--ink-soft); font-size: .9rem; margin: 0; }
+    .goals { display: grid; gap: 14px; }
+    .goal { display: flex; gap: 18px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; box-shadow: var(--shadow); }
+    .goal .gno { width: 46px; height: 46px; flex: 0 0 46px; border-radius: 14px; background: var(--ac-soft); color: var(--ac); display: grid; place-items: center; font-weight: 800; font-size: 1.2rem; }
+    .goal b { display: block; margin-bottom: 3px; }
+    .goal p { margin: 0; color: var(--ink-soft); font-size: .92rem; }
+    .goal .from { display: inline-block; margin-top: 6px; font-size: .78rem; color: var(--ac); font-weight: 700; background: var(--ac-soft); border-radius: 999px; padding: 3px 10px; }
+    .strats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .strat { background: var(--card); border: 1px solid var(--line); border-top: 5px solid var(--ac); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); }
+    .strat .ico { font-size: 1.8rem; }
+    .strat h3 { margin: 10px 0 10px; font-size: 1.15rem; }
+    .strat p, .strat li { color: var(--ink-soft); font-size: .92rem; margin: 0; }
+    .strat ul, .strat ol { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px; }
+    .strat .verse { margin-top: 14px; background: var(--ac-soft); border-radius: 10px; padding: 12px 14px; font-size: .86rem; color: var(--ink); }
+    .steps { counter-reset: st; display: grid; gap: 10px; margin-top: 12px; }
+    .steps .s { position: relative; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px 12px 50px; }
+    .steps .s::before { counter-increment: st; content: counter(st); position: absolute; left: 12px; top: 12px;
+      width: 26px; height: 26px; border-radius: 50%; background: var(--ac); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: .8rem; }
+    .steps .s b { display: block; font-size: .92rem; }
+    .steps .s p { font-size: .85rem; margin: 2px 0 0; }
+    .tips { counter-reset: tp; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .tip { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 16px 16px 58px; box-shadow: var(--shadow); font-size: .93rem; }
+    .tip::before { counter-increment: tp; content: counter(tp, decimal-leading-zero); position: absolute; left: 14px; top: 14px;
+      font-size: 1.05rem; font-weight: 800; color: var(--ac); opacity: .85; }
+    .tip b { display: block; }
+    .tip p { margin: 2px 0 0; color: var(--ink-soft); font-size: .86rem; }
+    .quote-block { background: var(--ac-soft); border-left: 5px solid var(--ac); border-radius: 12px; padding: 18px 24px; margin-top: 26px; font-size: 1.02rem; }
+    .quote-block .who { display: block; color: var(--ink-soft); font-size: .85rem; margin-top: 8px; }
+    .dl { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .dl a { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; font-weight: 600; transition: all .15s ease; }
+    .dl a:hover { border-color: var(--ac); color: var(--ac); transform: translateY(-2px); }
+    .dl .ext { font-size: .75rem; font-weight: 800; color: #fff; background: var(--ac); border-radius: 6px; padding: 3px 8px; }
+    @media (max-width: 900px) {
+      .cp-stats { grid-template-columns: repeat(2, 1fr); }
+      .quotes, .chs, .strats, .tips, .dl { grid-template-columns: 1fr; }
+      .cp-hero h1 { font-size: 2.1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="../index.html"><span class="logo">📖</span>家庭教育资源库</a>
+      <nav class="nav-links">
+        <a href="../index.html">首页</a>
+        <a href="course-children.html">儿童篇</a>
+        <a href="course-teens.html">青少年篇</a>
+        <a href="course-chance.html" style="color:var(--primary)">青春的契机</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="cp-hero">
+    <div class="wrap">
+      <span class="cp-badge">🎓 深度阅读 · 青春期属灵教养｜Age of Opportunity</span>
+      <h1>青春的<em>契机</em></h1>
+      <p class="sub">把青春期的"危机"变成生命的"转机" — 保罗·大卫·区普（Paul David Tripp）著 · 娄晓兰 译</p>
+      <p class="lede">
+        青春期常被称为"暴风期"、"叛逆期"，但这本书提出一个颠覆性的视角：
+        <b>青春期不是一场必须熬过的灾难，而是上帝设计的黄金契机</b>。
+        全书共<b>三部、十三章</b>，先重整父母自己的生活（第一部），
+        再帮助父母为青少年建造属灵的人生规划（第二部），
+        最后给出可以落地的应对策略（第三部）。这是一本值得反复重读的青春期父母指南。
+      </p>
+      <div class="cp-meta">
+        <span>📚 三部 · 十三章</span>
+        <span>🎯 五个辅导青少年的基本目标</span>
+        <span>🛠️ 三大策略 · 十三个小点子</span>
+        <span>✍️ 保罗·大卫·区普（Paul David Tripp）</span>
+        <span>🌏 资深亲子教育与辅导专家</span>
+      </div>
+      <div class="cp-cta">
+        <a class="btn btn-ac" href="#structure">浏览全书结构 ↓</a>
+        <a class="btn btn-ghost" href="青春的契机/青春的契机56009kb.pdf" target="_blank" rel="noopener">阅读全书 PDF</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="cp-stats">
+      <div class="cp-stat"><div class="num">3</div><div class="label">部曲 · 层层递进</div></div>
+      <div class="cp-stat"><div class="num">13</div><div class="label">章完整框架</div></div>
+      <div class="cp-stat"><div class="num">5</div><div class="label">个辅导基本目标</div></div>
+      <div class="cp-stat"><div class="num">13</div><div class="label">个成功的小点子</div></div>
+    </div>
+  </div>
+
+  <section class="cp-sec" id="quotes">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>为什么值得一读</h2>
+        <p class="sub">摘自林慈信牧师序。</p>
+      </div>
+      <div class="quotes">
+        <div class="q"><div class="mark">"</div>
+          <p>孩子生命中最重要的一种关系，并非是孩子与你之间的关系，而是孩子与上帝之间的关系。</p>
+          <div class="who">—— 提醒父母：你是陪伴者，不是终点</div>
+        </div>
+        <div class="q"><div class="mark">"</div>
+          <p>接纳，可以带来改变的契机。</p>
+          <div class="who">—— 被接纳的孩子，才敢于面对真实的自己</div>
+        </div>
+        <div class="q"><div class="mark">"</div>
+          <p>把孩子生活中的每个小故事，都放在上帝的大故事里吧！</p>
+          <div class="who">—— 用永恒的眼光看待今天的冲突</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cp-sec alt" id="structure">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>全书结构：三部十三章</h2>
+        <p class="sub">从重整父母自己，到建造孩子的属灵规划，再到落地的策略。</p>
+      </div>
+
+      <div class="part">
+        <div class="part-head">
+          <span class="tag">第一部</span>
+          <h3>生活的重整</h3>
+          <span class="rng">第 1–5 章 · 先从父母自己开始</span>
+        </div>
+        <div class="chs">
+          <div class="ch"><div class="no">CHAPTER 01</div><h4>危机与转机</h4><p>青春期不是要"熬过去"的灾难期，而是上帝设计的黄金契机。这是心灵的争战，不是荷尔蒙之战——父母要先省察自己，带着盼望进入这场"危机"。</p></div>
+          <div class="ch"><div class="no">CHAPTER 02</div><h4>心中的偶像</h4><p>一切行为都是心的流露。父母也有偶像：舒适安逸、受人景仰、知恩图报、功成名就。"孩子并不是属于我们的私人财产，他们的诞生是为了要荣耀上帝。"</p></div>
+          <div class="ch"><div class="no">CHAPTER 03</div><h4>家庭的意义</h4><p>家是上帝设立的属灵群体，不是社会的竞技场。家庭存在的目的与上帝的荣耀相连，父母是上帝放在孩子生命中的使者。</p></div>
+          <div class="ch"><div class="no">CHAPTER 04</div><h4>家庭的功能</h4><p>父母是上帝手中的器皿：教导、鼓励、纠正、代祷。父母不是法官、不是狱卒，而是上帝放在孩子身边随时的帮助。</p></div>
+          <div class="ch"><div class="no">CHAPTER 05</div><h4>亲子的沟通</h4><p>沟通的目的是进入孩子的内心世界：学习倾听、了解、接纳，而不是急于给答案、贴标签、发表长篇大论。</p></div>
+        </div>
+      </div>
+
+      <div class="part">
+        <div class="part-head">
+          <span class="tag">第二部</span>
+          <h3>建造属灵的人生规划</h3>
+          <span class="rng">第 6–11 章 · 五个辅导青少年的基本目标</span>
+        </div>
+        <div class="chs">
+          <div class="ch"><div class="no">CHAPTER 06</div><h4>目标、荣耀、恩典</h4><p>先立目标、再谈方法：父母必须清楚要把孩子带到哪里去，然后倚靠恩典而行。接下来的五章，每章展开一个辅导目标。</p></div>
+          <div class="ch"><div class="no">CHAPTER 07</div><h4>属灵的争战</h4><p>目标一：看见孩子生命中真实的属灵争战，做"牧者般的父母"，而不是只盯着行为的"警察父母"。</p></div>
+          <div class="ch"><div class="no">CHAPTER 08</div><h4>委身与智慧</h4><p>目标二：培养青少年对是非分明的事件有委身，对灰色地带的事件有属天的智慧。</p></div>
+          <div class="ch"><div class="no">CHAPTER 09</div><h4>面对生活</h4><p>目标三：辅导孩子以救赎的新生命来响应文化冲击——不从众、不逃避，用新的眼光面对流行文化。</p></div>
+          <div class="ch"><div class="no">CHAPTER 10</div><h4>定睛仰望</h4><p>目标四：帮助孩子过敬畏上帝、定睛仰望耶稣的感恩生活，把荣耀上帝作为人生的最高目标。</p></div>
+          <div class="ch"><div class="no">CHAPTER 11</div><h4>孩子离家时的应对策略</h4><p>目标五：装备好预备离家独立的孩子——教养的终点，是得体地"放手"。</p></div>
+        </div>
+      </div>
+
+      <div class="part">
+        <div class="part-head">
+          <span class="tag">第三部</span>
+          <h3>父母的应对策略</h3>
+          <span class="rng">第 12–13 章 · 可以落地的方法</span>
+        </div>
+        <div class="chs">
+          <div class="ch"><div class="no">CHAPTER 12</div><h4>三个妙策良方</h4><p>规划辅导、经常的沟通、带领悔改认罪——三个可操作的基本策略，把前面的目标变成日常的实践。</p></div>
+          <div class="ch"><div class="no">CHAPTER 13</div><h4>成功的小点子</h4><p>13 个改善亲子关系的小诀窍：从"绝不要放弃"到"集中服事的焦点"，每一条都可以从今天开始。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cp-sec" id="goals">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>辅导青少年的五个基本目标</h2>
+        <p class="sub">第二部的核心框架（第 7–11 章，每章一个目标）。</p>
+      </div>
+      <div class="goals">
+        <div class="goal"><div class="gno">一</div><div><b>看见孩子生命中真实的属灵争战</b><p>青少年最大的战场不在行为，而在内心。父母要学习分辨表面行为背后的内心争战，成为牧者般的父母。</p><span class="from">第 7 章 · 属灵的争战</span></div></div>
+        <div class="goal"><div class="gno">二</div><div><b>培养委身与属天的智慧</b><p>对是非分明的事件，有站得住的委身；对灰色地带的事件，有寻求上帝的智慧——而不是把两种情况混为一谈。</p><span class="from">第 8 章 · 委身与智慧</span></div></div>
+        <div class="goal"><div class="gno">三</div><div><b>以救赎的新生命响应文化冲击</b><p>帮助孩子在流行文化、同伴压力面前，不是被动隔绝，也不是随波逐流，而是带着救赎的新生命去面对和选择。</p><span class="from">第 9 章 · 面对生活</span></div></div>
+        <div class="goal"><div class="gno">四</div><div><b>过敬畏上帝、定睛仰望耶稣的生活</b><p>把荣耀上帝作为人生的最高目标：在学业、友情、娱乐、未来规划中，学习敬畏上帝、凡事感恩。</p><span class="from">第 10 章 · 定睛仰望</span></div></div>
+        <div class="goal"><div class="gno">五</div><div><b>装备好预备离家独立的孩子</b><p>教养的终点是得体地放手：趁孩子还在家中，把信仰、品格与智慧装备好，让他们离开后依然站得稳。</p><span class="from">第 11 章 · 孩子离家时的应对策略</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cp-sec alt" id="strategies">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>三个妙策良方</h2>
+        <p class="sub">第 12 章：把目标变成日常实践的三个基本策略。</p>
+      </div>
+      <div class="strats">
+        <div class="strat">
+          <div class="ico">🗺️</div>
+          <h3>策略一 · 规划辅导</h3>
+          <p>父母先规划、再行动。规划辅导有三个目标：</p>
+          <ul>
+            <li>培养出<b>有智慧、会行善</b>的青少年</li>
+            <li>帮助孩子在日常生活中具备<b>正确的自我认知</b></li>
+            <li>帮助孩子能<b>认识并恨恶自己的罪</b>，实际活出敬虔的属灵生命</li>
+          </ul>
+        </div>
+        <div class="strat">
+          <div class="ico">💬</div>
+          <h3>策略二 · 经常的沟通</h3>
+          <p>辅导不是一年一次的"重要谈话"，而是天天进行的日常沟通——在饭桌上、在车上、在散步时，抓住每个可教导的时刻。</p>
+          <div class="verse">"总要趁着还有今日，天天彼此相劝，免得你们中间有人被罪迷惑，心里就刚硬了。"—— 希伯来书 3:13</div>
+        </div>
+        <div class="strat">
+          <div class="ico">❤️‍🩹</div>
+          <h3>策略三 · 带领悔改认罪</h3>
+          <p>当孩子犯错时，带领他经历悔改与更新的完整过程：</p>
+          <div class="steps">
+            <div class="s"><b>替孩子设想</b><p>先了解情况：发生了什么？他怎么想、感觉如何？他怎么回应？为什么？结果如何？</p></div>
+            <div class="s"><b>认罪</b><p>不代替孩子认罪——认罪必须是孩子自己的，发自内心</p></div>
+            <div class="s"><b>委身的承诺</b><p>在上帝和相关的人面前，作出具体的承诺</p></div>
+            <div class="s"><b>改变和更新</b><p>在日后的生活中真实看得出来</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cp-sec" id="tips">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>成功的小点子</h2>
+        <p class="sub">第 13 章：改善亲子关系的十三个小诀窍，每一条都可以从今天开始。</p>
+      </div>
+      <div class="tips">
+        <div class="tip"><b>绝不要放弃</b><p>永远也不会太迟。上帝能在你现在的起点重新开始。</p></div>
+        <div class="tip"><b>保持冷静</b><p>听清楚、问足够的问题；不过度情绪化，不过分个人化。</p></div>
+        <div class="tip"><b>保持沟通开放与自在</b><p>让"随时可以谈"成为家里最自然的气氛。</p></div>
+        <div class="tip"><b>用真理解释日常事件</b><p>详细解说圣经真理如何引导孩子所遇到的每一件事。</p></div>
+        <div class="tip"><b>坦诚显露自己的挣扎</b><p>让孩子看见父母也是蒙恩的罪人，愿意一同成长。</p></div>
+        <div class="tip"><b>让耶稣基督成为中心</b><p>孩子生命和家庭的中心，是基督和祂的工作。</p></div>
+        <div class="tip"><b>不要对孩子的罪大惊小怪</b><p>我们也是罪人——理解挣扎，恨恶的是罪本身。</p></div>
+        <div class="tip"><b>认清孩子耳边的声音</b><p>同伴、媒体、潮流都在对孩子说话——你要先听清它们说什么。</p></div>
+        <div class="tip"><b>预备迎接试探</b><p>不是"但愿不会发生"，而是"当它发生时，我们已经有预备"。</p></div>
+        <div class="tip"><b>培养可信任的品格</b><p>从小事开始操练守信，信任是自由的通行证。</p></div>
+        <div class="tip"><b>善于聆听与观察</b><p>看得比说得更多：情绪、朋友、作息的变化都值得留意。</p></div>
+        <div class="tip"><b>不过分敏感、厌恶和不安</b><p>面对问题时不失控、不退缩，孩子才敢向你求助。</p></div>
+        <div class="tip"><b>集中服事的焦点</b><p>自始至终，记住你在这场教养中真正要完成的是什么。</p></div>
+      </div>
+      <blockquote class="quote-block">
+        教养青少年，不是一场要打赢的战争，而是一个要抓住的契机——在短短几年里，与上帝同工，把一个孩子送进成人世界的门口。
+        <span class="who">—— 《青春的契机》全书主旨摘述</span>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="cp-sec alt" id="download">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>全书资料下载</h2>
+        <p class="sub">本页内容整理自以下原版文档。</p>
+      </div>
+      <div class="dl">
+        <a href="青春的契机/青春的契机56009kb.pdf" target="_blank" rel="noopener">《青春的契机》全书<span class="ext">PDF</span></a>
+        <a href="青春的契机/《青春的契机》保罗区普.docx" target="_blank" rel="noopener">《青春的契机》文字版（可用 Word 打开）<span class="ext">DOCX</span></a>
+      </div>
+      <div style="margin-top:26px; display:flex; gap:14px; flex-wrap:wrap">
+        <a class="btn btn-ac" href="course-teens.html">配套课程 · 青少年篇 →</a>
+        <a class="btn btn-ghost" href="../index.html">← 返回首页</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>《青春的契机》（Age of Opportunity）｜保罗·大卫·区普（Paul David Tripp）著 · 娄晓兰 译</p>
+      <p><a href="../index.html">家庭教育资源库</a> · <a href="course-children.html">儿童篇</a> · <a href="course-teens.html">青少年篇</a></p>
+    </div>
+  </footer>
+</body>
+</html>

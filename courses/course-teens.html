@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>亲子教育课程 · 青少年篇 — 家庭教育资源库</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <style>
+    :root { --ac: #3f7fb0; --ac-soft: rgba(63,127,176,.12); }
+    .cp-hero { padding: 76px 0 56px; background:
+      radial-gradient(900px 380px at 88% -10%, rgba(63,127,176,.16), transparent),
+      radial-gradient(700px 320px at 4% 12%, rgba(155,108,196,.12), transparent); }
+    .cp-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--ac-soft); color: var(--ac);
+      font-weight: 800; font-size: .85rem; padding: 7px 16px; border-radius: 999px; margin-bottom: 18px; }
+    .cp-hero h1 { font-size: 2.7rem; margin: 0 0 10px; }
+    .cp-hero h1 em { font-style: normal; color: var(--ac); }
+    .cp-hero .sub { font-size: 1.2rem; color: var(--ink-soft); font-weight: 600; margin: 0 0 14px; }
+    .cp-hero .lede { max-width: 720px; color: var(--ink-soft); margin: 0 0 22px; }
+    .cp-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
+    .cp-meta span { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 7px 15px; font-size: .88rem; font-weight: 600; color: var(--ink-soft); }
+    .cp-cta { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-ac { background: var(--ac); color: #fff; box-shadow: var(--shadow); }
+    .cp-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: -30px 0 60px; }
+    .cp-stat { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; box-shadow: var(--shadow); }
+    .cp-stat .num { font-size: 2rem; font-weight: 800; color: var(--ac); }
+    .cp-stat .label { color: var(--ink-soft); font-weight: 600; font-size: .92rem; }
+    .cp-sec { padding: 64px 0; }
+    .cp-sec.alt { background: var(--bg-soft); }
+    .section-head h2 { font-size: 1.85rem; margin: 0 0 6px; }
+    .section-head .bar { width: 46px; height: 5px; border-radius: 4px; background: var(--ac); margin-bottom: 14px; }
+    .section-head .sub { color: var(--ink-soft); margin: 0 0 30px; }
+    .lesson { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+      box-shadow: var(--shadow); padding: 30px 32px; margin-bottom: 26px; overflow: hidden; }
+    .lesson::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: var(--ac); }
+    .lesson-head { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; flex-wrap: wrap; }
+    .lesson-no { width: 52px; height: 52px; flex: 0 0 52px; border-radius: 14px; background: var(--ac-soft); color: var(--ac);
+      display: grid; place-items: center; font-size: 1.5rem; font-weight: 800; }
+    .lesson-head h3 { margin: 0; font-size: 1.35rem; }
+    .lesson-head .en { color: var(--ink-soft); font-size: .85rem; font-weight: 600; }
+    .lesson-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .ep { background: var(--bg); border: 1px dashed var(--line); border-radius: 12px; padding: 16px 18px; }
+    .ep b { display: block; color: var(--ac); font-size: .95rem; margin-bottom: 8px; }
+    .ep ul { margin: 0; padding-left: 18px; color: var(--ink-soft); font-size: .93rem; display: grid; gap: 5px; }
+    .lesson-extra { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; }
+    .lesson-extra details { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+    .lesson-extra summary { cursor: pointer; font-weight: 700; color: var(--ac); font-size: .95rem; }
+    .lesson-extra details ul { margin: 10px 0 2px; padding-left: 18px; color: var(--ink-soft); font-size: .92rem; display: grid; gap: 5px; }
+    .cp-grid { display: grid; gap: 20px; }
+    .cp-grid.c2 { grid-template-columns: 1fr 1fr; }
+    .cp-grid.c3 { grid-template-columns: repeat(3, 1fr); }
+    .concept { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); }
+    .concept .ico { font-size: 1.7rem; margin-bottom: 8px; }
+    .concept h3 { margin: 0 0 8px; font-size: 1.12rem; }
+    .concept p, .concept li { color: var(--ink-soft); font-size: .93rem; margin: 0; }
+    .concept ul { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 5px; }
+    .sink { border-top: 5px solid var(--ac); }
+    .tri { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .tri .t { background: var(--ac-soft); border-radius: 12px; padding: 18px 16px; text-align: center; }
+    .tri .t b { display: block; color: var(--ac); font-size: 1.05rem; margin-bottom: 4px; }
+    .tri .t p { color: var(--ink-soft); font-size: .86rem; margin: 0; }
+    .tbl { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+    .tbl table { width: 100%; border-collapse: collapse; font-size: .93rem; }
+    .tbl caption { background: var(--ac); color: #fff; font-weight: 800; padding: 12px 18px; text-align: left; font-size: 1rem; }
+    .tbl caption small { font-weight: 500; opacity: .9; }
+    .tbl th, .tbl td { padding: 10px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .tbl th { background: var(--bg); font-size: .85rem; color: var(--ink-soft); }
+    .tbl tr:last-child td { border-bottom: none; }
+    .listen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .listen .l { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; box-shadow: var(--shadow); }
+    .listen .l .n { color: var(--ac); font-weight: 800; font-size: 1.1rem; }
+    .listen .l p { margin: 4px 0 0; color: var(--ink-soft); font-size: .88rem; }
+    .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .duo .d { border-radius: var(--radius); padding: 24px; border: 1px solid var(--line); background: var(--card); box-shadow: var(--shadow); }
+    .duo .d .em { font-size: 2rem; }
+    .duo .d h3 { margin: 8px 0 6px; }
+    .duo .d p { color: var(--ink-soft); font-size: .93rem; margin: 0 0 6px; }
+    .steps { counter-reset: st; display: grid; gap: 12px; }
+    .steps .s { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px 16px 62px; box-shadow: var(--shadow); }
+    .steps .s::before { counter-increment: st; content: counter(st); position: absolute; left: 16px; top: 16px;
+      width: 32px; height: 32px; border-radius: 50%; background: var(--ac); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: .95rem; }
+    .steps .s b { display: block; margin-bottom: 2px; }
+    .steps .s p { margin: 0; color: var(--ink-soft); font-size: .9rem; }
+    .smart { display: grid; gap: 12px; }
+    .smart .s { display: flex; gap: 16px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; box-shadow: var(--shadow); }
+    .smart .k { width: 44px; height: 44px; flex: 0 0 44px; border-radius: 12px; background: var(--ac); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 1.3rem; }
+    .smart .s b { display: block; }
+    .smart .s p { margin: 0; color: var(--ink-soft); font-size: .92rem; }
+    .quote-block { background: var(--ac-soft); border-left: 5px solid var(--ac); border-radius: 12px; padding: 18px 24px; margin-top: 26px; font-size: 1.02rem; }
+    .quote-block .who { display: block; color: var(--ink-soft); font-size: .85rem; margin-top: 8px; }
+    .src-strip { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+    .src-strip span { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 7px 15px; font-size: .82rem; color: var(--ink-soft); }
+    .dl { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .dl a { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; font-weight: 600; transition: all .15s ease; }
+    .dl a:hover { border-color: var(--ac); color: var(--ac); transform: translateY(-2px); }
+    .dl .ext { font-size: .75rem; font-weight: 800; color: #fff; background: var(--ac); border-radius: 6px; padding: 3px 8px; }
+    @media (max-width: 900px) {
+      .cp-stats { grid-template-columns: repeat(2, 1fr); }
+      .lesson-cols, .lesson-extra, .cp-grid.c2, .cp-grid.c3, .tri, .duo, .dl, .listen { grid-template-columns: 1fr; }
+      .cp-hero h1 { font-size: 2.1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="../index.html"><span class="logo">📖</span>家庭教育资源库</a>
+      <nav class="nav-links">
+        <a href="../index.html">首页</a>
+        <a href="course-children.html">儿童篇</a>
+        <a href="course-teens.html" style="color:var(--primary)">青少年篇</a>
+        <a href="course-chance.html">青春的契机</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="cp-hero">
+    <div class="wrap">
+      <span class="cp-badge">🚀 课程 · 青少年篇｜The Parenting Teenagers Course</span>
+      <h1>亲子教育课程 <em>· 青少年篇</em></h1>
+      <p class="sub">为 11–18 岁孩子的父母设计的五堂实用课程</p>
+      <p class="lede">
+        青春期，是孩子从依赖走向独立的过渡期，也是父母与子女关系重新建立的黄金期。
+        本课程由<b>李力奇（Nicky Lee）＆李希拉（Sila Lee）</b>设计，配合 DVD 讲座、来宾手册与小组讨论，
+        帮助父母<b>记住最终的目的</b>——培养独立自主、负责任、成熟的成年人，并把家重新建成青少年愿意回来的"庇护所"。
+        课程可按 <b>5 周</b>进行，或拆分为<b> 10 周</b>（每课分上、下两集）。
+      </p>
+      <div class="cp-meta">
+        <span>🎯 适合 11–18 岁孩子的父母</span>
+        <span>📚 5 堂课 · 10 集讲座</span>
+        <span>🛠️ 来宾手册 · 练习作业</span>
+        <span>👥 小组讨论 · 彼此同行</span>
+      </div>
+      <div class="cp-cta">
+        <a class="btn btn-ac" href="#lessons">查看五课大纲 ↓</a>
+        <a class="btn btn-ghost" href="亲子教育课程——青少年篇/亲子教育课程——青少年篇（带领者手册）.pdf" target="_blank" rel="noopener">下载带领者手册</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="cp-stats">
+      <div class="cp-stat"><div class="num">5</div><div class="label">堂核心课程</div></div>
+      <div class="cp-stat"><div class="num">9</div><div class="label">个倾听要点</div></div>
+      <div class="cp-stat"><div class="num">6</div><div class="label">步化解冲突原则</div></div>
+      <div class="cp-stat"><div class="num">11–18</div><div class="label">岁孩子的父母</div></div>
+    </div>
+  </div>
+
+  <section class="cp-sec" id="lessons">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>五课大纲</h2>
+        <p class="sub">每课分上、下两集讲座，配合来宾手册中的小组讨论与家庭作业。</p>
+      </div>
+
+      <article class="lesson">
+        <div class="lesson-head">
+          <div class="lesson-no">1</div>
+          <div><h3>记住最终的目的</h3><div class="en">了解过渡时期 · 建立稳固的关系</div></div>
+        </div>
+        <div class="lesson-cols">
+          <div class="ep">
+            <b>上集《了解过渡时期》</b>
+            <ul>
+              <li>本课程的目标：<b>强化父母与青少年子女的关系</b></li>
+              <li>养育的最终目的：培养<b>独立自主、负责任、成熟</b>的成年人</li>
+              <li>青春期是过渡期：孩子从依赖走向独立，渴望自己做主是正常且健康的</li>
+              <li>父母角色从"掌控者"逐渐转为"顾问"，没有固定时间表</li>
+            </ul>
+          </div>
+          <div class="ep">
+            <b>下集《建立稳固的关系》——家的三大角色</b>
+            <ul>
+              <li><b>安全、接纳的地方</b>：青少年愿意回来的"庇护所"，能说出心里话、与父母讨论甚至辩论——胜过训话与批评</li>
+              <li><b>学习人生重要价值观的地方</b>：身教重于言教——学做诚实、慷慨、好客的人；处理怒气、解决冲突、道歉与原谅</li>
+              <li><b>好玩的地方</b>：放轻松、欢迎青少年的朋友来家里、创造青少年友善空间、轻松共餐、一起欢笑、家庭度假的价值</li>
+            </ul>
+          </div>
+        </div>
+        <div class="lesson-extra">
+          <details><summary>小组讨论</summary>
+            <ul>
+              <li>回顾你自己的青春期：你最希望父母当时怎样待你？</li>
+              <li>你的家现在是"安全接纳的地方"吗？青少年为什么（不）愿意回家？</li>
+              <li>在"好玩的地方"这一角色上，你想做出哪些改变？</li>
+            </ul>
+          </details>
+          <details><summary>家庭作业</summary>
+            <ul>
+              <li>练习"培养品格"：写出你最希望看到的品格特质</li>
+              <li>练习（摘自沃尔特·穆勒）：孩子眼中最重要的父母特质清单</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div class="lesson-head">
+          <div class="lesson-no">2</div>
+          <div><h3>满足青少年的需求</h3><div class="en">五种爱之语 · 建立自信 · 有效的沟通</div></div>
+        </div>
+        <div class="lesson-cols">
+          <div class="ep">
+            <b>上集《五种爱之语 · 建立青少年的自信》</b>
+            <ul>
+              <li>青春期 = 自我发现、推向独立、自我质疑、同伴压力</li>
+              <li>自信来自：<b>安全感</b>（被爱）、<b>自我价值</b>（有价值）、<b>意义感</b>（有目的）</li>
+              <li><b>情感水槽</b>被爱充满的青少年，更有能力抗拒同伴压力、做好的选择、建立亲密关系</li>
+              <li>五种爱之语：<b>时间</b>、<b>言语</b>、<b>肢体接触</b>、<b>贴心的礼物</b>（无条件的爱）、<b>贴心的举动</b>（渐渐增加责任、别总是救火、教他们说谢谢）</li>
+            </ul>
+          </div>
+          <div class="ep">
+            <b>下集《有效的沟通》</b>
+            <ul>
+              <li>成人与青少年的沟通方式大不相同（提姆·史密斯对比表）</li>
+              <li>倾听的九个要点——从"给全部注意力"到"长远眼光"</li>
+              <li>营造对话的环境：吃饭时间、一对一相处、用爱之语</li>
+              <li>遇到严重问题（如饮食紊乱、抑郁迹象），<b>寻求专业协助</b></li>
+            </ul>
+          </div>
+        </div>
+        <div class="lesson-extra">
+          <details><summary>小组讨论</summary>
+            <ul>
+              <li>你的孩子主要的爱之语是什么？最近一次用它表达爱是什么时候？</li>
+              <li>对比表里哪一种"成人式沟通"你最常犯？</li>
+              <li>家里什么时间和场合最容易出现好的对话？</li>
+            </ul>
+          </details>
+          <details><summary>家庭作业</summary>
+            <ul>
+              <li>安排一对一的时间：列出孩子的兴趣清单，从中挑一件一起做</li>
+              <li>本周刻意使用孩子的主要爱之语一次</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div class="lesson-head">
+          <div class="lesson-no">3</div>
+          <div><h3>为青少年立界限</h3><div class="en">运用权柄 · 鼓励负责任</div></div>
+        </div>
+        <div class="lesson-cols">
+          <div class="ep">
+            <b>上集《运用权柄》</b>
+            <ul>
+              <li>对立界限或运用权柄没把握很正常：文化不同、对权柄的态度改变、没有简单答案</li>
+              <li>界限仍然重要：<b>安全</b>、家庭生活有序、帮助迈向成熟——青少年其实<b>想要</b>界限</li>
+              <li>目标：不太严也不太松，关键在<b>前后一致</b></li>
+              <li>如何立界限：① 记住你与孩子是<b>同一阵线</b>——你的角色是帮助他迈向成熟 ② <b>逐渐交出控制权</b>——每个孩子的时间表不同</li>
+              <li>练习自省：你为什么想控制？为了自己的方便，还是为了孩子的好处？</li>
+            </ul>
+          </div>
+          <div class="ep">
+            <b>下集《鼓励负责任》</b>
+            <ul>
+              <li>从"掌控者"变成<b>"顾问"</b>：问问题、提供意见、分享经验、给提议、预测结果——最后让"客户"自己做决定（提姆·史密斯）</li>
+              <li><b>别唠叨</b>：唠叨只会让信息失效</li>
+              <li><b>规定越少越好</b>：对真正重要的事说不；先决定哪些事没得商量；与其他父母取得共识</li>
+              <li>鼓励负责任：清楚说明期待、逐步增加责任、让孩子<b>承担犯错的后果</b></li>
+            </ul>
+          </div>
+        </div>
+        <div class="lesson-extra">
+          <details><summary>小组讨论</summary>
+            <ul>
+              <li>哪些事在你家是"没得商量"的？哪些可以商量？</li>
+              <li>你最近一次"唠叨"是什么时候？效果如何？</li>
+              <li>如何在"同一阵线"与"执行后果"之间取得平衡？</li>
+            </ul>
+          </details>
+          <details><summary>家庭作业</summary>
+            <ul>
+              <li>练习"分辨重要的事"：按重要性与所花的时间精力，检视 15 项日常安排</li>
+              <li>练习"商量界限"：写下 ≤5 项没得商量的（如烟酒毒品、诚实、学校作业、异性交往）与 ≤5 项可商量的（如睡觉时间、聚会、上网时间、看电视），与子女逐条讨论，商量出结论与后果</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+    </div>
+  </section>
+
+      <article class="lesson">
+        <div class="lesson-head">
+          <div class="lesson-no">4</div>
+          <div><h3>培养健康的情绪</h3><div class="en">处理怒气 · 化解冲突与压力</div></div>
+        </div>
+        <div class="lesson-cols">
+          <div class="ep">
+            <b>上集《处理怒气——我们的和他们的》</b>
+            <ul>
+              <li>情绪风暴期：青春期情绪波动大，先理解再纠正</li>
+              <li><b>怒气本身没有错</b>——孩子至少需要 18 年才能学会成熟地表达怒气</li>
+              <li>犀牛型（攻击）还是刺猬型（压抑）？先省察我们自己属于哪一种</li>
+              <li>帮助青少年运用怒气：不鼓励攻击也不鼓励压抑、鼓励说出缘由、不期待立竿见影、不用生气回应生气、允许言语表达</li>
+              <li>让家成为<b>表达负面感受的安全场所</b></li>
+            </ul>
+          </div>
+          <div class="ep">
+            <b>下集《化解冲突与压力》</b>
+            <ul>
+              <li>化解冲突六原则（见下方概念卡）</li>
+              <li>处理压力：放下"完美父母"的幻象，致力成为<b>"还不错的父母"</b></li>
+              <li>必要时寻求专业协助；向过来人父母学习</li>
+              <li>帮助青少年管理压力：留心超载的日程、保证休息与运动</li>
+            </ul>
+          </div>
+        </div>
+        <div class="lesson-extra">
+          <details><summary>小组讨论</summary>
+            <ul>
+              <li>你家里的"犀牛时刻"通常由什么触发？</li>
+              <li>六个化解冲突原则中，哪一个最难实行？</li>
+              <li>你现在的压力来源是什么？可以放下哪些"完美"标准？</li>
+            </ul>
+          </details>
+          <details><summary>家庭作业</summary>
+            <ul>
+              <li>练习"有效地表达怒气"：逐项自查对照</li>
+              <li>把"化解冲突六原则"付诸实行一次，记录效果</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div class="lesson-head">
+          <div class="lesson-no">5</div>
+          <div><h3>帮助青少年做好的选择</h3><div class="en">用更远的眼光来看</div></div>
+        </div>
+        <div class="lesson-cols">
+          <div class="ep">
+            <b>装备孩子面对重大事情</b>
+            <ul>
+              <li>毒品、烟酒、性、网络——<b>绝不能因害怕而避而不谈</b></li>
+              <li>我们能<b>影响</b>孩子，但不能<b>控制</b>他们的选择</li>
+              <li>青少年面对的压力：同伴压力、渴望被接纳、相对主义"只要感觉不错就去做"、性泛滥与形象文化、诱惑唾手可得</li>
+              <li>自尊心十分重要：自我价值感强的青少年，更有能力说"不"</li>
+            </ul>
+          </div>
+          <div class="ep">
+            <b>传递知识与价值观</b>
+            <ul>
+              <li>给<b>更远的眼光</b>：掌握充足信息后再做决定；建立道德框架</li>
+              <li>父母是孩子生命中<b>最主要的影响者</b>——别把影响力让给同伴</li>
+              <li>网络安全：留意上传内容（发上网就一直在）、限制上网时间、过滤软件——"孩子的大脑是最好的过滤软件"；SMART 守则</li>
+              <li>好的青少年团契与二十几岁的正面榜样；创造健康的家庭传统（认同感、归属感、传递价值观）</li>
+              <li>结论：称赞正面特质、<b>永远不要放弃</b>、无条件地爱</li>
+            </ul>
+          </div>
+        </div>
+        <div class="lesson-extra">
+          <details><summary>小组讨论</summary>
+            <ul>
+              <li>哪个重大话题（毒品／烟酒／性／网络）在你家最难开口？为什么？</li>
+              <li>你的青少年在同伴压力下最需要哪些"装备"？</li>
+              <li>谁可以成为孩子生命中二十几岁的正面榜样？</li>
+            </ul>
+          </details>
+          <details><summary>家庭作业</summary>
+            <ul>
+              <li>练习"面对挑战"（摘自奎因夫妇《为人父母能做什么》）：对同一情景，比较独裁型、溺爱忽略型、权柄型三种回应</li>
+              <li>实践所学：与孩子开始一次"重大话题"的对话</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cp-sec alt" id="concepts">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>贯穿课程的核心概念</h2>
+        <p class="sub">来自来宾手册的图示与框架。</p>
+      </div>
+
+      <h3 style="margin:0 0 16px">自信的三角：青少年需要的三个支点</h3>
+      <div class="tri">
+        <div class="t"><b>🛡️ 安全感</b><p>确信自己被无条件地爱——家是随时可以回来的庇护所</p></div>
+        <div class="t"><b>💎 自我价值</b><p>确信自己有价值——被接纳本相，不以成绩表现来衡量</p></div>
+        <div class="t"><b>🧭 意义感</b><p>确信自己有目的——被需要、有责任、能贡献</p></div>
+      </div>
+
+      <h3 style="margin:34px 0 16px">成人与青少年的沟通方式对比</h3>
+      <div class="tbl">
+        <caption>换一种方式说话 <small>（摘自提姆·史密斯《酷爸酷妈》）</small></caption>
+        <table>
+          <tr><th>成人的沟通方式</th><th>青少年的沟通方式</th></tr>
+          <tr><td>理性、逻辑，依次处理单一主题</td><td>意识流，话题切换很快</td></tr>
+          <tr><td>为解决具体问题而谈</td><td>为谈话而谈话</td></tr>
+          <tr><td>直接切入重点</td><td>绕圈子，话题离主题很远</td></tr>
+          <tr><td>有大量经验可供分享</td><td>正在探索各种可能</td></tr>
+          <tr><td>想了解全部细节</td><td>容易分心</td></tr>
+          <tr><td>又催又赶</td><td>按自己的时间表进行</td></tr>
+        </table>
+      </div>
+
+      <h3 style="margin:34px 0 16px">倾听的九个要点</h3>
+      <div class="listen">
+        <div class="l"><span class="n">1</span><p>给青少年<b>全部的注意力</b>——放下手机，保持眼神接触</p></div>
+        <div class="l"><span class="n">2</span><p>对他们感兴趣的事表示兴趣，先聊"他们的世界"</p></div>
+        <div class="l"><span class="n">3</span><p>避免叫他们闭嘴，容许表达负面感受</p></div>
+        <div class="l"><span class="n">4</span><p>复述他们的话——反映式倾听帮助他们说出感受</p></div>
+        <div class="l"><span class="n">5</span><p>营造对话的环境：吃饭时间、一对一相处、用爱之语</p></div>
+        <div class="l"><span class="n">6</span><p>避免打断——人平均只聆听 17 秒</p></div>
+        <div class="l"><span class="n">7</span><p>适当回应——他们一辈子都会记住父母的话</p></div>
+        <div class="l"><span class="n">8</span><p>长远眼光——今天播的种，日后才发芽</p></div>
+        <div class="l"><span class="n">9</span><p>遇到严重问题（饮食紊乱、抑郁迹象）寻求专业协助</p></div>
+      </div>
+
+      <h3 style="margin:34px 0 16px">从"掌控者"到"顾问"</h3>
+      <div class="duo">
+        <div class="d"><div class="em">🎮</div><h3>掌控者</h3><p>事必躬亲、发号施令、追问细节、又催又赶。对青少年只会激起反抗与隐瞒。</p></div>
+        <div class="d"><div class="em">🧑‍💼</div><h3>顾问</h3><p>像专业顾问对待客户：问问题、提供意见、分享经验、给提议、预测结果——最后让"客户"自己做决定。逐步交出控制权，直到完全放手。</p></div>
+      </div>
+
+      <h3 style="margin:34px 0 16px">化解冲突六原则</h3>
+      <div class="steps">
+        <div class="s"><b>找好时机和地点</b><p>避开情绪峰值与公开场合，选双方都平静的时候</p></div>
+        <div class="s"><b>聆听并复述孩子的看法</b><p>先让他把话说完，确认你真的听懂了</p></div>
+        <div class="s"><b>轮流把话说清楚</b><p>一方说话时，另一方不打断、不反击</p></div>
+        <div class="s"><b>知道错了就道歉</b><p>父母先示范：道歉不是丢脸，而是身教</p></div>
+        <div class="s"><b>头脑风暴讨论解决之道</b><p>一起列出可能的方案，评估后共同选择</p></div>
+        <div class="s"><b>保持开放心胸</b><p>没得商量的事坚守立场；其他事预备折中</p></div>
+      </div>
+
+      <h3 style="margin:34px 0 16px">SMART 安全上网聪明守则</h3>
+      <div class="smart">
+        <div class="s"><div class="k">S</div><div><b>安全 Safe</b><p>不透露个人资料；让父母知道你上什么网站。</p></div></div>
+        <div class="s"><div class="k">M</div><div><b>见面 Meeting</b><p>网上认识的人未必是他们自称的样子；见面须有父母陪同。</p></div></div>
+        <div class="s"><div class="k">A</div><div><b>接收 Accepting</b><p>不打开陌生人发来的邮件、消息、链接或附件。</p></div></div>
+        <div class="s"><div class="k">R</div><div><b>可信度 Reliable</b><p>网上信息不一定真实；先核对可靠来源。</p></div></div>
+        <div class="s"><div class="k">T</div><div><b>告诉 Tell</b><p>遇到不舒服、害怕或困扰的事，立即告诉可信赖的大人。</p></div></div>
+      </div>
+
+      <blockquote class="quote-block">
+        父母与青少年子女的关系，不是一场必须赢下来的权力斗争，而是一段需要守护的同行旅程——目标从来不是"驯服"这个年轻人，而是装备他离开我们之后，依然能站得稳。
+        <span class="who">—— 本课程主旨摘述（李力奇 &amp; 李希拉）</span>
+      </blockquote>
+
+      <div class="src-strip">
+        <span>📄 第 9 页练习 摘自 沃尔特·穆勒</span>
+        <span>📄 第 19 页表格 摘自 提姆·史密斯《酷爸酷妈》</span>
+        <span>📄 第 30 页图表 摘自 苏·帕嫚《拯救童年》</span>
+        <span>📄 第 61 页 SMART 守则（Childnet International）</span>
+        <span>📄 第 68 页练习 摘自 奎因夫妇《为人父母能做什么》</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cp-sec" id="appendix">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>附录 · 延伸资源</h2>
+        <p class="sub">来自来宾手册附录（第 72–77 页）。</p>
+      </div>
+      <div class="cp-grid c3">
+        <div class="concept">
+          <div class="ico">👨‍👩‍👧‍👦</div>
+          <h3>课程嘉宾（附录一）</h3>
+          <p>DVD 中受访的家庭来自多元背景——有单亲父母、继亲家庭、多子女家庭等。他们分享真实的挣扎、失败与改变，让每一位父母都能看见自己并不孤单。</p>
+        </div>
+        <div class="concept">
+          <div class="ico">🎓</div>
+          <h3>亲子教育专家（附录二）</h3>
+          <p>包括青少年文化研究者沃尔特·穆勒（Walt Mueller）、家庭沟通专家提姆·史密斯（Tim Smith）、儿童网络安全机构 Childnet International，以及家庭教育机构 Family Caring Trust 的奎因夫妇（Michael &amp; Terri Quinn）。</p>
+        </div>
+        <div class="concept">
+          <div class="ico">📚</div>
+          <h3>推荐阅读（附录三）</h3>
+          <ul>
+            <li>《亲子教育手册》（The Parenting Book）— 李力奇 &amp; 李希拉</li>
+            <li>《酷爸酷妈》— 提姆·史密斯</li>
+            <li>《拯救童年》— 苏·帕嫚</li>
+            <li>《儿童爱之语》— 盖瑞·查普曼 &amp; 罗斯·甘伯</li>
+            <li>《愤怒，爱的另一面》— 盖瑞·查普曼</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cp-sec alt" id="download">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>课程资料下载</h2>
+        <p class="sub">本页内容整理自以下原版文档。</p>
+      </div>
+      <div class="dl">
+        <a href="亲子教育课程——青少年篇/亲子教育课程——青少年篇（带领者手册）.pdf" target="_blank" rel="noopener">亲子教育课程 · 青少年篇（带领者手册）<span class="ext">PDF</span></a>
+        <a href="亲子教育课程——青少年篇/来宾手册/正-RTF.rtf" target="_blank" rel="noopener">来宾手册 · 正册（可用 Word 打开）<span class="ext">RTF</span></a>
+        <a href="亲子教育课程——青少年篇/来宾手册/封面.pdf" target="_blank" rel="noopener">来宾手册 · 封面<span class="ext">PDF</span></a>
+        <a href="亲子教育课程——青少年篇/来宾手册/封底.pdf" target="_blank" rel="noopener">来宾手册 · 封底<span class="ext">PDF</span></a>
+      </div>
+      <div style="margin-top:26px; display:flex; gap:14px; flex-wrap:wrap">
+        <a class="btn btn-ac" href="course-chance.html">继续了解 · 青春的契机 →</a>
+        <a class="btn btn-ghost" href="course-children.html">← 儿童篇</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>亲子教育课程 · 青少年篇（The Parenting Teenagers Course）｜李力奇 &amp; 李希拉 著 · 阿尔法翻译组 译 · 中国和平出版社</p>
+      <p><a href="../index.html">家庭教育资源库</a> · <a href="course-children.html">儿童篇</a> · <a href="course-chance.html">青春的契机</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -52,39 +52,42 @@ const BOOKS = [
   { id: 42, title: "以家庭为本的青少年事工", author: "马可·德夫里斯", file: "books/042 《以家庭为本的青少年事工》马可▪德夫里斯.pdf", format: "pdf", category: "youth", desc: "强调以家庭为中心的青少年事工理念。" },
 ];
 
-// 课程清单
+// 课程清单（page 为图文导读页，files 为可下载讲义）
 const COURSES = [
   {
     id: "children",
     title: "亲子教育课程 · 儿童篇",
     cover: "🌱",
-    desc: "面向儿童阶段父母的系统课程，含带领者手册，适合小组或家庭共学。",
+    page: "courses/course-children.html",
+    desc: "面向 0–10 岁儿童父母的五课系统课程，含带领者手册与来宾手册，适合小组或家庭共学。",
     files: [
-      { name: "封面", file: "courses/亲子教育课程——儿童篇/封面.pdf" },
-      { name: "封底", file: "courses/亲子教育课程——儿童篇/封底.pdf" },
-      { name: "正文", file: "courses/亲子教育课程——儿童篇/正.pdf" },
-      { name: "附录（反）", file: "courses/亲子教育课程——儿童篇/反.pdf" },
       { name: "带领者手册", file: "courses/亲子教育课程——儿童篇/亲子教育课程——儿童篇（带领者手册）.pdf" },
+      { name: "来宾手册 · 正文", file: "courses/亲子教育课程——儿童篇/来宾手册/正-RTF.rtf" },
+      { name: "来宾手册 · 附录", file: "courses/亲子教育课程——儿童篇/来宾手册/反-RTF.rtf" },
+      { name: "来宾手册 · 封面", file: "courses/亲子教育课程——儿童篇/来宾手册/封面.pdf" },
+      { name: "来宾手册 · 封底", file: "courses/亲子教育课程——儿童篇/来宾手册/封底.pdf" },
     ],
   },
   {
     id: "youth",
     title: "亲子教育课程 · 青少年篇",
     cover: "🔥",
-    desc: "面向青少年阶段父母的系统课程，含带领者手册，帮助陪孩子走过青春期。",
+    page: "courses/course-teens.html",
+    desc: "面向 11–18 岁青少年父母的五课系统课程，帮助父母从掌控者转变为孩子的顾问与同伴。",
     files: [
-      { name: "封面", file: "courses/亲子教育课程——青少年篇/封面.pdf" },
-      { name: "封底", file: "courses/亲子教育课程——青少年篇/封底.pdf" },
-      { name: "正文", file: "courses/亲子教育课程——青少年篇/正-PDF.pdf" },
-      { name: "附录（反）", file: "courses/亲子教育课程——青少年篇/反-PDF.pdf" },
       { name: "带领者手册", file: "courses/亲子教育课程——青少年篇/亲子教育课程——青少年篇（带领者手册）.pdf" },
+      { name: "来宾手册 · 正文", file: "courses/亲子教育课程——青少年篇/来宾手册/正-RTF.rtf" },
+      { name: "来宾手册 · 附录", file: "courses/亲子教育课程——青少年篇/来宾手册/反-RTF.rtf" },
+      { name: "来宾手册 · 封面", file: "courses/亲子教育课程——青少年篇/来宾手册/封面.pdf" },
+      { name: "来宾手册 · 封底", file: "courses/亲子教育课程——青少年篇/来宾手册/封底.pdf" },
     ],
   },
   {
     id: "chance",
     title: "青春的契机",
     cover: "🌟",
-    desc: "保罗·区普作品，把握青春关键成长窗口的教养与陪伴指南。",
+    page: "courses/course-chance.html",
+    desc: "保罗·区普作品，三部十三章，把握青春关键成长窗口的教养与陪伴指南。",
     files: [
       { name: "《青春的契机》保罗区普（docx）", file: "courses/青春的契机/《青春的契机》保罗区普.docx" },
       { name: "青春的契机（pdf）", file: "courses/青春的契机/青春的契机56009kb.pdf" },

@@ -7,27 +7,18 @@
   const searchInput = document.getElementById("search");
   const courseBox = document.getElementById("course-grid");
   const lectureBox = document.getElementById("lecture-box");
-
-  // 弹窗 / 阅读器
-  const modal = document.getElementById("modal");
-  const mCover = document.getElementById("modal-cover");
-  const mCat = document.getElementById("modal-cat");
-  const mTitle = document.getElementById("modal-title");
-  const mAuthor = document.getElementById("modal-author");
-  const mDesc = document.getElementById("modal-desc");
-  const mRead = document.getElementById("modal-read");
-  const mDownload = document.getElementById("modal-download");
-
-  const reader = document.getElementById("reader");
-  const readerFrame = document.getElementById("reader-frame");
-  const readerTitle = document.getElementById("reader-title");
-  const readerClose = document.getElementById("reader-close");
+  const methodGrid = document.getElementById("method-grid");
+  const faithGrid = document.getElementById("faith-grid");
+  const churchGrid = document.getElementById("church-grid");
 
   let activeCat = "all";
   let keyword = "";
 
+  // 超过 Cloudflare Pages 单文件 20MB 上限、未随仓库上线的书籍（本地可读，线上会提示）
+  const LOCAL_ONLY_BOOKS = [6, 7, 25, 26, 27, 29, 30, 32, 36, 37, 40, 42];
+
   function esc(s) {
-    return String(s).replace(/[&<>"']/g, (c) => ({
+    return String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({
       "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
     }[c]));
   }
@@ -55,7 +46,7 @@
     });
   }
 
-  // ---- 书籍卡片 ----
+  // ---- 书籍卡片（直接链接到文件） ----
   function renderBooks() {
     const kw = keyword.trim().toLowerCase();
     const list = BOOKS.filter((b) => {
@@ -74,94 +65,39 @@
     bookGrid.innerHTML = list
       .map((b) => {
         const c = CATEGORIES[b.category];
+        const fmt = (b.format || "").toUpperCase();
+        const localOnly = LOCAL_ONLY_BOOKS.indexOf(b.id) !== -1;
         return `
-        <article class="book" data-id="${b.id}">
-          <div class="cover" style="background:linear-gradient(135deg, ${c.color}, ${c.color}cc)">
-            <span class="fmt">${esc(b.format.toUpperCase())}</span>
+        <a class="book${localOnly ? " local-only" : ""}" href="${link(b.file)}" target="_blank" rel="noopener">
+          <div class="cover" style="background:linear-gradient(135deg, ${c.color}, ${c.color}aa)">
+            <span class="fmt">${esc(fmt)}</span>
+            ${localOnly ? '<span class="fmt local">仅本地</span>' : ""}
             <span class="cat-icon">${c.icon}</span>
+            <span class="cover-title">${esc(b.title)}</span>
+            ${b.author ? `<span class="cover-author">${esc(b.author)}</span>` : ""}
+            <span class="cover-open">${localOnly ? "本地打开 →" : "打开书籍 →"}</span>
           </div>
           <div class="body">
             <span class="tag" data-cat="${b.category}">${c.icon} ${esc(c.name)}</span>
-            <div class="title">${esc(b.title)}</div>
-            ${b.author ? `<div class="author">${esc(b.author)}</div>` : ""}
             <div class="desc">${esc(b.desc)}</div>
-            <div class="more">查看介绍 →</div>
+            ${localOnly ? '<div class="local-note">文件超过 20MB，线上未部署，请从本地资料库打开</div>' : ""}
           </div>
-        </article>`;
+        </a>`;
       })
       .join("");
 
-    // 卡片点击 → 显示书籍介绍
-    bookGrid.querySelectorAll(".book").forEach((card) => {
-      card.addEventListener("click", (e) => {
-        const tag = e.target.closest(".tag");
-        if (tag) {
-          // 点击分类标签 → 按该分类筛选
-          activeCat = tag.dataset.cat;
-          renderChips();
-          renderBooks();
-          document.getElementById("books").scrollIntoView({ behavior: "smooth" });
-          return;
-        }
-        openModal(Number(card.dataset.id));
+    // 分类标签点击 → 按该分类筛选（阻止跳转）
+    bookGrid.querySelectorAll(".book .tag").forEach((tag) => {
+      tag.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        activeCat = tag.dataset.cat;
+        renderChips();
+        renderBooks();
+        document.getElementById("books").scrollIntoView({ behavior: "smooth" });
       });
     });
   }
-
-  // ---- 书籍介绍弹窗 ----
-  function openModal(id) {
-    const b = BOOKS.find((x) => x.id === id);
-    if (!b) return;
-    const c = CATEGORIES[b.category];
-    mCover.style.background = `linear-gradient(135deg, ${c.color}, ${c.color}cc)`;
-    mCover.textContent = c.icon;
-    mCat.textContent = `${c.icon} ${c.name}`;
-    mCat.style.color = c.color;
-    mTitle.textContent = b.title;
-    mAuthor.textContent = b.author ? "作者：" + b.author : "";
-    mDesc.textContent = b.desc;
-    mRead.dataset.file = b.file;
-    mRead.dataset.fmt = b.format;
-    mRead.dataset.title = b.title;
-    mDownload.href = link(b.file);
-    mDownload.download = "";
-    modal.hidden = false;
-    document.body.style.overflow = "hidden";
-  }
-  function closeModal() {
-    modal.hidden = true;
-    document.body.style.overflow = "";
-  }
-
-  // ---- 站内阅读器 ----
-  function openReader(file, title, fmt) {
-    closeModal();
-    if (fmt === "pdf") {
-      readerTitle.textContent = title;
-      readerFrame.src = link(file);
-      reader.hidden = false;
-      document.body.style.overflow = "hidden";
-    } else {
-      // epub / mobi 浏览器无法直接渲染，退回新标签页打开
-      window.open(link(file), "_blank", "noopener");
-    }
-  }
-  function closeReader() {
-    reader.hidden = true;
-    readerFrame.src = "about:blank";
-    document.body.style.overflow = "";
-  }
-
-  mRead.addEventListener("click", () => {
-    openReader(mRead.dataset.file, mRead.dataset.title, mRead.dataset.fmt);
-  });
-  modal.querySelectorAll("[data-close]").forEach((el) =>
-    el.addEventListener("click", closeModal)
-  );
-  readerClose.addEventListener("click", closeReader);
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") { if (!reader.hidden) closeReader(); else if (!modal.hidden) closeModal(); }
-  });
 
   // ---- 课程 ----
   function renderCourses() {
@@ -174,10 +110,14 @@
              </a>`
         )
         .join("");
+      const page = co.page
+        ? `<a class="page-link" href="${encodeURI(co.page)}"><span>📖 图文导读</span><span class="go">进入课程页 →</span></a>`
+        : "";
       return `
         <div class="course">
           <div class="top"><span class="emoji">${co.cover}</span><h3>${esc(co.title)}</h3></div>
           <p class="desc">${esc(co.desc)}</p>
+          ${page}
           <div class="files">${files}</div>
         </div>`;
     }).join("");
@@ -192,9 +132,19 @@
         <div class="lecture-meta">
           <h3>${esc(le.title)}</h3>
           <p>${esc(le.desc)}</p>
+          <div class="local-note">视频文件超过 20MB，线上未部署；翻页课件可正常查看，完整视频请从本地资料库播放。</div>
         </div>
       </div>`
     ).join("");
+  }
+
+  // ---- 教育方法 / 信仰根基 ----
+  function renderMethods() {
+    if (!methodGrid || !window.Methods) return;
+    const html = window.Methods.render();
+    methodGrid.innerHTML = html.methods;
+    if (faithGrid) faithGrid.innerHTML = html.faith;
+    if (churchGrid) churchGrid.innerHTML = html.church;
   }
 
   // ---- 搜索 ----
@@ -210,11 +160,18 @@
   renderBooks();
   renderCourses();
   renderLectures();
+  renderMethods();
 
   const statBooks = document.getElementById("stat-books");
   const statCourses = document.getElementById("stat-courses");
   const statLectures = document.getElementById("stat-lectures");
+  const statMethods = document.getElementById("stat-methods");
   if (statBooks) statBooks.textContent = BOOKS.length;
   if (statCourses) statCourses.textContent = COURSES.length;
   if (statLectures) statLectures.textContent = LECTURES.length;
+  if (statMethods) {
+    const total = (window.METHODS ? window.METHODS.length : 0) +
+                  (window.CHURCH_EDU ? window.CHURCH_EDU.length : 0);
+    statMethods.textContent = total;
+  }
 })();

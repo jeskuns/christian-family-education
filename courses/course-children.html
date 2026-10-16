@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>亲子教育课程 · 儿童篇 — 家庭教育资源库</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <style>
+    :root { --ac: #c8703c; --ac-soft: rgba(200,112,60,.12); }
+    .cp-hero { padding: 76px 0 56px; background:
+      radial-gradient(900px 380px at 88% -10%, rgba(200,112,60,.16), transparent),
+      radial-gradient(700px 320px at 4% 12%, rgba(76,154,111,.13), transparent); }
+    .cp-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--ac-soft); color: var(--ac);
+      font-weight: 800; font-size: .85rem; padding: 7px 16px; border-radius: 999px; margin-bottom: 18px; }
+    .cp-hero h1 { font-size: 2.7rem; margin: 0 0 10px; }
+    .cp-hero h1 em { font-style: normal; color: var(--ac); }
+    .cp-hero .sub { font-size: 1.2rem; color: var(--ink-soft); font-weight: 600; margin: 0 0 14px; }
+    .cp-hero .lede { max-width: 720px; color: var(--ink-soft); margin: 0 0 22px; }
+    .cp-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
+    .cp-meta span { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 7px 15px; font-size: .88rem; font-weight: 600; color: var(--ink-soft); }
+    .cp-cta { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-ac { background: var(--ac); color: #fff; box-shadow: var(--shadow); }
+    .cp-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: -30px 0 60px; }
+    .cp-stat { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; box-shadow: var(--shadow); }
+    .cp-stat .num { font-size: 2rem; font-weight: 800; color: var(--ac); }
+    .cp-stat .label { color: var(--ink-soft); font-weight: 600; font-size: .92rem; }
+    .cp-sec { padding: 64px 0; }
+    .cp-sec.alt { background: var(--bg-soft); }
+    .section-head h2 { font-size: 1.85rem; margin: 0 0 6px; }
+    .section-head .bar { width: 46px; height: 5px; border-radius: 4px; background: var(--ac); margin-bottom: 14px; }
+    .section-head .sub { color: var(--ink-soft); margin: 0 0 30px; }
+    .lesson { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+      box-shadow: var(--shadow); padding: 30px 32px; margin-bottom: 26px; overflow: hidden; }
+    .lesson::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: var(--ac); }
+    .lesson-head { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; flex-wrap: wrap; }
+    .lesson-no { width: 52px; height: 52px; flex: 0 0 52px; border-radius: 14px; background: var(--ac-soft); color: var(--ac);
+      display: grid; place-items: center; font-size: 1.5rem; font-weight: 800; }
+    .lesson-head h3 { margin: 0; font-size: 1.35rem; }
+    .lesson-head .en { color: var(--ink-soft); font-size: .85rem; font-weight: 600; }
+    .lesson-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .ep { background: var(--bg); border: 1px dashed var(--line); border-radius: 12px; padding: 16px 18px; }
+    .ep b { display: block; color: var(--ac); font-size: .95rem; margin-bottom: 8px; }
+    .ep ul { margin: 0; padding-left: 18px; color: var(--ink-soft); font-size: .93rem; display: grid; gap: 5px; }
+    .lesson-extra { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; }
+    .lesson-extra details { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+    .lesson-extra summary { cursor: pointer; font-weight: 700; color: var(--ac); font-size: .95rem; }
+    .lesson-extra details ul { margin: 10px 0 2px; padding-left: 18px; color: var(--ink-soft); font-size: .92rem; display: grid; gap: 5px; }
+    .cp-grid { display: grid; gap: 20px; }
+    .cp-grid.c2 { grid-template-columns: 1fr 1fr; }
+    .cp-grid.c3 { grid-template-columns: repeat(3, 1fr); }
+    .cp-grid.c5 { grid-template-columns: repeat(5, 1fr); }
+    .concept { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); }
+    .concept .ico { font-size: 1.7rem; margin-bottom: 8px; }
+    .concept h3 { margin: 0 0 8px; font-size: 1.12rem; }
+    .concept p, .concept li { color: var(--ink-soft); font-size: .93rem; margin: 0; }
+    .concept ul { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 5px; }
+    .sink { border-top: 5px solid var(--ac); }
+    .lang { text-align: center; }
+    .lang .no { width: 34px; height: 34px; margin: 0 auto 10px; border-radius: 50%; background: var(--ac-soft); color: var(--ac); display: grid; place-items: center; font-weight: 800; }
+    .matrix { display: grid; grid-template-columns: auto 1fr 1fr; gap: 12px; align-items: stretch; }
+    .matrix .corner { display: grid; place-items: center; color: var(--ink-soft); font-size: .8rem; font-weight: 700; }
+    .matrix .axis { text-align: center; font-weight: 700; font-size: .9rem; color: var(--ink-soft); padding: 6px 0; }
+    .style-cell { border-radius: 12px; padding: 16px 14px; border: 1px solid var(--line); background: var(--bg); }
+    .style-cell b { display: block; margin-bottom: 4px; }
+    .style-cell p { font-size: .86rem; color: var(--ink-soft); margin: 0; }
+    .style-cell.best { background: var(--ac-soft); border-color: var(--ac); }
+    .style-cell.best b { color: var(--ac); }
+    .halt { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .halt .h { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 14px; text-align: center; box-shadow: var(--shadow); }
+    .halt .h .big { font-size: 1.7rem; font-weight: 800; color: var(--ac); }
+    .halt .h .zh { font-weight: 700; margin-top: 2px; }
+    .halt .h .en { color: var(--ink-soft); font-size: .8rem; }
+    .halt .h p { color: var(--ink-soft); font-size: .85rem; margin: 6px 0 0; }
+    .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .duo .d { border-radius: var(--radius); padding: 24px; border: 1px solid var(--line); background: var(--card); box-shadow: var(--shadow); }
+    .duo .d .em { font-size: 2rem; }
+    .duo .d h3 { margin: 8px 0 6px; }
+    .duo .d p { color: var(--ink-soft); font-size: .93rem; margin: 0 0 6px; }
+    .smart { display: grid; gap: 12px; }
+    .smart .s { display: flex; gap: 16px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; box-shadow: var(--shadow); }
+    .smart .k { width: 44px; height: 44px; flex: 0 0 44px; border-radius: 12px; background: var(--ac); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 1.3rem; }
+    .smart .s b { display: block; }
+    .smart .s p { margin: 0; color: var(--ink-soft); font-size: .92rem; }
+    .tbl { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+    .tbl table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    .tbl caption { background: var(--ac); color: #fff; font-weight: 800; padding: 12px 18px; text-align: left; font-size: 1rem; }
+    .tbl caption small { font-weight: 500; opacity: .9; }
+    .tbl th, .tbl td { padding: 11px 18px; border-bottom: 1px solid var(--line); text-align: left; }
+    .tbl th { background: var(--bg); font-size: .85rem; color: var(--ink-soft); }
+    .tbl tr:last-child td { border-bottom: none; }
+    .acts { display: flex; flex-wrap: wrap; gap: 10px; }
+    .acts span { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font-size: .9rem; color: var(--ink-soft); transition: all .15s ease; }
+    .acts span:hover { border-color: var(--ac); color: var(--ac); transform: translateY(-2px); }
+    .quote-block { background: var(--ac-soft); border-left: 5px solid var(--ac); border-radius: 12px; padding: 18px 24px; margin-top: 26px; font-size: 1.02rem; }
+    .quote-block .who { display: block; color: var(--ink-soft); font-size: .85rem; margin-top: 8px; }
+    .ap-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .dl { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .dl a { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; font-weight: 600; transition: all .15s ease; }
+    .dl a:hover { border-color: var(--ac); color: var(--ac); transform: translateY(-2px); }
+    .dl .ext { font-size: .75rem; font-weight: 800; color: #fff; background: var(--ac); border-radius: 6px; padding: 3px 8px; }
+    @media (max-width: 900px) {
+      .cp-stats { grid-template-columns: repeat(2, 1fr); }
+      .lesson-cols, .lesson-extra, .cp-grid.c2, .cp-grid.c3, .cp-grid.c5, .duo, .ap-grid, .dl, .halt { grid-template-columns: 1fr; }
+      .cp-hero h1 { font-size: 2.1rem; }
+      .matrix { grid-template-columns: auto 1fr; }
+      .matrix .axis.m0 { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="../index.html"><span class="logo">📖</span>家庭教育资源库</a>
+      <nav class="nav-links">
+        <a href="../index.html">首页</a>
+        <a href="course-children.html" style="color:var(--primary)">儿童篇</a>
+        <a href="course-teens.html">青少年篇</a>
+        <a href="course-chance.html">青春的契机</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="cp-hero">
+    <div class="wrap">
+      <span class="cp-badge">🌱 课程 · 儿童篇｜The Parenting Children Course</span>
+      <h1>亲子教育课程 <em>· 儿童篇</em></h1>
+      <p class="sub">为 0–10 岁孩子的父母设计的五堂实用课程</p>
+      <p class="lede">
+        本课程由<b>李力奇（Nicky Lee）＆李希拉（Sila Lee）</b>设计，配合 DVD 讲座、来宾手册与小组讨论，
+        与一群父母彼此同行、互相支持。没有完美的父母，也没有速成公式——但有一些几乎对所有家庭都适用的原则，
+        帮助你建立稳固的家庭根基，享受为人父母的旅程。课程可按<b> 5 周</b>进行，或拆分为<b> 10 周</b>（每课分上、下两集）。
+      </p>
+      <div class="cp-meta">
+        <span>🎯 适合 0–10 岁孩子的父母</span>
+        <span>📚 5 堂课 · 10 集讲座</span>
+        <span>🛠️ 来宾手册 · 练习作业</span>
+        <span>👥 小组讨论 · 彼此同行</span>
+      </div>
+      <div class="cp-cta">
+        <a class="btn btn-ac" href="#lessons">查看五课大纲 ↓</a>
+        <a class="btn btn-ghost" href="亲子教育课程——儿童篇/亲子教育课程——儿童篇（带领者手册）.pdf" target="_blank" rel="noopener">下载带领者手册</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="cp-stats">
+      <div class="cp-stat"><div class="num">5</div><div class="label">堂核心课程</div></div>
+      <div class="cp-stat"><div class="num">5</div><div class="label">种爱的语言</div></div>
+      <div class="cp-stat"><div class="num">39</div><div class="label">种家庭活动建议</div></div>
+      <div class="cp-stat"><div class="num">0–10</div><div class="label">岁孩子的父母</div></div>
+    </div>
+  </div>
+
+  <section class="cp-sec" id="lessons">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>五课大纲</h2>
+        <p class="sub">每课分上、下两集讲座，配合来宾手册中的小组讨论与家庭作业。</p>
+      </div>
+
+      <article class="lesson">
+        <div class="lesson-head">
+          <div class="lesson-no">1</div>
+          <div><h3>建立稳固的根基</h3><div class="en">家庭的角色 · 建立健康的家庭生活</div></div>
+        </div>
+        <div class="lesson-cols">
+          <div class="ep">
+            <b>上集《家庭的角色》</b>
+            <ul>
+              <li><b>家庭的四大目的</b>：提供支持、提供乐趣、提供道德指标、提供与人相处的榜样</li>
+              <li>无条件的爱带给孩子<b>安全感、自我价值感与自信心</b></li>
+              <li>单亲家庭：尽可能与孩子的另一位父母保持良好关系——解决冲突、彼此饶恕、养育态度一致</li>
+              <li>手足与同伴是孩子练习人际关系的"安全试验场"</li>
+            </ul>
+          </div>
+          <div class="ep">
+            <b>下集《建立健康的家庭生活》</b>
+            <ul>
+              <li><b>健康的玩</b>：运用想象力、学习技巧、自己玩、跟别人玩、室内户外都玩、限制荧幕时间</li>
+              <li><b>健康的情感联结</b>：用餐、沐浴、讲故事、学习时间都是传递价值观与道德准则的重要机会</li>
+              <li><b>健康的作息规律</b>：每日固定用餐与就寝时间；每周留出"家庭时间"</li>
+            </ul>
+          </div>
+        </div>
+        <div class="lesson-extra">
+          <details><summary>小组讨论</summary>
+            <ul>
+              <li>成长过程中，你曾感受到家人支持的哪些时刻？</li>
+              <li>在你原生的家庭里，什么样的家庭生活充满欢乐？</li>
+              <li>你希望孩子在哪里学习建立健康的人际关系？</li>
+              <li>为经营良好的家庭关系，你可以做出哪些改变？</li>
+            </ul>
+          </details>
+          <details><summary>家庭作业：健康的习惯</summary>
+            <ul>
+              <li>身为父母，我最大的目标是什么？</li>
+              <li>孩子会不会从更有创意的游戏中获益？</li>
+              <li>我希望引入哪些新的固定作息？</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div class="lesson-head">
+          <div class="lesson-no">2</div>
+          <div><h3>满足儿女的需求</h3><div class="en">情感水槽 · 五种爱的语言</div></div>
+        </div>
+        <div class="lesson-cols">
+          <div class="ep">
+            <b>情感水槽</b>
+            <ul>
+              <li>每个孩子里面都有一个"情感水槽"，需要用爱<b>常保盈满</b></li>
+              <li>孩子的<b>行为</b>是指示器——水槽见底时，孩子会用不良行为来"索取"关注</li>
+              <li>用孩子能感受的方式去爱，而不是用我们自己喜欢的方式</li>
+            </ul>
+          </div>
+          <div class="ep">
+            <b>找出孩子主要的爱之语</b>
+            <ul>
+              <li>观察孩子向你<b>表达</b>爱的方式</li>
+              <li>观察孩子最常<b>请求</b>什么、最常<b>抱怨</b>什么</li>
+              <li>给出选择（"A 还是 B？"），看孩子选什么</li>
+            </ul>
+          </div>
+        </div>
+        <div class="lesson-extra">
+          <details><summary>小组讨论</summary>
+            <ul>
+              <li>孩子的情感水槽快枯干时，你观察到哪些征兆？</li>
+              <li>童年时，哪一种爱之语最让你感到被爱？</li>
+              <li>五种爱之语中，你最不擅长哪一种？</li>
+            </ul>
+          </details>
+          <details><summary>家庭作业</summary>
+            <ul>
+              <li>给予鼓励：写下对孩子说过的话，刻意多用肯定、少用批评</li>
+              <li>让孩子承担责任：按年龄安排家务并教导感谢</li>
+              <li>完成"找出爱之语"的观察练习</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div class="lesson-head">
+          <div class="lesson-no">3</div>
+          <div><h3>为儿女立界限</h3><div class="en">有爱也要有界限 · 选择正确的战场</div></div>
+        </div>
+        <div class="lesson-cols">
+          <div class="ep">
+            <b>上集《有爱也要有界限》</b>
+            <ul>
+              <li><b>无条件的爱</b>是有效管教的基础</li>
+              <li>管教培养三件事：<b>自律</b>（有道德、负责任的行为）、<b>尊重权柄</b>、<b>安全感</b></li>
+              <li>界限太严苛或太放任都危险——目标：有权柄但不独裁，不溺爱、不忽略</li>
+              <li>四种养育风格：忽略型、独裁型、放任型、<b>权柄型</b>（温暖＋严格）</li>
+            </ul>
+          </div>
+          <div class="ep">
+            <b>下集《选择正确的战场》</b>
+            <ul>
+              <li>选择正确的战场，在重要的事上坚持立场</li>
+              <li>辨认"自然的幼稚行为"与故意不听话的差别，按成熟度调整期待</li>
+              <li>保持幽默感；不要被吼叫、闹脾气或哭闹所操纵</li>
+              <li><b>HALT</b>：饥饿、焦虑、寂寞、疲倦常是不良行为的根源</li>
+              <li>切实执行后果——不只口头威胁；父母立场一致，互相支持</li>
+            </ul>
+          </div>
+        </div>
+        <div class="lesson-extra">
+          <details><summary>小组讨论</summary>
+            <ul>
+              <li>你倾向哪一种养育风格？想如何调整？</li>
+              <li>什么有助于你选择"正确的战场"？</li>
+              <li>如何鼓励孩子做对的选择、承担错误选择的后果？</li>
+            </ul>
+          </details>
+          <details><summary>家庭作业</summary>
+            <ul>
+              <li>结合温暖与严格：回溯童年的养育风格，觉察自己是否在仿效或反转</li>
+              <li>鼓励孩子做对的选择：奖励愉快结果、执行不愉快后果</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div class="lesson-head">
+          <div class="lesson-no">4</div>
+          <div><h3>教导健康的人际关系</h3><div class="en">倾听的力量 · 处理怒气</div></div>
+        </div>
+        <div class="lesson-cols">
+          <div class="ep">
+            <b>上集《以身作则和练习：倾听的力量》</b>
+            <ul>
+              <li><b>给予全部的注意力</b>：分辨重要时刻，保持眼神接触</li>
+              <li><b>对孩子的生活感兴趣</b>：聆听他们真正在意的事</li>
+              <li><b>避免叫孩子闭嘴</b>：重视他们的想法，容许表达负面感受</li>
+              <li><b>复述孩子所说的话</b>：反映式倾听，帮助孩子说出心中的感受</li>
+              <li>跟手足的关系：珍惜每个孩子的特质、避免贴标签、不贬低另一个</li>
+            </ul>
+          </div>
+          <div class="ep">
+            <b>下集《处理怒气——我们的和孩子的》</b>
+            <ul>
+              <li>无益的反应：<b>犀牛型</b>（冲撞攻击）与<b>刺猬型</b>（把感受藏起来）</li>
+              <li>学会控制怒气：① 找出根源（HALT）② 给自己时间冷静（按暂停键）③ 针对行为、不贴标签 ④ 说出"我"的感受</li>
+              <li>教导孩子管理怒气是<b>至少 18 年的漫长过程</b>：倾听找出根源、营造开诚布公的环境、以身作则化解冲突</li>
+              <li>父母犯错要道歉，孩子犯错要原谅</li>
+            </ul>
+          </div>
+        </div>
+        <div class="lesson-extra">
+          <details><summary>小组讨论</summary>
+            <ul>
+              <li>什么帮助你有效倾听孩子的负面情绪？</li>
+              <li>你在家中如何帮助孩子彼此和谐相处？</li>
+            </ul>
+          </details>
+          <details><summary>家庭作业</summary>
+            <ul>
+              <li>承认感受：为孩子的感受命名并如实反映（反映式聆听练习）</li>
+              <li>情景应对：心情不好、回家踢门的 8 岁男孩；超市里哭闹要糖果的 3 岁孩子</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div class="lesson-head">
+          <div class="lesson-no">5</div>
+          <div><h3>父母的长期目标</h3><div class="en">鼓励负责任 · 传递价值观与传统</div></div>
+        </div>
+        <div class="lesson-cols">
+          <div class="ep">
+            <b>上集《鼓励孩子负责任》</b>
+            <ul>
+              <li>为<b>健康的独立</b>而训练孩子：孩子不是父母的私有财产</li>
+              <li>这是为期 <b>18 年的渐进过程</b>——容许孩子自己做决定并从错误中学习</li>
+              <li>不健康控制的症状：① "直升机父母"完全控管生活 ② 过度要求竞争 ③ 日程排得太满 ④ 过度保护、总是救火</li>
+              <li>传递价值观，给孩子一个道德框架作为行为的依据</li>
+            </ul>
+          </div>
+          <div class="ep">
+            <b>下集《价值观与传统的传递》</b>
+            <ul>
+              <li><b>SMART 安全上网聪明守则</b>（Childnet International）</li>
+              <li><b>传递金钱观</b>：广告与名人文化的压力；零用钱的存、花、奉献；教导慷慨与延迟满足；示范健康的财物态度</li>
+              <li><b>弘扬家庭传统与惯例</b>：每日固定作息、每周"家庭之夜"、周末活动、每年（度假、生日、节日）——培养认同感与归属感，帮助孩子抵制同伴压力</li>
+              <li><b>信仰与价值观的传承</b></li>
+            </ul>
+          </div>
+        </div>
+        <div class="lesson-extra">
+          <details><summary>小组讨论</summary>
+            <ul>
+              <li>如何容许孩子从犯错中学习，又能保护他们？</li>
+              <li>你希望向孩子传递哪些价值观？如何传递？</li>
+              <li>"逐渐放手"练习中，哪一部分给你最大启发？</li>
+            </ul>
+          </details>
+          <details><summary>家庭作业</summary>
+            <ul>
+              <li>完成"逐渐放手"练习，列出可交还给孩子的责任</li>
+              <li>丢弃"不良"习惯（如边吃饭边看电视），培养每日／每周／每年的新惯例</li>
+              <li>练习：信仰与价值观的传承</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cp-sec alt" id="concepts">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>贯穿课程的核心概念</h2>
+        <p class="sub">来自来宾手册的图示与框架，是本课程最具代表性的教学工具。</p>
+      </div>
+
+      <div class="cp-grid c2">
+        <div class="concept sink">
+          <div class="ico">🛢️</div>
+          <h3>情感水槽</h3>
+          <p>每个孩子里面都有一个"情感水槽"。当它盈满时，孩子健康快乐地成长；当它快枯干时，孩子的行为就开始亮起红灯。父母的任务，就是用孩子能感受的方式，让水槽常保盈满。</p>
+        </div>
+        <div class="concept sink">
+          <div class="ico">⚖️</div>
+          <h3>无条件的爱 ＋ 立界限</h3>
+          <p>爱是管教的基础，界限是爱的形式。无条件的爱带来自信与安全感，清楚的界限培养自律、尊重权柄与安全感——两者缺一不可。</p>
+        </div>
+      </div>
+
+      <h3 style="margin:34px 0 16px">五种爱的语言</h3>
+      <div class="cp-grid c5">
+        <div class="concept lang"><div class="no">1</div><h3>肯定的言语</h3><p>多赞美做得好的事，少批评做不到的事；纠正但不谴责，对事不对人。</p></div>
+        <div class="concept lang"><div class="no">2</div><h3>爱的肢体接触</h3><p>对男孩女孩同样重要。拥抱、晚安吻、击掌——让关爱触摸成为日常。</p></div>
+        <div class="concept lang"><div class="no">3</div><h3>特别的时光</h3><p>让孩子参与计划；把时光变得特别而正式；定期与每个孩子单独"约会"。</p></div>
+        <div class="concept lang"><div class="no">4</div><h3>精心的礼物</h3><p>不必贵重，重在情感价值；不可用礼物取代言语、时间或触摸；教导延迟满足。</p></div>
+        <div class="concept lang"><div class="no">5</div><h3>贴心的行动</h3><p>教导孩子学会感谢；省察自己"做"与"不做"传递给孩子的信息。</p></div>
+      </div>
+
+      <h3 style="margin:34px 0 16px">四种养育风格（温暖 × 严格）</h3>
+      <div class="matrix">
+        <div class="corner"></div>
+        <div class="axis">严格</div>
+        <div class="axis">宽松</div>
+        <div class="corner">温暖</div>
+        <div class="style-cell best"><b>权柄型 ✅</b><p>温暖与严格兼备：关系亲密、界限清楚。研究表明这是最有利于孩子成长的风格。</p></div>
+        <div class="style-cell"><b>放任型</b><p>温暖但缺少界限：易被孩子支配，难以培养自律。</p></div>
+        <div class="corner">冷淡</div>
+        <div class="style-cell"><b>独裁型</b><p>严格但缺少温情：高压控制，孩子畏惧而难以亲近。</p></div>
+        <div class="style-cell"><b>忽略型</b><p>既不温暖也无界限：孩子缺少支持与方向。</p></div>
+      </div>
+
+      <h3 style="margin:34px 0 16px">HALT——不良行为的四个根源</h3>
+      <div class="halt">
+        <div class="h"><div class="big">H</div><div class="zh">饥饿</div><div class="en">Hungry</div><p>肚子饿了，情绪先崩溃</p></div>
+        <div class="h"><div class="big">A</div><div class="zh">焦虑</div><div class="en">Anxious</div><p>担心、害怕、压力积累</p></div>
+        <div class="h"><div class="big">L</div><div class="zh">寂寞</div><div class="en">Lonely</div><p>渴望关注与陪伴</p></div>
+        <div class="h"><div class="big">T</div><div class="zh">疲倦</div><div class="en">Tired</div><p>精力耗尽，失控前兆</p></div>
+      </div>
+
+      <h3 style="margin:34px 0 16px">处理怒气的两种无益反应</h3>
+      <div class="duo">
+        <div class="d"><div class="em">🦏</div><h3>犀牛型</h3><p>像犀牛一样横冲直撞：吼叫、批评、翻旧账，用攻击把情绪发泄出来，往往两败俱伤。</p></div>
+        <div class="d"><div class="em">🦔</div><h3>刺猬型</h3><p>像刺猬一样把真实感受蜷缩藏起来：冷战、沉默、压在心底。伤害并未消失，只是延迟爆发。</p></div>
+      </div>
+
+      <h3 style="margin:34px 0 16px">SMART 安全上网聪明守则</h3>
+      <div class="smart">
+        <div class="s"><div class="k">S</div><div><b>安全 Safe</b><p>不透露个人资料（姓名、地址、学校、电话），让父母知道你上什么网站。</p></div></div>
+        <div class="s"><div class="k">M</div><div><b>见面 Meeting</b><p>网络上认识的人可能不是他们自称的样子；要与网友见面，须有父母陪同。</p></div></div>
+        <div class="s"><div class="k">A</div><div><b>接收 Accepting</b><p>不打开陌生人发来的邮件、消息、链接或附件——可能是病毒或不良信息。</p></div></div>
+        <div class="s"><div class="k">R</div><div><b>可信度 Reliable</b><p>网上的信息不一定真实；在做决定前，先核对多方可靠来源。</p></div></div>
+        <div class="s"><div class="k">T</div><div><b>告诉 Tell</b><p>遇到让你不舒服、害怕或困扰的事，立即告诉值得信赖的大人。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cp-sec" id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>实用工具表</h2>
+        <p class="sub">摘自来宾手册第一课，供家庭参考使用。</p>
+      </div>
+      <div class="cp-grid c2">
+        <div class="tbl">
+          <caption>看电视时间限制表 <small>（来源：艾立克·西格玛博士）</small></caption>
+          <table>
+            <tr><th>年龄</th><th>建议时间</th></tr>
+            <tr><td>3 岁以下</td><td class="hl">不可暴露于电视荧幕前</td></tr>
+            <tr><td>3–7 岁</td><td>每天 30–60 分钟</td></tr>
+            <tr><td>7–12 岁</td><td>每天 60 分钟</td></tr>
+            <tr><td>12–15 岁</td><td>每天 90 分钟</td></tr>
+            <tr><td>16 岁以上</td><td>每天 2 小时</td></tr>
+          </table>
+        </div>
+        <div class="tbl">
+          <caption>建议睡眠时间表 <small>（摘自苏·帕嫚《拯救童年》）</small></caption>
+          <table>
+            <tr><th>年龄段</th><th>建议睡眠</th></tr>
+            <tr><td>婴儿（3–11 个月）</td><td>14–17 小时</td></tr>
+            <tr><td>幼儿（12–35 个月）</td><td>12–14 小时</td></tr>
+            <tr><td>儿童（3–6 岁）</td><td>11–13 小时</td></tr>
+            <tr><td>较大的孩子（7–11 岁）</td><td>10–11 小时</td></tr>
+          </table>
+        </div>
+      </div>
+      <blockquote class="quote-block">
+        "那些人类自古以来就乐于参与的活动——奔跑、攀爬、装扮、制作以及分享——被一种个人独自、长期久坐于荧幕前的生活型态所取代，这是科技革命带来的一大副作用。"
+        <span class="who">—— 苏·帕嫚（Sue Palmer）《拯救童年》（Toxic Childhood）</span>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="cp-sec alt" id="activities">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>39 种家庭活动 · 精选</h2>
+        <p class="sub">来宾手册收录了"全家可以一起玩的活动建议 39 项"，以下为节选——把玩耍还给家庭时间。</p>
+      </div>
+      <div class="acts">
+        <span>🍳 一起动手煎薄饼</span>
+        <span>🛼 溜滑轮（记得穿护具）</span>
+        <span>🏊 去游泳</span>
+        <span>🗺️ 规划一场寻宝游戏</span>
+        <span>📖 朗读一本好书</span>
+        <span>📷 一起看家庭相簿</span>
+        <span>🎙️ 录一段"家庭新闻"寄给亲友</span>
+        <span>🎲 玩全家都参与的桌上游戏</span>
+        <span>🎵 唱最爱的歌、用自制乐器伴奏</span>
+        <span>🖼️ 用旧杂志和纽扣做拼贴画</span>
+        <span>🌐 制作家庭网站</span>
+        <span>🐦 做一个鸟类喂食器</span>
+        <span>🎭 制作布偶、演一出布偶剧</span>
+        <span>🍌 烤带皮的香蕉（填巧克力）</span>
+        <span>👴 拜访长辈</span>
+        <span>🎧 一起听故事 CD</span>
+        <span>🖍️ 画彩色图画寄给祖父母</span>
+        <span>🏸 打羽毛球、篮球等球类</span>
+        <span>🏢 参观父母工作的地方</span>
+        <span>🌳 画家庭树、贴照片</span>
+        <span>🧍 画身体轮廓真人图像</span>
+        <span>🍂 秋天收集落叶压花</span>
+        <span>🌍 全家计划援助一个落后国家的孩子</span>
+        <span>🏘️ 散步认识小区</span>
+        <span>📔 用剪贴簿记录最爱的节日</span>
+        <span>🎬 演哑剧或玩比手画脚</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cp-sec" id="appendix">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>附录 · 延伸资源</h2>
+        <p class="sub">来自来宾手册附录：课程嘉宾、亲子教育专家与推荐阅读。</p>
+      </div>
+      <div class="ap-grid">
+        <div class="concept">
+          <div class="ico">👨‍👩‍👧‍👦</div>
+          <h3>课程嘉宾</h3>
+          <p>DVD 中受访的父母与孩子来自英国与中国的多元家庭背景——有单亲家庭、领养家庭、再婚家庭等。他们坦诚分享真实的挣扎与改变，让每一位父母都能在其中看见自己。</p>
+        </div>
+        <div class="concept">
+          <div class="ico">🎓</div>
+          <h3>亲子教育专家</h3>
+          <ul>
+            <li><b>哈利·班森</b>（Harry Benson）— 布里斯托尔社区家庭信托；《让我们粘在一起：新手父母关系簿》</li>
+            <li><b>卢欣达·菲尔</b>（Lucinda Fell）— Childnet International 儿童网络安全</li>
+            <li><b>葛妮丝·顾德</b>（Glynis Good）— 《当父母离婚：给青少年的支持、信息和鼓励》</li>
+            <li><b>茱莉·姜森</b>（Julie Johnson）— PSHE 顾问；《生气》《欺凌与帮派》</li>
+          </ul>
+        </div>
+        <div class="concept">
+          <div class="ico">📚</div>
+          <h3>推荐阅读</h3>
+          <ul>
+            <li>《亲子教育手册》（The Parenting Book）— 李力奇 &amp; 李希拉</li>
+            <li>《儿童圣经故事 365》— 派蒂·亚历山大</li>
+            <li>《如何爱你的孩子》— 罗斯·甘伯</li>
+            <li>《愤怒，爱的另一面》— 盖瑞·查普曼</li>
+            <li>《儿童爱之语》— 盖瑞·查普曼 &amp; 罗斯·甘伯</li>
+            <li>《是谁造了我？》— 梅尔康 &amp; 梅丽儿·东尼</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cp-sec alt" id="download">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="bar"></div>
+        <h2>课程资料下载</h2>
+        <p class="sub">本页内容整理自以下原版文档。</p>
+      </div>
+      <div class="dl">
+        <a href="亲子教育课程——儿童篇/亲子教育课程——儿童篇（带领者手册）.pdf" target="_blank" rel="noopener">亲子教育课程 · 儿童篇（带领者手册）<span class="ext">PDF</span></a>
+        <a href="亲子教育课程——儿童篇/来宾手册/正-RTF.rtf" target="_blank" rel="noopener">来宾手册 · 正册（可用 Word 打开）<span class="ext">RTF</span></a>
+        <a href="亲子教育课程——儿童篇/来宾手册/封面.pdf" target="_blank" rel="noopener">来宾手册 · 封面<span class="ext">PDF</span></a>
+        <a href="亲子教育课程——儿童篇/来宾手册/封底.pdf" target="_blank" rel="noopener">来宾手册 · 封底<span class="ext">PDF</span></a>
+      </div>
+      <div style="margin-top:26px; display:flex; gap:14px; flex-wrap:wrap">
+        <a class="btn btn-ac" href="course-teens.html">继续了解 · 青少年篇 →</a>
+        <a class="btn btn-ghost" href="../index.html">← 返回首页</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>亲子教育课程 · 儿童篇（The Parenting Children Course）｜李力奇 &amp; 李希拉 著 · 阿尔法翻译组 译 · 中国和平出版社</p>
+      <p><a href="../index.html">家庭教育资源库</a> · <a href="course-teens.html">青少年篇</a> · <a href="course-chance.html">青春的契机</a></p>
+    </div>
+  </footer>
+</body>
+</html>

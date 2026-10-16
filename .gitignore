@@ -9,6 +9,9 @@
 *.m4v
 *.ts
 
+# 富文本等大体积格式（rtf 单文件可达上百 MB）不入库、不部署
+*.rtf
+
 # Cloudflare Pages 单文件硬上限 20MB，以下超大 PDF 既不出库也不部署
 # （否则 wrangler pages deploy 会因单文件超限直接中止整个部署）
 books/006 《做儿女心管家》上册.pdf
