@@ -354,6 +354,13 @@ section.block { padding: 64px 0; }
 }
 .lec-source { color: var(--primary-dark); background: rgba(200,112,60,.12); }
 .lec-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.lec-link {
+  display: inline-flex; align-items: center; gap: 4px; margin-top: 14px;
+  font-weight: 700; color: #fff; background: var(--primary);
+  padding: 9px 16px; border-radius: 999px; text-decoration: none;
+  box-shadow: var(--shadow); transition: transform .15s ease, background .15s ease;
+}
+.lec-link:hover { transform: translateY(-2px); background: var(--primary-dark); }
 .lec-pending {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
   height: 220px; border-radius: 12px; background: var(--bg-soft); border: 1px dashed var(--line);

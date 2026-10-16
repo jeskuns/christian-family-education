@@ -126,6 +126,9 @@ const LECTURES = [
     desc: "融合教育学、心理学与社会学，帮助家长摆脱焦虑型育儿，重建松弛、信任的亲子关系。沈奕斐最具代表性的 parenting 课程。",
     file: "",
     localOnly: true,
+    url: "https://www.bilibili.com/video/BV149bY6jEQF/",
+    platform: "B站",
+    linkLabel: "前往观看",
   },
   {
     id: 3,
@@ -136,6 +139,9 @@ const LECTURES = [
     desc: "从社会学视角系统拆解家庭教育的底层逻辑：为什么我们越用力越焦虑？如何建立有边界又有温度的家庭教育。",
     file: "",
     localOnly: true,
+    url: "https://search.bilibili.com/all?keyword=%E6%B2%88%E5%A5%95%E6%96%90%20%E5%AE%B6%E5%BA%AD%E6%95%99%E8%82%B2%E8%AF%BE",
+    platform: "B站",
+    linkLabel: "前往观看",
   },
   {
     id: 4,
@@ -146,6 +152,9 @@ const LECTURES = [
     desc: "面向夫妻的关系课，讲透家庭系统中「夫妻关系是养育的根基」；夫妻关系顺了，孩子自然安稳。",
     file: "",
     localOnly: true,
+    url: "https://www.bilibili.com/video/BV13LHD6DEu5/",
+    platform: "B站",
+    linkLabel: "前往观看",
   },
   {
     id: 5,
@@ -156,6 +165,9 @@ const LECTURES = [
     desc: "用社会学的底层逻辑看亲密关系与爱情，跳出鸡汤与套路，理解关系背后的结构与选择。",
     file: "",
     localOnly: true,
+    url: "https://search.bilibili.com/all?keyword=%E6%B2%88%E5%A5%95%E6%96%90%20%E7%A4%BE%E4%BC%9A%E5%AD%A6%E7%88%B1%E6%83%85%E6%80%9D%E7%BB%B4%E8%AF%BE",
+    platform: "B站",
+    linkLabel: "前往观看",
   },
   {
     id: 6,
@@ -166,6 +178,9 @@ const LECTURES = [
     desc: "聚焦 11–18 岁青春期养育：叛逆、手机、早恋、学业压力，如何在不失控的前提下陪孩子度过挣扎期。",
     file: "",
     localOnly: true,
+    url: "https://search.bilibili.com/all?keyword=%E6%B2%88%E5%A5%95%E6%96%90%20%E9%9D%92%E6%98%A5%E6%9C%9F%E6%95%99%E8%82%B2%E8%AF%BE",
+    platform: "B站",
+    linkLabel: "前往观看",
   },
   {
     id: 7,
@@ -176,6 +191,9 @@ const LECTURES = [
     desc: "基于沈奕斐 2026 年新书《亲密由我》，系统讲解中国式亲密关系与性教育，填补许多家庭性教育的空白。",
     file: "",
     localOnly: true,
+    url: "https://www.iqiyi.com/v_olqb9xzt98.html",
+    platform: "爱奇艺",
+    linkLabel: "前往观看",
   },
   {
     id: 8,
@@ -186,6 +204,9 @@ const LECTURES = [
     desc: "沈奕斐与丈夫商建刚（执业律师）共同主持的播客，从社会学与法律双视角聊原生家庭、控制欲父母与亲密关系。代表单集：《原生家庭决定你的一生？如何与控制欲强的父母相处》。",
     file: "",
     localOnly: true,
+    url: "https://www.xiaoyuzhoufm.com/episode/6a1812757460cabdeb574b1f",
+    platform: "小宇宙",
+    linkLabel: "收听播客",
   },
 ];
 

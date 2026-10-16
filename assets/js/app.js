@@ -165,12 +165,16 @@
       media = `<div class="lec-pending"><span class="emo">🎬</span><div class="t">视频待补充</div>
         <div class="muted">${esc(le.source || "可于对应平台或本地资料库观看")}</div></div>`;
     }
+    const watch = le.url
+      ? `<a class="lec-link" href="${esc(le.url)}" target="_blank" rel="noopener">${esc(le.linkLabel || "前往观看")} →</a>`
+      : "";
     return `<div class="lecture-card">
       ${media}
       <div class="lecture-meta">
         <h3>${esc(le.title)}</h3>
         <p>${esc(le.desc)}</p>
         <div class="lec-tags">${speaker}${source}</div>
+        ${watch}
       </div>
     </div>`;
   }
