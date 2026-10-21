@@ -384,9 +384,23 @@ section.block { padding: 64px 0; }
 .back-link:hover { text-decoration: underline; }
 
 @media (max-width: 720px) {
+  .wrap { padding: 0 16px; }
+  .hero { padding: 52px 0 42px; }
+  .hero h1 { font-size: 2.1rem; letter-spacing: 0; }
+  .hero p { font-size: 1.02rem; margin-bottom: 24px; }
+  .stats { grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 32px; }
+  .stat { padding: 16px 10px; }
+  .stat .num { font-size: 1.7rem; }
+  .stat .label { font-size: .84rem; }
+  section.block { padding: 42px 0; }
+  .section-head { margin-bottom: 22px; }
+  .section-head h2 { font-size: 1.5rem; }
   .subpart-head { flex-wrap: wrap; gap: 8px; }
   .subpart-head .subpart-sub { width: 100%; margin-left: 24px; }
-  .hero-strip { grid-template-columns: repeat(2, 1fr); }
+  .hero-strip { grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 28px 0 6px; }
+  .hero-strip img { height: 118px; }
+  /* 5 张图排两列时会剩单张，让它整行铺满，避免半空一截 */
+  .hero-strip img:last-child:nth-child(odd) { grid-column: span 2; height: 96px; }
   .m-imgs img { height: 150px; }
   .entry-grid { grid-template-columns: repeat(2, 1fr); }
   .nav-toggle { display: block; }
