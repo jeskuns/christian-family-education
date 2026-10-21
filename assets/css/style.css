@@ -385,22 +385,35 @@ section.block { padding: 64px 0; }
 
 @media (max-width: 720px) {
   .wrap { padding: 0 16px; }
-  .hero { padding: 52px 0 42px; }
-  .hero h1 { font-size: 2.1rem; letter-spacing: 0; }
-  .hero p { font-size: 1.02rem; margin-bottom: 24px; }
-  .stats { grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 32px; }
-  .stat { padding: 16px 10px; }
-  .stat .num { font-size: 1.7rem; }
-  .stat .label { font-size: .84rem; }
-  section.block { padding: 42px 0; }
-  .section-head { margin-bottom: 22px; }
-  .section-head h2 { font-size: 1.5rem; }
+  .hero { padding: 44px 0 36px; }
+  .hero h1 { font-size: 1.85rem; letter-spacing: 0; }
+  .hero p { font-size: .95rem; margin-bottom: 22px; }
+  .stats { grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 28px; }
+  .stat { padding: 14px 8px; }
+  .stat .num { font-size: 1.55rem; }
+  .stat .label { font-size: .78rem; }
+  section.block { padding: 36px 0; }
+  .section-head { margin-bottom: 20px; }
+  .section-head h2 { font-size: 1.35rem; }
   .subpart-head { flex-wrap: wrap; gap: 8px; }
   .subpart-head .subpart-sub { width: 100%; margin-left: 24px; }
   .hero-strip { grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 28px 0 6px; }
   .hero-strip img { height: 118px; }
   /* 5 张图排两列时会剩单张，让它整行铺满，避免半空一截 */
   .hero-strip img:last-child:nth-child(odd) { grid-column: span 2; height: 96px; }
+  /* 书籍卡片：封面与文字同步缩小 */
+  .book-grid { gap: 12px; }
+  .book .cover { height: 168px; padding: 14px 12px 12px 16px; }
+  .book .cover .cover-title { font-size: .95rem; line-height: 1.4; }
+  .book .cover .cover-author { font-size: .72rem; }
+  .book .cover .fmt { font-size: .62rem; padding: 2px 7px; top: 10px; right: 9px; }
+  .book .cover .fmt.local { top: 36px; }
+  .book .body { padding: 10px 12px 12px; }
+  .book .local-note { font-size: .7rem; }
+  .chip { padding: 6px 12px; font-size: .86rem; }
+  .search input { font-size: .9rem; width: 100%; }
+  .search { flex: 1 1 100%; margin-left: 0; }
+  .section-head .sub { font-size: .88rem; }
   .m-imgs img { height: 150px; }
   .entry-grid { grid-template-columns: repeat(2, 1fr); }
   .nav-toggle { display: block; }
