@@ -1,0 +1,85 @@
+# 林前家庭教育 · 信息源（默认来源，持续监控新书与家庭类讲座）
+# category 取值即「类型」: book(新书) / lecture(讲座)
+# parser: news_search 用 Google News / GDELT 检索；GDELT 会抓取原页补全封面与简介
+#
+# 说明：
+#   - 以关键词在 Google News / GDELT 发现基督教世界新出版的儿童 / 青少年 / 家庭教育类书籍。
+#   - 讲座类监控福音派家庭、婚姻、亲子类讲座（含 YouTube 等平台），给出观看链接。
+#   - 可按需增删源、调整关键词，或后续接入具体出版社 RSS / 讲座频道。
+sources:
+  - name: 基督教兒童教育新書
+    url: https://news.google.com/rss/search
+    category: book
+    parser: news_search
+    language: zh
+    country: CN
+    max_items: 12
+    extra:
+      provider: gdelt
+      query: "基督教 兒童 教育 新書 出版"
+
+  - name: 福音派親子教養書
+    url: https://news.google.com/rss/search
+    category: book
+    parser: news_search
+    language: zh
+    country: CN
+    max_items: 12
+    extra:
+      provider: gdelt
+      query: "福音派 親子 教養 書 推薦"
+
+  - name: 家庭教育基督教出版
+    url: https://news.google.com/rss/search
+    category: book
+    parser: news_search
+    language: zh
+    country: CN
+    max_items: 8
+    extra:
+      provider: google
+      query: "家庭教育 基督教 出版 新書"
+
+  - name: Christian children education book
+    url: https://news.google.com/rss/search
+    category: book
+    parser: news_search
+    language: en
+    country: US
+    max_items: 8
+    extra:
+      provider: gdelt
+      query: "Christian children education book new release"
+
+  - name: 福音派家庭講座
+    url: https://news.google.com/rss/search
+    category: lecture
+    parser: news_search
+    language: zh
+    country: CN
+    max_items: 12
+    extra:
+      provider: google
+      query: "福音派 家庭 講座"
+
+  - name: 基督教婚姻家庭講座
+    url: https://news.google.com/rss/search
+    category: lecture
+    parser: news_search
+    language: zh
+    country: CN
+    max_items: 10
+    extra:
+      provider: gdelt
+      query: "基督教 婚姻 家庭 講座"
+
+  - name: Christian family seminar
+    url: https://news.google.com/rss/search
+    category: lecture
+    parser: news_search
+    language: en
+    country: US
+    max_items: 8
+    extra:
+      provider: gdelt
+      query: "Christian family seminar lecture"
