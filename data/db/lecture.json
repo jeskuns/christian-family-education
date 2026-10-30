@@ -2,7 +2,7 @@
   "category": "lecture",
   "label": "lecture",
   "count": 3,
-  "updated_at": "2026-10-30T08:24:39.907548+08:00",
+  "updated_at": "2026-10-30T09:02:03.067942+08:00",
   "articles": [
     {
       "title": "廿一世纪家庭的挑战与展望 Saunders：将家庭的爱散发出去 （5月12日消息）",
@@ -25,7 +25,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:24:12.610955",
+      "fetched_at": "2026-10-30T00:59:53.287966",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -55,7 +55,7 @@
         "跨性别"
       ],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:24:12.611197",
+      "fetched_at": "2026-10-30T00:59:53.288197",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",

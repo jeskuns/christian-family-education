@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-10-30T08:24:39.907086+08:00",
-  "total": 5,
-  "featured_count": 5,
+  "updated_at": "2026-10-30T09:02:03.067049+08:00",
+  "total": 6,
+  "featured_count": 6,
   "categories": {
     "lecture": 3,
-    "book": 2
+    "book": 3
   },
   "regions": {},
   "sources": {
     "基督教婚姻家庭講座": 2,
     "Christian family seminar": 1,
-    "Christian children education book": 2
+    "Christian children education book": 3
   },
   "articles": [
     {
@@ -34,7 +34,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:24:12.610955",
+      "fetched_at": "2026-10-30T00:59:53.287966",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -64,7 +64,7 @@
         "跨性别"
       ],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:24:12.611197",
+      "fetched_at": "2026-10-30T00:59:53.288197",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -120,7 +120,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:24:13.306145",
+      "fetched_at": "2026-10-30T00:59:52.769052",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -153,6 +153,34 @@
         "provider": "google_news",
         "query": "Christian children education book new release",
         "publisher": "Military.com"
+      }
+    },
+    {
+      "title": "US military base schools put new emphasis on Western civilization and Christianity",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONl83NnFuVGJibGZHZVBYS2hpMTc2QVhnTmlkdVdRUHNITng3bi1iaU81eTRzNTRPYkRJRTBNY014ZlJ6MXo4Zkd2aVcwWW9zN2lBRWJvNkFrMUFvSVduVWtLZEhmOVJKTFY1VV9LY1diMjNZS3BhQ3JRQWJzempHWnJfMU1MQ0RTcUZQWUhDMUtxdUxhZjlER2lWT3BaRjNJelQ4MUhxNW55OTdCYnpSRTdUaFRGcFlkdUlIMnRTZ2NEVVFianZZTHZscE9WTmExTXE4aW5RYWlmZWxUbkF4WjFxOA?oc=5",
+      "category": "book",
+      "source": "Christian children education book",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-08-14",
+      "summary": "US military base schools put new emphasis on Western civilization and Christianity Federal News Network",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Federal News Network",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T00:59:52.769193",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian children education book new release",
+        "publisher": "Federal News Network"
       }
     }
   ],
@@ -178,7 +206,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:24:12.610955",
+      "fetched_at": "2026-10-30T00:59:53.287966",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -208,7 +236,7 @@
         "跨性别"
       ],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:24:12.611197",
+      "fetched_at": "2026-10-30T00:59:53.288197",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -264,7 +292,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:24:13.306145",
+      "fetched_at": "2026-10-30T00:59:52.769052",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -297,6 +325,34 @@
         "provider": "google_news",
         "query": "Christian children education book new release",
         "publisher": "Military.com"
+      }
+    },
+    {
+      "title": "US military base schools put new emphasis on Western civilization and Christianity",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONl83NnFuVGJibGZHZVBYS2hpMTc2QVhnTmlkdVdRUHNITng3bi1iaU81eTRzNTRPYkRJRTBNY014ZlJ6MXo4Zkd2aVcwWW9zN2lBRWJvNkFrMUFvSVduVWtLZEhmOVJKTFY1VV9LY1diMjNZS3BhQ3JRQWJzempHWnJfMU1MQ0RTcUZQWUhDMUtxdUxhZjlER2lWT3BaRjNJelQ4MUhxNW55OTdCYnpSRTdUaFRGcFlkdUlIMnRTZ2NEVVFianZZTHZscE9WTmExTXE4aW5RYWlmZWxUbkF4WjFxOA?oc=5",
+      "category": "book",
+      "source": "Christian children education book",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-08-14",
+      "summary": "US military base schools put new emphasis on Western civilization and Christianity Federal News Network",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Federal News Network",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T00:59:52.769193",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian children education book new release",
+        "publisher": "Federal News Network"
       }
     }
   ]

@@ -1,8 +1,8 @@
 {
   "category": "book",
   "label": "book",
-  "count": 2,
-  "updated_at": "2026-10-30T08:24:39.907694+08:00",
+  "count": 3,
+  "updated_at": "2026-10-30T09:02:03.068277+08:00",
   "articles": [
     {
       "title": "Barna book argues worldview gap explains why many Christians think like the culture",
@@ -25,7 +25,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:24:13.306145",
+      "fetched_at": "2026-10-30T00:59:52.769052",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -58,6 +58,34 @@
         "provider": "google_news",
         "query": "Christian children education book new release",
         "publisher": "Military.com"
+      }
+    },
+    {
+      "title": "US military base schools put new emphasis on Western civilization and Christianity",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONl83NnFuVGJibGZHZVBYS2hpMTc2QVhnTmlkdVdRUHNITng3bi1iaU81eTRzNTRPYkRJRTBNY014ZlJ6MXo4Zkd2aVcwWW9zN2lBRWJvNkFrMUFvSVduVWtLZEhmOVJKTFY1VV9LY1diMjNZS3BhQ3JRQWJzempHWnJfMU1MQ0RTcUZQWUhDMUtxdUxhZjlER2lWT3BaRjNJelQ4MUhxNW55OTdCYnpSRTdUaFRGcFlkdUlIMnRTZ2NEVVFianZZTHZscE9WTmExTXE4aW5RYWlmZWxUbkF4WjFxOA?oc=5",
+      "category": "book",
+      "source": "Christian children education book",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-08-14",
+      "summary": "US military base schools put new emphasis on Western civilization and Christianity Federal News Network",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Federal News Network",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T00:59:52.769193",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian children education book new release",
+        "publisher": "Federal News Network"
       }
     }
   ]
