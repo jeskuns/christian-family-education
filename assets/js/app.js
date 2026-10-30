@@ -72,7 +72,7 @@
         const localOnly = LOCAL_ONLY_BOOKS.indexOf(b.id) !== -1;
         return `
         <div class="book${localOnly ? " local-only" : ""}" data-id="${b.id}" role="button" tabindex="0">
-          <div class="cover" style="background:linear-gradient(135deg, ${c.color}, ${c.color}aa)">
+          <div class="cover" style="background-image:${b.img ? `url('${esc(b.img)}'), ` : ''}url('assets/img/book-placeholder.svg'), linear-gradient(135deg, ${c.color}, ${c.color}aa)">
             <span class="fmt">${esc(fmt)}</span>
             ${localOnly ? '<span class="fmt local">仅本地</span>' : ""}
             <span class="cat-icon">${c.icon}</span>

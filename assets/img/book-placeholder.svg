@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="520" viewBox="0 0 400 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3e7d6"/>
+      <stop offset="1" stop-color="#e7d2b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="520" fill="url(#bg)"/>
+  <g transform="translate(200,205)" stroke="#c8703c" stroke-width="8" fill="#ffffff" stroke-linejoin="round">
+    <path d="M-92,44 C-52,2 -22,2 0,34 C22,2 52,2 92,44 L92,96 C52,58 22,58 0,86 C-22,58 -52,58 -92,96 Z"/>
+  </g>
+  <g transform="translate(200,360)" fill="#a85728">
+    <rect x="-7" y="-48" width="14" height="96" rx="3"/>
+    <rect x="-34" y="-22" width="68" height="14" rx="3"/>
+  </g>
+  <text x="200" y="472" text-anchor="middle" font-family="'Songti SC','STSong',serif" font-size="27" fill="#7a4a22" opacity="0.82">信仰 · 教养</text>
+</svg>
