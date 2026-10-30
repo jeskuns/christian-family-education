@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-10-30T10:09:50.512639+08:00",
+  "updated_at": "2026-10-30T11:50:28.245542+08:00",
   "total": 7,
   "featured_count": 7,
   "categories": {
@@ -34,7 +34,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T02:09:40.614846",
+      "fetched_at": "2026-10-30T03:50:19.864347",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -64,7 +64,7 @@
         "跨性别"
       ],
       "priority": 2,
-      "fetched_at": "2026-10-30T02:09:40.615199",
+      "fetched_at": "2026-10-30T03:50:19.864718",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -120,7 +120,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T02:09:40.615369",
+      "fetched_at": "2026-10-30T03:50:19.864883",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -148,7 +148,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T02:09:41.053669",
+      "fetched_at": "2026-10-30T03:50:20.636604",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -191,8 +191,8 @@
       "source_url": "https://news.google.com/rss/search",
       "published": "2026-08-14",
       "summary": "US military base schools put new emphasis on Western civilization and Christianity Federal News Network",
-      "summary_zh": "",
-      "title_zh": "",
+      "summary_zh": "美军基地学校重新强调西方文明和基督教联邦新闻网",
+      "title_zh": "美军基地学校重新强调西方文明和基督教",
       "content": "",
       "content_zh": "",
       "image": "",
@@ -204,7 +204,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:59:52.769193",
+      "fetched_at": "2026-10-30T03:50:20.636817",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -234,7 +234,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T02:09:40.614846",
+      "fetched_at": "2026-10-30T03:50:19.864347",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -264,7 +264,7 @@
         "跨性别"
       ],
       "priority": 2,
-      "fetched_at": "2026-10-30T02:09:40.615199",
+      "fetched_at": "2026-10-30T03:50:19.864718",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -320,7 +320,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T02:09:40.615369",
+      "fetched_at": "2026-10-30T03:50:19.864883",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -348,7 +348,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T02:09:41.053669",
+      "fetched_at": "2026-10-30T03:50:20.636604",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -391,8 +391,8 @@
       "source_url": "https://news.google.com/rss/search",
       "published": "2026-08-14",
       "summary": "US military base schools put new emphasis on Western civilization and Christianity Federal News Network",
-      "summary_zh": "",
-      "title_zh": "",
+      "summary_zh": "美军基地学校重新强调西方文明和基督教联邦新闻网",
+      "title_zh": "美军基地学校重新强调西方文明和基督教",
       "content": "",
       "content_zh": "",
       "image": "",
@@ -404,7 +404,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:59:52.769193",
+      "fetched_at": "2026-10-30T03:50:20.636817",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",

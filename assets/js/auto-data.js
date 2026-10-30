@@ -1,5 +1,5 @@
 window.AUTO_DATA = {
- "updated_at": "2026-10-30T10:09:50.512639+08:00",
+ "updated_at": "2026-10-30T11:50:28.245542+08:00",
  "books": [
   {
    "kind": "book",
@@ -32,9 +32,9 @@ window.AUTO_DATA = {
   {
    "kind": "book",
    "kind_label": "新书",
-   "title": "US military base schools put new emphasis on Western civilization and Christianity",
-   "title_original": "",
-   "summary": "US military base schools put new emphasis on Western civilization and Christianity Federal News Network",
+   "title": "美军基地学校重新强调西方文明和基督教",
+   "title_original": "US military base schools put new emphasis on Western civilization and Christianity",
+   "summary": "美军基地学校重新强调西方文明和基督教联邦新闻网",
    "content": "",
    "image": "",
    "source": "Christian children education book",

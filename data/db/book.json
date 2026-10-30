@@ -2,7 +2,7 @@
   "category": "book",
   "label": "book",
   "count": 3,
-  "updated_at": "2026-10-30T10:09:50.513845+08:00",
+  "updated_at": "2026-10-30T11:50:28.246610+08:00",
   "articles": [
     {
       "title": "Barna book argues worldview gap explains why many Christians think like the culture",
@@ -25,7 +25,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T02:09:41.053669",
+      "fetched_at": "2026-10-30T03:50:20.636604",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -68,8 +68,8 @@
       "source_url": "https://news.google.com/rss/search",
       "published": "2026-08-14",
       "summary": "US military base schools put new emphasis on Western civilization and Christianity Federal News Network",
-      "summary_zh": "",
-      "title_zh": "",
+      "summary_zh": "美军基地学校重新强调西方文明和基督教联邦新闻网",
+      "title_zh": "美军基地学校重新强调西方文明和基督教",
       "content": "",
       "content_zh": "",
       "image": "",
@@ -81,7 +81,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:59:52.769193",
+      "fetched_at": "2026-10-30T03:50:20.636817",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",

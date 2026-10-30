@@ -20,7 +20,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:30.175782",
+    "fetched_at": "2026-10-30T03:50:07.617825",
     "extra": {
       "provider": "google_news",
       "query": "福音派 家庭 講座",
@@ -48,7 +48,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:30.176014",
+    "fetched_at": "2026-10-30T03:50:07.618044",
     "extra": {
       "provider": "google_news",
       "query": "福音派 家庭 講座",
@@ -76,63 +76,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:30.176196",
-    "extra": {
-      "provider": "google_news",
-      "query": "福音派 家庭 講座",
-      "publisher": "《時代論壇》Christian Times"
-    }
-  },
-  {
-    "title": "建立子女門徒生命：九成父母理念與實際存差距",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1UnJZbEJoaXhQajVlZWpZWklNU0xTWmFsT3MtZi1BYWtiYjBLeXpvSXBlOTltMDQ3d2VPbV9LWml6SzBwSDNqbEZpY0JPNHNncm1QY21Sei00cmtmQkduUWV0YXpRM0xFa21iSEY4cw?oc=5",
-    "category": "lecture",
-    "source": "福音派家庭講座",
-    "source_url": "https://news.google.com/rss/search",
-    "published": "2024-09-09",
-    "summary": "建立子女門徒生命：九成父母理念與實際存差距 基督日報",
-    "summary_zh": "",
-    "title_zh": "",
-    "content": "",
-    "content_zh": "",
-    "image": "",
-    "author": "基督日報",
-    "tags": [],
-    "language": "zh",
-    "country": "CN",
-    "region": "",
-    "stance": "evangelical",
-    "flags": [],
-    "priority": 2,
-    "fetched_at": "2026-10-30T02:09:30.176355",
-    "extra": {
-      "provider": "google_news",
-      "query": "福音派 家庭 講座",
-      "publisher": "基督日報"
-    }
-  },
-  {
-    "title": "「教会‧圣礼‧政治」讲座赵崇明指教会需检视圣礼的重要性 （9月21日消息）",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOakxaNi1vc2xveHJCSnFQdGFlS0JfUTk2MXNFQmlsd05ILUUtVXBITmctblBOV3VUOUR3eVRSZzBNdF9ZdGZ3Wks5aFZneHZkbjN5VXhocUxjSU9mZ0VBaFJaRGRzYlpqc1FhNzVyY19oTF9WaDZCdXZpS0xfOVlKal9WRldkT25MbGd1NGtfOWtkWTdra1N3Nng1U0NKNFB1QWZPTm9IQUxCSENCa0FrdA?oc=5",
-    "category": "lecture",
-    "source": "福音派家庭講座",
-    "source_url": "https://news.google.com/rss/search",
-    "published": "2016-09-21",
-    "summary": "「教会‧圣礼‧政治」讲座赵崇明指教会需检视圣礼的重要性 （9月21日消息） 《時代論壇》Christian Times",
-    "summary_zh": "",
-    "title_zh": "",
-    "content": "",
-    "content_zh": "",
-    "image": "",
-    "author": "《時代論壇》Christian Times",
-    "tags": [],
-    "language": "zh",
-    "country": "CN",
-    "region": "",
-    "stance": "evangelical",
-    "flags": [],
-    "priority": 2,
-    "fetched_at": "2026-10-30T02:09:30.176545",
+    "fetched_at": "2026-10-30T03:50:07.618217",
     "extra": {
       "provider": "google_news",
       "query": "福音派 家庭 講座",
@@ -160,11 +104,39 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:30.176702",
+    "fetched_at": "2026-10-30T03:50:07.618380",
     "extra": {
       "provider": "google_news",
       "query": "福音派 家庭 講座",
       "publisher": "基督日報"
+    }
+  },
+  {
+    "title": "「教会‧圣礼‧政治」讲座赵崇明指教会需检视圣礼的重要性 （9月21日消息）",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOakxaNi1vc2xveHJCSnFQdGFlS0JfUTk2MXNFQmlsd05ILUUtVXBITmctblBOV3VUOUR3eVRSZzBNdF9ZdGZ3Wks5aFZneHZkbjN5VXhocUxjSU9mZ0VBaFJaRGRzYlpqc1FhNzVyY19oTF9WaDZCdXZpS0xfOVlKal9WRldkT25MbGd1NGtfOWtkWTdra1N3Nng1U0NKNFB1QWZPTm9IQUxCSENCa0FrdA?oc=5",
+    "category": "lecture",
+    "source": "福音派家庭講座",
+    "source_url": "https://news.google.com/rss/search",
+    "published": "2016-09-21",
+    "summary": "「教会‧圣礼‧政治」讲座赵崇明指教会需检视圣礼的重要性 （9月21日消息） 《時代論壇》Christian Times",
+    "summary_zh": "",
+    "title_zh": "",
+    "content": "",
+    "content_zh": "",
+    "image": "",
+    "author": "《時代論壇》Christian Times",
+    "tags": [],
+    "language": "zh",
+    "country": "CN",
+    "region": "",
+    "stance": "evangelical",
+    "flags": [],
+    "priority": 2,
+    "fetched_at": "2026-10-30T03:50:07.618555",
+    "extra": {
+      "provider": "google_news",
+      "query": "福音派 家庭 講座",
+      "publisher": "《時代論壇》Christian Times"
     }
   },
   {
@@ -188,7 +160,35 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:30.176887",
+    "fetched_at": "2026-10-30T03:50:07.618758",
+    "extra": {
+      "provider": "google_news",
+      "query": "福音派 家庭 講座",
+      "publisher": "《時代論壇》Christian Times"
+    }
+  },
+  {
+    "title": "富勒神学院真理书房等主办 「华人教会正统信仰」讲座（1月28日消息）",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMWdUUkQ5eTZqTFZPRHNxOTNqTnd5Z1ZOdGc5LW9EZ0dya0FaM3Y5SWVfMjY0dzVBYmlUTF9Yb1hrSWVyV242dk1BQXV4Ym1aRDA0S2VEQUdnSEdjaHQwYldWR040enFRQS1hYXF3QnZEY25sTUZHOENoNUdlT1Zyc29mdkduamFISF95Q0NuZUZHa3lwYXZIMzdHajFmak5uaUcyR1lBWnNYNUNPOXlCSg?oc=5",
+    "category": "lecture",
+    "source": "福音派家庭講座",
+    "source_url": "https://news.google.com/rss/search",
+    "published": "2007-01-28",
+    "summary": "富勒神学院真理书房等主办 「华人教会正统信仰」讲座（1月28日消息） 《時代論壇》Christian Times",
+    "summary_zh": "",
+    "title_zh": "",
+    "content": "",
+    "content_zh": "",
+    "image": "",
+    "author": "《時代論壇》Christian Times",
+    "tags": [],
+    "language": "zh",
+    "country": "CN",
+    "region": "",
+    "stance": "evangelical",
+    "flags": [],
+    "priority": 2,
+    "fetched_at": "2026-10-30T03:50:07.618915",
     "extra": {
       "provider": "google_news",
       "query": "福音派 家庭 講座",
@@ -216,7 +216,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:30.192955",
+    "fetched_at": "2026-10-30T03:50:07.623877",
     "extra": {
       "provider": "google_news",
       "query": "家庭教育 基督教 出版 新書",
@@ -244,7 +244,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.614846",
+    "fetched_at": "2026-10-30T03:50:19.864347",
     "extra": {
       "provider": "google_news",
       "query": "基督教 婚姻 家庭 講座",
@@ -272,7 +272,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.615030",
+    "fetched_at": "2026-10-30T03:50:19.864528",
     "extra": {
       "provider": "google_news",
       "query": "基督教 婚姻 家庭 講座",
@@ -302,7 +302,7 @@
       "跨性别"
     ],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.615199",
+    "fetched_at": "2026-10-30T03:50:19.864718",
     "extra": {
       "provider": "google_news",
       "query": "基督教 婚姻 家庭 講座",
@@ -330,7 +330,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.615369",
+    "fetched_at": "2026-10-30T03:50:19.864883",
     "extra": {
       "provider": "google_news",
       "query": "基督教 婚姻 家庭 講座",
@@ -358,7 +358,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.615569",
+    "fetched_at": "2026-10-30T03:50:19.865039",
     "extra": {
       "provider": "google_news",
       "query": "基督教 婚姻 家庭 講座",
@@ -386,7 +386,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.615734",
+    "fetched_at": "2026-10-30T03:50:19.865189",
     "extra": {
       "provider": "google_news",
       "query": "基督教 婚姻 家庭 講座",
@@ -414,7 +414,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.615887",
+    "fetched_at": "2026-10-30T03:50:19.865334",
     "extra": {
       "provider": "google_news",
       "query": "基督教 婚姻 家庭 講座",
@@ -442,7 +442,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.616040",
+    "fetched_at": "2026-10-30T03:50:19.865487",
     "extra": {
       "provider": "google_news",
       "query": "基督教 婚姻 家庭 講座",
@@ -470,7 +470,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.616188",
+    "fetched_at": "2026-10-30T03:50:19.865655",
     "extra": {
       "provider": "google_news",
       "query": "基督教 婚姻 家庭 講座",
@@ -498,7 +498,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.616338",
+    "fetched_at": "2026-10-30T03:50:19.865817",
     "extra": {
       "provider": "google_news",
       "query": "基督教 婚姻 家庭 講座",
@@ -526,7 +526,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.643034",
+    "fetched_at": "2026-10-30T03:50:20.369790",
     "extra": {
       "provider": "google_news",
       "query": "基督教 兒童 教育 新書 出版",
@@ -554,7 +554,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.643215",
+    "fetched_at": "2026-10-30T03:50:20.369972",
     "extra": {
       "provider": "google_news",
       "query": "基督教 兒童 教育 新書 出版",
@@ -582,7 +582,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.689922",
+    "fetched_at": "2026-10-30T03:50:20.420633",
     "extra": {
       "provider": "google_news",
       "query": "Christian family seminar lecture",
@@ -610,7 +610,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.690109",
+    "fetched_at": "2026-10-30T03:50:20.420816",
     "extra": {
       "provider": "google_news",
       "query": "Christian family seminar lecture",
@@ -638,7 +638,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.690272",
+    "fetched_at": "2026-10-30T03:50:20.420973",
     "extra": {
       "provider": "google_news",
       "query": "Christian family seminar lecture",
@@ -666,7 +666,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.690430",
+    "fetched_at": "2026-10-30T03:50:20.421127",
     "extra": {
       "provider": "google_news",
       "query": "Christian family seminar lecture",
@@ -694,7 +694,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.690624",
+    "fetched_at": "2026-10-30T03:50:20.421287",
     "extra": {
       "provider": "google_news",
       "query": "Christian family seminar lecture",
@@ -722,7 +722,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.690792",
+    "fetched_at": "2026-10-30T03:50:20.421445",
     "extra": {
       "provider": "google_news",
       "query": "Christian family seminar lecture",
@@ -750,7 +750,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.690968",
+    "fetched_at": "2026-10-30T03:50:20.421632",
     "extra": {
       "provider": "google_news",
       "query": "Christian family seminar lecture",
@@ -778,7 +778,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:40.691134",
+    "fetched_at": "2026-10-30T03:50:20.421801",
     "extra": {
       "provider": "google_news",
       "query": "Christian family seminar lecture",
@@ -806,11 +806,39 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:41.053669",
+    "fetched_at": "2026-10-30T03:50:20.636604",
     "extra": {
       "provider": "google_news",
       "query": "Christian children education book new release",
       "publisher": "www.christiandaily.com"
+    }
+  },
+  {
+    "title": "US military base schools put new emphasis on Western civilization and Christianity",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONl83NnFuVGJibGZHZVBYS2hpMTc2QVhnTmlkdVdRUHNITng3bi1iaU81eTRzNTRPYkRJRTBNY014ZlJ6MXo4Zkd2aVcwWW9zN2lBRWJvNkFrMUFvSVduVWtLZEhmOVJKTFY1VV9LY1diMjNZS3BhQ3JRQWJzempHWnJfMU1MQ0RTcUZQWUhDMUtxdUxhZjlER2lWT3BaRjNJelQ4MUhxNW55OTdCYnpSRTdUaFRGcFlkdUlIMnRTZ2NEVVFianZZTHZscE9WTmExTXE4aW5RYWlmZWxUbkF4WjFxOA?oc=5",
+    "category": "book",
+    "source": "Christian children education book",
+    "source_url": "https://news.google.com/rss/search",
+    "published": "2026-08-14",
+    "summary": "US military base schools put new emphasis on Western civilization and Christianity Federal News Network",
+    "summary_zh": "美军基地学校重新强调西方文明和基督教联邦新闻网",
+    "title_zh": "美军基地学校重新强调西方文明和基督教",
+    "content": "",
+    "content_zh": "",
+    "image": "",
+    "author": "Federal News Network",
+    "tags": [],
+    "language": "en",
+    "country": "US",
+    "region": "",
+    "stance": "evangelical",
+    "flags": [],
+    "priority": 2,
+    "fetched_at": "2026-10-30T03:50:20.636817",
+    "extra": {
+      "provider": "google_news",
+      "query": "Christian children education book new release",
+      "publisher": "Federal News Network"
     }
   },
   {
@@ -834,67 +862,11 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:41.053857",
+    "fetched_at": "2026-10-30T03:50:20.636981",
     "extra": {
       "provider": "google_news",
       "query": "Christian children education book new release",
       "publisher": "newsroom.churchofjesuschrist.org"
-    }
-  },
-  {
-    "title": "68% of Ohio fourth graders are not proficient in reading, according to new study",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDdqbHlFRTYySW5lUVlqdkc1clhjT0tEanFnM041MHliRG9aVHNxRXVGbjR5Nm56d0d5X0VnMmpoMjl4RW9fQnc3UEFIS0Y5YldmMXVjeHlRT1pNRWt0am54NWNYaWc4elE1c1FPVWlNbDczT1hxdWloM05xc2k1UmtaNkpHZ0tQWGdKNnNxQ3lJeFRlZ2FOeUZ1QldaOXMzSTJzT0tTdFpXQklKRlVmMEZOLVphc1VRbGlXczBR?oc=5",
-    "category": "book",
-    "source": "Christian children education book",
-    "source_url": "https://news.google.com/rss/search",
-    "published": "2026-07-16",
-    "summary": "68% of Ohio fourth graders are not proficient in reading, according to new study Ohio Capital Journal",
-    "summary_zh": "根据新研究《俄亥俄州首都杂志》， 68%的俄亥俄州四年级学生不精通阅读",
-    "title_zh": "根据新的研究， 68%的俄亥俄州四年级学生不精通阅读",
-    "content": "",
-    "content_zh": "",
-    "image": "",
-    "author": "Ohio Capital Journal",
-    "tags": [],
-    "language": "en",
-    "country": "US",
-    "region": "",
-    "stance": "evangelical",
-    "flags": [],
-    "priority": 2,
-    "fetched_at": "2026-10-30T02:09:41.054027",
-    "extra": {
-      "provider": "google_news",
-      "query": "Christian children education book new release",
-      "publisher": "Ohio Capital Journal"
-    }
-  },
-  {
-    "title": "Texas education board approves Bible stories as required reading in public schools",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOFczZUxfNk9sTFgxNnpCYl8zWlJDZkJoVjB0SEJrb21LTmhxdDdJQnhxeE0yeEE2YllaYlpDREJaRkg0bW1rbEJ4OTZUN3lhMGRwMlkyMDVkR2lqY0RrT1EyaU1CMzB1dW5Gd3BmMEZGazJZdWJkUmkyeDNQUUd1aUdxenZ0dXRxQnpHSjlYNVdJRTJkMnlTZElHNHYtbG5zaDBScWRJWDFxSFJMZHJoVXlVaFVzMDlmQ1dSYlln0gHDAUFVX3lxTE96b2xfVFNaUjdsdHpWbGFqTjFKMGc3Y2F1Y3gtOTZwdmFXQW1ZY1BIb3BqUGpMUHpuN0RxSzluZ2JsS3phNWFOYllYeGNUSVM3c2NONUdjS0VmajAzRmpwZEwtdUd4TU1ycmNSdUdTX1VCYUlEY0dKN01rQ2lzSDZGN2Vhc2RWVWw2cXpBSkROeF9oRzNKV2xtMXI2eUstOXBqaTFhTW5uR3pHbGdSaEdITnRwMlh6U0JmcG1rX0NyUkt2NA?oc=5",
-    "category": "book",
-    "source": "Christian children education book",
-    "source_url": "https://news.google.com/rss/search",
-    "published": "2026-06-26",
-    "summary": "Texas education board approves Bible stories as required reading in public schools PBS",
-    "summary_zh": "德克萨斯州教育委员会批准在公立学校阅读圣经故事",
-    "title_zh": "德克萨斯州教育委员会批准公立学校按要求阅读圣经故事",
-    "content": "",
-    "content_zh": "",
-    "image": "",
-    "author": "PBS",
-    "tags": [],
-    "language": "en",
-    "country": "US",
-    "region": "",
-    "stance": "evangelical",
-    "flags": [],
-    "priority": 2,
-    "fetched_at": "2026-10-30T02:09:41.054187",
-    "extra": {
-      "provider": "google_news",
-      "query": "Christian children education book new release",
-      "publisher": "PBS"
     }
   },
   {
@@ -918,7 +890,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:41.054361",
+    "fetched_at": "2026-10-30T03:50:20.637155",
     "extra": {
       "provider": "google_news",
       "query": "Christian children education book new release",
@@ -926,19 +898,19 @@
     }
   },
   {
-    "title": "US Military Family Schools Put New Emphasis on Western Civilization and Christianity",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSnZCTHhwM0pabFhPMlc4SFVfSTN5bV92Y2dpdVdXb3FveEFjRW5LaUF6Ry1waldRU1dsT19SX0NfX25FOE9JVHNVQXg4TC1kRnN5eTlmOHdaTHZ1aWhfSXNJMWdTLTVkTkxnWmxFSU91WXhCM3FxTVpRbnVYTk1VTDdIYjA4aWYzOUVWc3ZwbVVSVi1TTXZzVGFoVWNxaEFKeWRPclczZGdBd214WlE?oc=5",
+    "title": "Texas education board approves Bible stories as required reading in public schools",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOFczZUxfNk9sTFgxNnpCYl8zWlJDZkJoVjB0SEJrb21LTmhxdDdJQnhxeE0yeEE2YllaYlpDREJaRkg0bW1rbEJ4OTZUN3lhMGRwMlkyMDVkR2lqY0RrT1EyaU1CMzB1dW5Gd3BmMEZGazJZdWJkUmkyeDNQUUd1aUdxenZ0dXRxQnpHSjlYNVdJRTJkMnlTZElHNHYtbG5zaDBScWRJWDFxSFJMZHJoVXlVaFVzMDlmQ1dSYlln0gHDAUFVX3lxTE96b2xfVFNaUjdsdHpWbGFqTjFKMGc3Y2F1Y3gtOTZwdmFXQW1ZY1BIb3BqUGpMUHpuN0RxSzluZ2JsS3phNWFOYllYeGNUSVM3c2NONUdjS0VmajAzRmpwZEwtdUd4TU1ycmNSdUdTX1VCYUlEY0dKN01rQ2lzSDZGN2Vhc2RWVWw2cXpBSkROeF9oRzNKV2xtMXI2eUstOXBqaTFhTW5uR3pHbGdSaEdITnRwMlh6U0JmcG1rX0NyUkt2NA?oc=5",
     "category": "book",
     "source": "Christian children education book",
     "source_url": "https://news.google.com/rss/search",
-    "published": "2026-08-14",
-    "summary": "US Military Family Schools Put New Emphasis on Western Civilization and Christianity Military.com",
-    "summary_zh": "美军家庭学校重新强调西方文明和基督教军事",
-    "title_zh": "美军家庭学校重新强调西方文明和基督教",
+    "published": "2026-06-26",
+    "summary": "Texas education board approves Bible stories as required reading in public schools PBS",
+    "summary_zh": "德克萨斯州教育委员会批准在公立学校阅读圣经故事",
+    "title_zh": "德克萨斯州教育委员会批准公立学校按要求阅读圣经故事",
     "content": "",
     "content_zh": "",
     "image": "",
-    "author": "Military.com",
+    "author": "PBS",
     "tags": [],
     "language": "en",
     "country": "US",
@@ -946,11 +918,11 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:41.054546",
+    "fetched_at": "2026-10-30T03:50:20.637316",
     "extra": {
       "provider": "google_news",
       "query": "Christian children education book new release",
-      "publisher": "Military.com"
+      "publisher": "PBS"
     }
   },
   {
@@ -974,7 +946,7 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:41.054706",
+    "fetched_at": "2026-10-30T03:50:20.637479",
     "extra": {
       "provider": "google_news",
       "query": "Christian children education book new release",
@@ -982,19 +954,19 @@
     }
   },
   {
-    "title": "New book calls churches to make child protection a gospel priority",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXJYUV9VS2UwQ1oyWW5pZkJXX25QZEtHWTdEaGdOY1kxelh2Um1keEQ3eUxkbWNwSzBmM0hfUS1abHVUcEhEeVktWTEzT3VrOHVlNkdNVF9CVHZDODEtbHhYWEVHVG4tSWJXUzlSckVWc043aUF1ZHBtSmxfdTJtdDJLcGgzRzBmVTN1THpMSTJKUkg4ME1neTdEMHhRU0tsSndhcA?oc=5",
+    "title": "Classic Christian Picture Books Every Family Should Read",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94UjlNemJLWG1LNXltWm91VWRRWEZheEY1T0Y0OUxqN19EZzdjMVRyc202WDVPQ3N3cjlNeGJkUGdpRDRNNDZKeTVXRGkySW8ybDZuQjkyMEtkSE1JdlVnc1lTazlaVWEyN2tScWdDd3NPOHY2?oc=5",
     "category": "book",
     "source": "Christian children education book",
     "source_url": "https://news.google.com/rss/search",
-    "published": "2026-07-01",
-    "summary": "New book calls churches to make child protection a gospel priority www.christiandaily.com",
-    "summary_zh": "新书呼吁教会将儿童保护作为福音的优先事项www.christiandaily.com",
-    "title_zh": "新书呼吁教会将儿童保护作为福音的优先事项",
+    "published": "2024-09-26",
+    "summary": "Classic Christian Picture Books Every Family Should Read The Gospel Coalition",
+    "summary_zh": "每个家庭都应该阅读的经典基督教图画书福音联盟",
+    "title_zh": "每个家庭都应该阅读的经典基督教图画书",
     "content": "",
     "content_zh": "",
     "image": "",
-    "author": "www.christiandaily.com",
+    "author": "The Gospel Coalition",
     "tags": [],
     "language": "en",
     "country": "US",
@@ -1002,11 +974,39 @@
     "stance": "evangelical",
     "flags": [],
     "priority": 2,
-    "fetched_at": "2026-10-30T02:09:41.054859",
+    "fetched_at": "2026-10-30T03:50:20.637649",
     "extra": {
       "provider": "google_news",
       "query": "Christian children education book new release",
-      "publisher": "www.christiandaily.com"
+      "publisher": "The Gospel Coalition"
+    }
+  },
+  {
+    "title": "Christian Writer Daniel Nayeri Dreams from Home",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYkVvOHJaT1JQcFI3S2hXcFIzWTJCbnNVLUx4WHpwblhVa3lyX0VLc29Ha19jbnNUN3hPU2Q1b3Z3aS1sMmdoSUd6Znh2Rm82NEtNbHBwcjZ3dVlHY0ZsbkRWM0J1b1c2bG1tRFF4NFJzMHVOYi1MdkJ3VzRnYkdmR1NGVF84bDJkWW1VQm85NWZhb0hkVk9leA?oc=5",
+    "category": "book",
+    "source": "Christian children education book",
+    "source_url": "https://news.google.com/rss/search",
+    "published": "2026-01-14",
+    "summary": "Christian Writer Daniel Nayeri Dreams from Home Christianity Today",
+    "summary_zh": "基督教作家丹尼尔·纳耶里（ Daniel Nayeri ）在家做梦今日基督教",
+    "title_zh": "基督教作家Daniel Nayeri在家做梦",
+    "content": "",
+    "content_zh": "",
+    "image": "",
+    "author": "Christianity Today",
+    "tags": [],
+    "language": "en",
+    "country": "US",
+    "region": "",
+    "stance": "evangelical",
+    "flags": [],
+    "priority": 2,
+    "fetched_at": "2026-10-30T03:50:20.637799",
+    "extra": {
+      "provider": "google_news",
+      "query": "Christian children education book new release",
+      "publisher": "Christianity Today"
     }
   }
 ]
