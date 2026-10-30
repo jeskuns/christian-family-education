@@ -1,5 +1,5 @@
 window.AUTO_DATA = {
- "updated_at": "2026-10-30T12:26:40.612214+08:00",
+ "updated_at": "2026-10-30T13:19:02.134895+08:00",
  "books": [
   {
    "kind": "book",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-10-30T12:26:40.612214+08:00",
+  "updated_at": "2026-10-30T13:19:02.134895+08:00",
   "total": 15,
   "featured_count": 15,
   "categories": {
@@ -120,7 +120,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:24:40.441715",
+      "fetched_at": "2026-10-30T05:18:58.913679",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -234,7 +234,7 @@
         "跨性别"
       ],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:24:40.442130",
+      "fetched_at": "2026-10-30T05:18:58.913813",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -374,7 +374,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:50:20.636604",
+      "fetched_at": "2026-10-30T05:18:58.788897",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -430,7 +430,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:50:20.636817",
+      "fetched_at": "2026-10-30T05:18:58.789155",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -686,7 +686,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:50:20.636604",
+      "fetched_at": "2026-10-30T05:18:58.788897",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -742,7 +742,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:50:20.636817",
+      "fetched_at": "2026-10-30T05:18:58.789155",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -770,7 +770,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:24:40.441715",
+      "fetched_at": "2026-10-30T05:18:58.913679",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -800,7 +800,7 @@
         "跨性别"
       ],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:24:40.442130",
+      "fetched_at": "2026-10-30T05:18:58.913813",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
