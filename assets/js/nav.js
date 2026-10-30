@@ -16,11 +16,14 @@
   const current = root.dataset.page || "";
   const currentLabel = (PAGES.find((p) => p.key === current) || {}).label || "";
 
-  // 顶部品牌栏
+  // 顶部品牌栏（PC 显示横向导航；手机隐藏，由底部 Tab 栏承担）
   root.classList.add("nav");
   root.innerHTML =
-    `<div class="wrap">` +
+    `<div class="wrap nav-inner">` +
       `<a class="brand" href="${base}index.html"><span class="logo">❤</span><span>家庭教育</span></a>` +
+      `<nav class="nav-links">` +
+        PAGES.map((p) => `<a href="${base}${p.href}" class="${p.key === current ? "active" : ""}">${p.label}</a>`).join("") +
+      `</nav>` +
       (currentLabel ? `<span class="nav-cur">${currentLabel}</span>` : "") +
     `</div>`;
 
