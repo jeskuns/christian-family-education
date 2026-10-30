@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-10-30T13:46:13.154191+08:00",
+  "updated_at": "2026-10-30T14:57:55.483844+08:00",
   "total": 15,
   "featured_count": 15,
   "categories": {
@@ -120,7 +120,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T05:46:09.945102",
+      "fetched_at": "2026-10-30T06:57:51.798060",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -234,7 +234,7 @@
         "跨性别"
       ],
       "priority": 2,
-      "fetched_at": "2026-10-30T05:46:09.945279",
+      "fetched_at": "2026-10-30T06:57:51.798141",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -318,7 +318,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T05:46:09.895249",
+      "fetched_at": "2026-10-30T06:57:52.191351",
       "extra": {
         "provider": "google_news",
         "query": "Christian family seminar lecture",
@@ -374,7 +374,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T05:46:09.937455",
+      "fetched_at": "2026-10-30T06:57:52.273520",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -402,7 +402,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T02:09:41.054546",
+      "fetched_at": "2026-10-30T06:57:52.273969",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -686,7 +686,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T05:46:09.937455",
+      "fetched_at": "2026-10-30T06:57:52.273520",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -714,7 +714,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T02:09:41.054546",
+      "fetched_at": "2026-10-30T06:57:52.273969",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -770,7 +770,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T05:46:09.945102",
+      "fetched_at": "2026-10-30T06:57:51.798060",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -800,7 +800,7 @@
         "跨性别"
       ],
       "priority": 2,
-      "fetched_at": "2026-10-30T05:46:09.945279",
+      "fetched_at": "2026-10-30T06:57:51.798141",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -828,7 +828,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T05:46:09.895249",
+      "fetched_at": "2026-10-30T06:57:52.191351",
       "extra": {
         "provider": "google_news",
         "query": "Christian family seminar lecture",
