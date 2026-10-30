@@ -1,0 +1,64 @@
+{
+  "category": "book",
+  "label": "book",
+  "count": 2,
+  "updated_at": "2026-10-30T08:24:39.907694+08:00",
+  "articles": [
+    {
+      "title": "Barna book argues worldview gap explains why many Christians think like the culture",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVTVDMUJ6aXhfNmZtUzBfeFA2Q0c1V3hwUjZsMzJrUnEyaFNrYVdzSFlHZTdOWU96eWN4cG1EQm1MUFZFYnMyTUpmd3ZXTHgwTkJodUJVLWNzbkdFSXlvNUFsaDFBc29obUdQdjQ4bWYtRmJnWmpJWWo0d3lpSGxieVJfTXFtSjRKUTlsamp5eGpqMWNpWjllOHBtYUtmMFdoRW5YS0w2SHR2R0psa01QT3F5bk1fVGRTeEQ0?oc=5",
+      "category": "book",
+      "source": "Christian children education book",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-08-19",
+      "summary": "Barna book argues worldview gap explains why many Christians think like the culture www.christiandaily.com",
+      "summary_zh": "巴纳书认为世界观的差距解释了为什么许多基督徒喜欢这种文化www.christiandaily.com",
+      "title_zh": "巴纳书认为世界观的差距解释了为什么许多基督徒认为喜欢这种文化",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "www.christiandaily.com",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T00:24:13.306145",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian children education book new release",
+        "publisher": "www.christiandaily.com"
+      }
+    },
+    {
+      "title": "US Military Family Schools Put New Emphasis on Western Civilization and Christianity",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSnZCTHhwM0pabFhPMlc4SFVfSTN5bV92Y2dpdVdXb3FveEFjRW5LaUF6Ry1waldRU1dsT19SX0NfX25FOE9JVHNVQXg4TC1kRnN5eTlmOHdaTHZ1aWhfSXNJMWdTLTVkTkxnWmxFSU91WXhCM3FxTVpRbnVYTk1VTDdIYjA4aWYzOUVWc3ZwbVVSVi1TTXZzVGFoVWNxaEFKeWRPclczZGdBd214WlE?oc=5",
+      "category": "book",
+      "source": "Christian children education book",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-08-14",
+      "summary": "US Military Family Schools Put New Emphasis on Western Civilization and Christianity Military.com",
+      "summary_zh": "美军家庭学校重新强调西方文明和基督教军事",
+      "title_zh": "美军家庭学校重新强调西方文明和基督教",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Military.com",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T00:24:13.306720",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian children education book new release",
+        "publisher": "Military.com"
+      }
+    }
+  ]
+}

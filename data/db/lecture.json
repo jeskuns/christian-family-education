@@ -1,0 +1,94 @@
+{
+  "category": "lecture",
+  "label": "lecture",
+  "count": 3,
+  "updated_at": "2026-10-30T08:24:39.907548+08:00",
+  "articles": [
+    {
+      "title": "廿一世纪家庭的挑战与展望 Saunders：将家庭的爱散发出去 （5月12日消息）",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRm9wNzlzd2dTVTBZZ1Q5ZkZRY1pSOElRUEpvV2gxYmlaQzVPcDRVM2R0aGR0NUF2OENGc3lFajBGWG9ZVENHZU1LdEdRZkRYMEdsbmQ0cm9EWWxFLUVmYV9VaDdPMGJOMGNOaHJyVXNuYmI3d1JVOUpNUnZYV3dkdTI5d0otdFliZC1ZLWxWR2xMbDZqeWNRdkpEa0tQR3NzZGl3UXFRQmN6UmRRY1JRdQ?oc=5",
+      "category": "lecture",
+      "source": "基督教婚姻家庭講座",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-21",
+      "summary": "廿一世纪家庭的挑战与展望 Saunders：将家庭的爱散发出去 （5月12日消息） 《時代論壇》Christian Times",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "《時代論壇》Christian Times",
+      "tags": [],
+      "language": "zh",
+      "country": "CN",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T00:24:12.610955",
+      "extra": {
+        "provider": "google_news",
+        "query": "基督教 婚姻 家庭 講座",
+        "publisher": "《時代論壇》Christian Times"
+      }
+    },
+    {
+      "title": "变性人婚姻权争议关启文忧判决成相类案件先例 （6月3日消息）",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMDUzOUVlLUVSb1QtRUp3aUl1SmwwR01OckM0S3VldEFTd0U0OE9ua1pZVHhkWEpua21XUGJwNFQzT2NBVWdpX2Zjel9JNzJSSGd6S3FHRVhNb2RNYTN3dkFlenRNc1RTWkVaaDUxTlpZWDJFUHNYT3p4RjYwbEVLSGY2bWJXSjl2YXFlTnJBeFFMZEJnZHA2WFlnam5KcFlNQmZ1bU0tU3lRQkVQT3k4UA?oc=5",
+      "category": "lecture",
+      "source": "基督教婚姻家庭講座",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-20",
+      "summary": "变性人婚姻权争议关启文忧判决成相类案件先例 （6月3日消息） 《時代論壇》Christian Times",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "《時代論壇》Christian Times",
+      "tags": [],
+      "language": "zh",
+      "country": "CN",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [
+        "跨性别"
+      ],
+      "priority": 2,
+      "fetched_at": "2026-10-30T00:24:12.611197",
+      "extra": {
+        "provider": "google_news",
+        "query": "基督教 婚姻 家庭 講座",
+        "publisher": "《時代論壇》Christian Times"
+      }
+    },
+    {
+      "title": "Thanks to vouchers, Orange’s private school enrollment soars",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbzZnZ1FZSHhlTFNEZHl1OGhHNnRURFB4STllbjlKeVFoQ0E5Qm5EeWNZVlIyajRjbEtpRU9XTXp2eFBKQjQ2U1g1UENfMmtyVF90UXdmSEdUbXFfRzNjQkY5blV6RzhQSmpFeFVHYUhrR2NXSmd5bFpETVRPQlVQTHBfNnlGUTM2X0kxQlVXWXg3VUw2N2VPU3pKM1p5d3NNYmo5cg?oc=5",
+      "category": "lecture",
+      "source": "Christian family seminar",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-03",
+      "summary": "Thanks to vouchers, Orange’s private school enrollment soars Orlando Sentinel",
+      "summary_zh": "凭借代用券， Orange的私立学校入学人数飙升Orlando Sentinel",
+      "title_zh": "凭借优惠券， Orange的私立学校入学率飙升",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Orlando Sentinel",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T00:24:12.767339",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian family seminar lecture",
+        "publisher": "Orlando Sentinel"
+      }
+    }
+  ]
+}
