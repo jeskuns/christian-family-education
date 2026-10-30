@@ -2,14 +2,14 @@
   "date": "2026-10-30",
   "total": 35,
   "categories": {
-    "lecture": 24,
-    "book": 11
+    "book": 11,
+    "lecture": 24
   },
   "sources": {
-    "福音派家庭講座": 6,
     "家庭教育基督教出版": 1,
-    "基督教婚姻家庭講座": 10,
+    "福音派家庭講座": 6,
     "基督教兒童教育新書": 2,
+    "基督教婚姻家庭講座": 10,
     "Christian family seminar": 8,
     "Christian children education book": 8
   },
