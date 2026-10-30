@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-10-30T09:02:03.067049+08:00",
-  "total": 6,
-  "featured_count": 6,
+  "updated_at": "2026-10-30T10:09:50.512639+08:00",
+  "total": 7,
+  "featured_count": 7,
   "categories": {
-    "lecture": 3,
+    "lecture": 4,
     "book": 3
   },
   "regions": {},
   "sources": {
-    "基督教婚姻家庭講座": 2,
+    "基督教婚姻家庭講座": 3,
     "Christian family seminar": 1,
     "Christian children education book": 3
   },
@@ -34,7 +34,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:59:53.287966",
+      "fetched_at": "2026-10-30T02:09:40.614846",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -64,7 +64,7 @@
         "跨性别"
       ],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:59:53.288197",
+      "fetched_at": "2026-10-30T02:09:40.615199",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -100,6 +100,34 @@
       }
     },
     {
+      "title": "基督教怡保长老会圣安得烈堂 9月20日办“越聊越远之家庭沟通升级指南”亲子讲座",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQUFNkNmFIRHRDdlBZa2lKWDYxSUFPdm9ncHFUeEs3SW5yU1JVYWJKUkxTaVNCM3Z5M3MyaVRpcEQ3dUgta3N6NXhiNGItN0M0cWIzRkhxWXpDNEw2UHcxUjcwa05SdDQ3UmFwcUpaYnBhMTZ4eVpkTkNEOEtHOHdSRmt6SGVfM2VBVVJlUXJ4YzhoMzRCbmt1N2ViSnFValBZOU45RU10S1k2WWg0aFYtRjU4T1B5Ulh2ckFVYWhhV0RyLVBKcDlvdjc3Wkx1NE1wV3UwcE5ldFhPRlBiR0VNZ3BDc2RhQXpNQmxiWVc3NjZKLUZNS1NTQXVoZlQxb2hTLTlEQWpjcWh1Z01EbjlvdXU3Q1A4Yk1MZHpyX1lCb3JFeFNEUmtDOGpidnk4SmIzZ2kwdnY4bWRHcUlmQzhHLUFDTWhobTRnUFE?oc=5",
+      "category": "lecture",
+      "source": "基督教婚姻家庭講座",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-09-11",
+      "summary": "基督教怡保长老会圣安得烈堂 9月20日办“越聊越远之家庭沟通升级指南”亲子讲座 perak.chinapress.com.my",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "perak.chinapress.com.my",
+      "tags": [],
+      "language": "zh",
+      "country": "CN",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T02:09:40.615369",
+      "extra": {
+        "provider": "google_news",
+        "query": "基督教 婚姻 家庭 講座",
+        "publisher": "perak.chinapress.com.my"
+      }
+    },
+    {
       "title": "Barna book argues worldview gap explains why many Christians think like the culture",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVTVDMUJ6aXhfNmZtUzBfeFA2Q0c1V3hwUjZsMzJrUnEyaFNrYVdzSFlHZTdOWU96eWN4cG1EQm1MUFZFYnMyTUpmd3ZXTHgwTkJodUJVLWNzbkdFSXlvNUFsaDFBc29obUdQdjQ4bWYtRmJnWmpJWWo0d3lpSGxieVJfTXFtSjRKUTlsamp5eGpqMWNpWjllOHBtYUtmMFdoRW5YS0w2SHR2R0psa01QT3F5bk1fVGRTeEQ0?oc=5",
       "category": "book",
@@ -120,7 +148,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:59:52.769052",
+      "fetched_at": "2026-10-30T02:09:41.053669",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -148,7 +176,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:24:13.306720",
+      "fetched_at": "2026-10-30T02:09:41.054546",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -206,7 +234,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:59:53.287966",
+      "fetched_at": "2026-10-30T02:09:40.614846",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -236,7 +264,7 @@
         "跨性别"
       ],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:59:53.288197",
+      "fetched_at": "2026-10-30T02:09:40.615199",
       "extra": {
         "provider": "google_news",
         "query": "基督教 婚姻 家庭 講座",
@@ -272,6 +300,34 @@
       }
     },
     {
+      "title": "基督教怡保长老会圣安得烈堂 9月20日办“越聊越远之家庭沟通升级指南”亲子讲座",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQUFNkNmFIRHRDdlBZa2lKWDYxSUFPdm9ncHFUeEs3SW5yU1JVYWJKUkxTaVNCM3Z5M3MyaVRpcEQ3dUgta3N6NXhiNGItN0M0cWIzRkhxWXpDNEw2UHcxUjcwa05SdDQ3UmFwcUpaYnBhMTZ4eVpkTkNEOEtHOHdSRmt6SGVfM2VBVVJlUXJ4YzhoMzRCbmt1N2ViSnFValBZOU45RU10S1k2WWg0aFYtRjU4T1B5Ulh2ckFVYWhhV0RyLVBKcDlvdjc3Wkx1NE1wV3UwcE5ldFhPRlBiR0VNZ3BDc2RhQXpNQmxiWVc3NjZKLUZNS1NTQXVoZlQxb2hTLTlEQWpjcWh1Z01EbjlvdXU3Q1A4Yk1MZHpyX1lCb3JFeFNEUmtDOGpidnk4SmIzZ2kwdnY4bWRHcUlmQzhHLUFDTWhobTRnUFE?oc=5",
+      "category": "lecture",
+      "source": "基督教婚姻家庭講座",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-09-11",
+      "summary": "基督教怡保长老会圣安得烈堂 9月20日办“越聊越远之家庭沟通升级指南”亲子讲座 perak.chinapress.com.my",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "perak.chinapress.com.my",
+      "tags": [],
+      "language": "zh",
+      "country": "CN",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T02:09:40.615369",
+      "extra": {
+        "provider": "google_news",
+        "query": "基督教 婚姻 家庭 講座",
+        "publisher": "perak.chinapress.com.my"
+      }
+    },
+    {
       "title": "Barna book argues worldview gap explains why many Christians think like the culture",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVTVDMUJ6aXhfNmZtUzBfeFA2Q0c1V3hwUjZsMzJrUnEyaFNrYVdzSFlHZTdOWU96eWN4cG1EQm1MUFZFYnMyTUpmd3ZXTHgwTkJodUJVLWNzbkdFSXlvNUFsaDFBc29obUdQdjQ4bWYtRmJnWmpJWWo0d3lpSGxieVJfTXFtSjRKUTlsamp5eGpqMWNpWjllOHBtYUtmMFdoRW5YS0w2SHR2R0psa01QT3F5bk1fVGRTeEQ0?oc=5",
       "category": "book",
@@ -292,7 +348,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:59:52.769052",
+      "fetched_at": "2026-10-30T02:09:41.053669",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -320,7 +376,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:24:13.306720",
+      "fetched_at": "2026-10-30T02:09:41.054546",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",

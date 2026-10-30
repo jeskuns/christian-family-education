@@ -1,5 +1,5 @@
 window.AUTO_DATA = {
- "updated_at": "2026-10-30T09:02:03.067049+08:00",
+ "updated_at": "2026-10-30T10:09:50.512639+08:00",
  "books": [
   {
    "kind": "book",
@@ -85,6 +85,20 @@ window.AUTO_DATA = {
    "author": "Orlando Sentinel",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbzZnZ1FZSHhlTFNEZHl1OGhHNnRURFB4STllbjlKeVFoQ0E5Qm5EeWNZVlIyajRjbEtpRU9XTXp2eFBKQjQ2U1g1UENfMmtyVF90UXdmSEdUbXFfRzNjQkY5blV6RzhQSmpFeFVHYUhrR2NXSmd5bFpETVRPQlVQTHBfNnlGUTM2X0kxQlVXWXg3VUw2N2VPU3pKM1p5d3NNYmo5cg?oc=5",
    "published": "2026-10-03",
+   "tags": []
+  },
+  {
+   "kind": "lecture",
+   "kind_label": "讲座",
+   "title": "基督教怡保长老会圣安得烈堂 9月20日办“越聊越远之家庭沟通升级指南”亲子讲座",
+   "title_original": "",
+   "summary": "基督教怡保长老会圣安得烈堂 9月20日办“越聊越远之家庭沟通升级指南”亲子讲座 perak.chinapress.com.my",
+   "content": "",
+   "image": "",
+   "source": "基督教婚姻家庭講座",
+   "author": "perak.chinapress.com.my",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQUFNkNmFIRHRDdlBZa2lKWDYxSUFPdm9ncHFUeEs3SW5yU1JVYWJKUkxTaVNCM3Z5M3MyaVRpcEQ3dUgta3N6NXhiNGItN0M0cWIzRkhxWXpDNEw2UHcxUjcwa05SdDQ3UmFwcUpaYnBhMTZ4eVpkTkNEOEtHOHdSRmt6SGVfM2VBVVJlUXJ4YzhoMzRCbmt1N2ViSnFValBZOU45RU10S1k2WWg0aFYtRjU4T1B5Ulh2ckFVYWhhV0RyLVBKcDlvdjc3Wkx1NE1wV3UwcE5ldFhPRlBiR0VNZ3BDc2RhQXpNQmxiWVc3NjZKLUZNS1NTQXVoZlQxb2hTLTlEQWpjcWh1Z01EbjlvdXU3Q1A4Yk1MZHpyX1lCb3JFeFNEUmtDOGpidnk4SmIzZ2kwdnY4bWRHcUlmQzhHLUFDTWhobTRnUFE?oc=5",
+   "published": "2026-09-11",
    "tags": []
   }
  ]

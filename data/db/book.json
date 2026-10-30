@@ -2,7 +2,7 @@
   "category": "book",
   "label": "book",
   "count": 3,
-  "updated_at": "2026-10-30T09:02:03.068277+08:00",
+  "updated_at": "2026-10-30T10:09:50.513845+08:00",
   "articles": [
     {
       "title": "Barna book argues worldview gap explains why many Christians think like the culture",
@@ -25,7 +25,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:59:52.769052",
+      "fetched_at": "2026-10-30T02:09:41.053669",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -53,7 +53,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:24:13.306720",
+      "fetched_at": "2026-10-30T02:09:41.054546",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
