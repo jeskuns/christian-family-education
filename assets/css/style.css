@@ -293,6 +293,7 @@ body.bm-lock{overflow:hidden}
 /* ===================== PC（≥821px） ===================== */
 @media (min-width:821px){
   .app-tabbar{display:none !important}
+  .nav-cur{display:none}
   body{padding-bottom:0}
   .entry-grid{grid-template-columns:repeat(4,1fr)}
 }
