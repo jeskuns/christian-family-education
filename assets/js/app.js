@@ -81,7 +81,11 @@
             <span class="cover-open">查看介绍 →</span>
           </div>
           <div class="body">
-            <span class="tag" data-cat="${b.category}">${c.icon} ${esc(c.name)}</span>
+            <div class="tag-row">
+              <span class="tag" data-cat="${b.category}" style="border-color:${c.color}66;color:${c.color}">${c.icon} ${esc(c.name)}</span>
+              ${fmt ? `<span class="tag fmt">${esc(fmt)}</span>` : ""}
+              ${localOnly ? `<span class="tag local">仅本地</span>` : ""}
+            </div>
             <div class="desc">${esc(b.desc)}</div>
             ${localOnly ? '<div class="local-note">文件超过 20MB，线上未部署，请从本地资料库打开</div>' : ""}
           </div>
@@ -371,7 +375,7 @@
     topicGrid.innerHTML = TOPICS.map(
       (t) => `
       <a class="topic-card" href="${encodeURI(t.page)}">
-        <div class="topic-cover" style="background-image:url('${esc(t.cover)}')">
+        <div class="topic-cover" style="background-image:${t.cover ? `url('${esc(t.cover)}')` : 'linear-gradient(135deg,var(--primary),var(--sage))'}">
           <span class="topic-icon">${esc(t.icon)}</span>
         </div>
         <div class="topic-body">
