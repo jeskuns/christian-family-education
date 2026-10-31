@@ -2,7 +2,7 @@
   "category": "book",
   "label": "book",
   "count": 11,
-  "updated_at": "2026-10-30T15:48:39.611237+08:00",
+  "updated_at": "2026-10-31T12:04:28.782773+08:00",
   "articles": [
     {
       "title": "Drum - Tidbit",
@@ -251,7 +251,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:36.393091",
+      "fetched_at": "2026-10-31T04:04:24.038670",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -307,7 +307,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T05:46:09.937559",
+      "fetched_at": "2026-10-31T04:04:24.038802",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
