@@ -505,6 +505,8 @@ html[data-palette="hokusai"] {
     --primary: #6ea8d6;
     --primary-dark: #8ec0e8;
     --sage: #cf9fc6;
+    --primary-weak: rgba(110,168,214,.15);
+    --primary-line: rgba(110,168,214,.38);
     --separator: rgba(255,255,255,.12);
     --line-strong: rgba(255,255,255,.20);
   }
@@ -518,6 +520,8 @@ html[data-palette="hokusai"] {
     --primary: #e87050;
     --primary-dark: #f09070;
     --sage: #e8a13a;
+    --primary-weak: rgba(232,112,80,.12);
+    --primary-line: rgba(232,112,80,.35);
     --separator: rgba(255,255,255,.12);
     --line-strong: rgba(255,255,255,.20);
   }
@@ -531,6 +535,8 @@ html[data-palette="hokusai"] {
     --primary: #a0a494;
     --primary-dark: #b8bca8;
     --sage: #b3a894;
+    --primary-weak: rgba(160,164,148,.12);
+    --primary-line: rgba(160,164,148,.35);
     --separator: rgba(255,255,255,.12);
     --line-strong: rgba(255,255,255,.20);
   }
@@ -544,6 +550,8 @@ html[data-palette="hokusai"] {
     --primary: #f090b8;
     --primary-dark: #f8a8c8;
     --sage: #a8d8c8;
+    --primary-weak: rgba(240,144,184,.12);
+    --primary-line: rgba(240,144,184,.35);
     --separator: rgba(255,255,255,.12);
     --line-strong: rgba(255,255,255,.20);
   }
@@ -557,6 +565,8 @@ html[data-palette="hokusai"] {
     --primary: #d4a860;
     --primary-dark: #e0c080;
     --sage: #d9c08a;
+    --primary-weak: rgba(212,168,96,.12);
+    --primary-line: rgba(212,168,96,.35);
     --separator: rgba(255,255,255,.12);
     --line-strong: rgba(255,255,255,.20);
   }
@@ -570,6 +580,8 @@ html[data-palette="hokusai"] {
     --primary: #4080d0;
     --primary-dark: #60a0e8;
     --sage: #e8b923;
+    --primary-weak: rgba(64,128,208,.12);
+    --primary-line: rgba(64,128,208,.35);
     --separator: rgba(255,255,255,.12);
     --line-strong: rgba(255,255,255,.20);
   }
@@ -583,6 +595,8 @@ html[data-palette="hokusai"] {
     --primary: #3070b0;
     --primary-dark: #5090d0;
     --sage: #1f5489;
+    --primary-weak: rgba(48,112,176,.12);
+    --primary-line: rgba(48,112,176,.35);
     --separator: rgba(255,255,255,.12);
     --line-strong: rgba(255,255,255,.20);
   }
