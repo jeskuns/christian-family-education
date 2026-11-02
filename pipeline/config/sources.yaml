@@ -83,3 +83,49 @@ sources:
     extra:
       provider: gdelt
       query: "Christian family seminar lecture"
+
+  # ==================== 新增：华人信仰聚集地（台/港/星/马/印尼/日韩） ====================
+  # country 会传给 Google News 的 gl/ceid（地区版位），所以 TW 拿台湾版、HK 拿港版。
+  - name: 台灣親子教養書
+    url: https://news.google.com/rss/search
+    category: book
+    parser: news_search
+    language: zh
+    country: TW
+    max_items: 12
+    extra:
+      provider: google
+      query: "台灣 親子 教養 書 基督教 出版"
+
+  - name: 香港家庭與親子講座
+    url: https://news.google.com/rss/search
+    category: lecture
+    parser: news_search
+    language: zh
+    country: HK
+    max_items: 10
+    extra:
+      provider: google
+      query: "香港 基督教 家庭 親子 講座"
+
+  - name: 星馬主日學與親子教材
+    url: https://news.google.com/rss/search
+    category: book
+    parser: news_search
+    language: zh
+    country: SG
+    max_items: 10
+    extra:
+      provider: google
+      query: "新加坡 OR 馬來西亞 華人 主日學 親子 教材"
+
+  - name: 東亞華人教會家庭
+    url: https://news.google.com/rss/search
+    category: lecture
+    parser: news_search
+    language: zh
+    country: JP
+    max_items: 8
+    extra:
+      provider: google
+      query: "華人 教会 東京 OR 首爾 家庭 親子 團契"

@@ -1,4 +1,16 @@
 // 共享站点导航：顶部品牌栏 + 底部 Tab 栏（iOS 风格）
+
+// 7 套配色：与 style.css 里 html[data-palette="…"] 的令牌块一一对应。
+// 之前 nav.js 引用了从未定义的 PALETTE_DOTS，ReferenceError 会连带中止本文件后半段，
+// 结果是所有页面的底部 Tab 栏与配色切换一起失效。
+var PALETTES = [
+  ["monet", "莫奈"], ["matisse", "马蒂斯"], ["morandi", "莫兰迪"], ["macaron", "马卡龙"],
+  ["rococo", "洛可可"], ["vangogh", "梵高·星夜"], ["hokusai", "北斋·普鲁士蓝"],
+];
+var PALETTE_DOTS = PALETTES.map(function (p) {
+  return `<button class="palette-dot" type="button" data-palette="${p[0]}" title="${p[1]}" aria-label="${p[1]}配色" aria-pressed="false"></button>`;
+}).join("");
+
 (function () {
   const PAGES = [
     { key: "index",    label: "首页",     href: "index.html",     icon: "🏠" },
@@ -47,7 +59,7 @@
 
 (function(){
   var KEY='fe-palette';
-  var P=["monet","matisse","morandi","macaron","rococo","vangogh","hokusai"];
+  var P=PALETTES.map(function(p){return p[0];});
   function apply(n){if(P.indexOf(n)===-1)return false;document.documentElement.setAttribute('data-palette',n);try{localStorage.setItem(KEY,n);}catch(e){}sync();return true;}
   function sync(){var c=document.documentElement.getAttribute('data-palette');var d=document.querySelectorAll('.palette-dot');for(var i=0;i<d.length;i++){d[i].setAttribute('aria-pressed',d[i].getAttribute('data-palette')===c?'true':'false');}}
   function init(){var cur=document.documentElement.getAttribute('data-palette');var d=document.querySelectorAll('.palette-dot');for(var i=0;i<d.length;i++){(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-palette'));});})(d[i]);if(d[i].getAttribute('data-palette')===cur)d[i].setAttribute('aria-pressed','true');}try{var s=localStorage.getItem(KEY);if(s&&s!==cur)apply(s);}catch(e){}}

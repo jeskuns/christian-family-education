@@ -46,3 +46,6 @@ desktop.ini
 .env.*
 *.pem
 *.key
+
+# CI 组装的干净部署目录，不要入库
+_deploy

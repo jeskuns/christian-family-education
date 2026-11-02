@@ -349,12 +349,17 @@
     if (!courseBox) return;
     courseBox.innerHTML = COURSES.map((co) => {
       const files = co.files
-        .map(
-          (f) =>
-            `<a class="file-link" href="${link(f.file)}" target="_blank" rel="noopener">
-               <span>${esc(f.name)}</span><span class="ext">${esc(f.file.split(".").pop().toUpperCase())}</span>
-             </a>`
-        )
+        .map((f) => {
+          const ext = esc(f.file.split(".").pop().toUpperCase());
+          if (f.localOnly) {
+            return `<span class="file-link local" title="文件过大，线上未部署，请从本地资料库获取">
+               <span>${esc(f.name)}</span><span class="ext">仅本地 · ${ext}</span>
+             </span>`;
+          }
+          return `<a class="file-link" href="${link(f.file)}" target="_blank" rel="noopener">
+               <span>${esc(f.name)}</span><span class="ext">${ext}</span>
+             </a>`;
+        })
         .join("");
       const page = co.page
         ? `<a class="page-link" href="${encodeURI(co.page)}"><span>📖 图文导读</span><span class="go">进入课程页 →</span></a>`
@@ -401,8 +406,8 @@
     } else if (le.file && !le.localOnly) {
       media = `<video controls preload="metadata" src="${link(le.file)}"></video>`;
     } else if (le.file && le.localOnly) {
-      media = `<video controls preload="metadata" src="${link(le.file)}"></video>
-        <div class="local-note">视频文件较大，线上未部署；本地资料库可正常播放，或见下方来源标注在各平台观看。</div>`;
+      media = `<div class="lec-pending"><span class="emo">🎬</span><div class="t">本地资料库视频</div>
+        <div class="muted">文件较大未随仓库上线，线上无法播放；请在本地资料库打开，或见下方来源标注在各平台观看。</div></div>`;
     } else {
       media = `<div class="lec-pending"><span class="emo">🎬</span><div class="t">视频待补充</div>
         <div class="muted">${esc(le.source || "可于对应平台或本地资料库观看")}</div></div>`;

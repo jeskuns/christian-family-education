@@ -2,17 +2,21 @@
 (function () {
   var KIND_LABEL = { book: "新书", lecture: "讲座", album: "专辑", song: "歌曲" };
   function esc(s) {
-    return (s || "").replace(/[&<>"]/g, function (c) {
-      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    return (s || "").replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
+  }
+  // 采集来的链接只放行 http(s)/mailto，其余（javascript: 等）不可点击
+  function safeUrl(u) {
+    return /^(https?:|mailto:)/i.test(u || "") ? u : "#";
   }
   function row(it) {
     var tag = it.kind
-      ? '<span class="lf-tag kind-' + it.kind + '">' + (KIND_LABEL[it.kind] || it.kind) + "</span>"
+      ? '<span class="lf-tag kind-' + esc(it.kind) + '">' + (KIND_LABEL[it.kind] || it.kind) + "</span>"
       : "";
-    var sub = it.title_original ? esc(it.title_original) : (it.summary || "").slice(0, 70);
+    var sub = it.title_original ? esc(it.title_original) : esc((it.summary || "").slice(0, 70));
     return (
-      '<a class="latest-row" href="' + esc(it.url) + '" target="_blank" rel="noopener">' +
+      '<a class="latest-row" href="' + esc(safeUrl(it.url)) + '" target="_blank" rel="noopener">' +
       '<span class="lf-date">' + esc(it.published) + "</span>" +
       tag +
       '<span class="lf-main"><span class="lf-title">' + esc(it.title) + "</span>" +

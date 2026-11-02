@@ -52,7 +52,7 @@ const BOOKS = [
   { id: 42, title: "以家庭为本的青少年事工", author: "马可·德夫里斯", file: "books/042 《以家庭为本的青少年事工》马可▪德夫里斯.pdf", format: "pdf", category: "youth", desc: "强调以家庭为中心的青少年事工理念。" },
 ];
 
-// 课程清单（page 为图文导读页，files 为可下载讲义）
+// 课程清单（page 为图文导读页，files 为可下载讲义；localOnly 表示文件过大未随仓库上线，线上仅本地资料库可取）
 const COURSES = [
   {
     id: "children",
@@ -62,8 +62,8 @@ const COURSES = [
     desc: "面向 0–10 岁儿童父母的五课系统课程，含带领者手册与来宾手册，适合小组或家庭共学。",
     files: [
       { name: "带领者手册", file: "courses/亲子教育课程——儿童篇/亲子教育课程——儿童篇（带领者手册）.pdf" },
-      { name: "来宾手册 · 正文", file: "courses/亲子教育课程——儿童篇/来宾手册/正-RTF.rtf" },
-      { name: "来宾手册 · 附录", file: "courses/亲子教育课程——儿童篇/来宾手册/反-RTF.rtf" },
+      { name: "来宾手册 · 正文", file: "courses/亲子教育课程——儿童篇/来宾手册/正-RTF.rtf", localOnly: true },
+      { name: "来宾手册 · 附录", file: "courses/亲子教育课程——儿童篇/来宾手册/反-RTF.rtf", localOnly: true },
       { name: "来宾手册 · 封面", file: "courses/亲子教育课程——儿童篇/来宾手册/封面.pdf" },
       { name: "来宾手册 · 封底", file: "courses/亲子教育课程——儿童篇/来宾手册/封底.pdf" },
     ],
@@ -76,8 +76,8 @@ const COURSES = [
     desc: "面向 11–18 岁青少年父母的五课系统课程，帮助父母从掌控者转变为孩子的顾问与同伴。",
     files: [
       { name: "带领者手册", file: "courses/亲子教育课程——青少年篇/亲子教育课程——青少年篇（带领者手册）.pdf" },
-      { name: "来宾手册 · 正文", file: "courses/亲子教育课程——青少年篇/来宾手册/正-RTF.rtf" },
-      { name: "来宾手册 · 附录", file: "courses/亲子教育课程——青少年篇/来宾手册/反-RTF.rtf" },
+      { name: "来宾手册 · 正文", file: "courses/亲子教育课程——青少年篇/来宾手册/正-RTF.rtf", localOnly: true },
+      { name: "来宾手册 · 附录", file: "courses/亲子教育课程——青少年篇/来宾手册/反-RTF.rtf", localOnly: true },
       { name: "来宾手册 · 封面", file: "courses/亲子教育课程——青少年篇/来宾手册/封面.pdf" },
       { name: "来宾手册 · 封底", file: "courses/亲子教育课程——青少年篇/来宾手册/封底.pdf" },
     ],
@@ -90,7 +90,7 @@ const COURSES = [
     desc: "保罗·区普作品，三部十三章，把握青春关键成长窗口的教养与陪伴指南。",
     files: [
       { name: "《青春的契机》保罗区普（docx）", file: "courses/青春的契机/《青春的契机》保罗区普.docx" },
-      { name: "青春的契机（pdf）", file: "courses/青春的契机/青春的契机56009kb.pdf" },
+      { name: "青春的契机（pdf）", file: "courses/青春的契机/青春的契机56009kb.pdf", localOnly: true },
     ],
   },
 ];
@@ -104,7 +104,7 @@ const LECTURES = [
     speaker: "沈奕斐",
     source: "图文翻页课件 · 15 页",
     desc: "按讲座字幕整理的 15 页翻页课件：AI 时代家庭教育的处境、沈奕斐完整讲座视频、内容总结与问题研讨，可逐页翻阅、全屏观看。",
-    page: "lectures/AI时代的家庭教育/AI时代的家庭教育-翻页课件.html",
+    page: "lectures/AI时代的家庭教育/AI时代的家庭教育.html",
     localOnly: true,
   },
   {
