@@ -32,7 +32,7 @@ var PALETTE_DOTS = PALETTES.map(function (p) {
   root.classList.add("nav");
   root.innerHTML =
     `<div class="wrap nav-inner">` +
-      `<a class="brand" href="${base}index.html"><span class="logo">❤</span><span>家庭教育</span></a>` +
+      `<a class="brand" href="${base}index.html"><span class="logo">❤</span><span>林前家庭教育</span></a>` +
       `<nav class="nav-links">` +
         PAGES.map((p) => `<a href="${base}${p.href}" class="${p.key === current ? "active" : ""}">${p.label}</a>`).join("") +
       `</nav>` +
