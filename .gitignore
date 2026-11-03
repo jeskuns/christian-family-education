@@ -49,3 +49,9 @@ desktop.ini
 
 # CI 组装的干净部署目录，不要入库
 _deploy
+
+# Python 运行产物（不入库）
+__pycache__/
+*.pyc
+*.pyo
+logs/
