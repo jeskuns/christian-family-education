@@ -23,11 +23,11 @@ sources:
     category: book
     parser: news_search
     language: zh
-    country: CN
+    country: TW
     max_items: 12
     extra:
-      provider: gdelt
-      query: "福音派 親子 教養 書 推薦"
+      provider: google
+      query: "福音派 親子教養"
 
   - name: 家庭教育基督教出版
     url: https://news.google.com/rss/search
@@ -128,4 +128,4 @@ sources:
     max_items: 8
     extra:
       provider: google
-      query: "華人 教会 東京 OR 首爾 家庭 親子 團契"
+      query: "華人 教会 家庭"
