@@ -1,8 +1,8 @@
 {
   "category": "lecture",
   "label": "lecture",
-  "count": 4,
-  "updated_at": "2026-11-02T12:28:17.171204+08:00",
+  "count": 7,
+  "updated_at": "2026-11-03T12:20:27.207243+08:00",
   "articles": [
     {
       "title": "廿一世纪家庭的挑战与展望 Saunders：将家庭的爱散发出去 （5月12日消息）",
@@ -63,6 +63,35 @@
       }
     },
     {
+      "title": "At Jerusalem’s NatCon, Israel offers a lesson in family",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOGpIaFoyVVJUNUdSNUtnRnZJWmduZHJTZ3FOczJMRnZycXRXazVvZlAwVDBuRmp6N2tUUWhMTWx1NzhYcFhxWFFMaE9paWxxZjRxcEVxY1A3OE1Xa05QRERrX0pBLVlVcWcxTWZTNGhGN3Q4WGNxTFdRNEZTUXUyTlZkdF9jVldD?oc=5",
+      "category": "lecture",
+      "source": "Christian family seminar",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-09",
+      "summary": "At Jerusalem’s NatCon, Israel offers a lesson in family JNS.org",
+      "summary_zh": "在耶路撒冷的NatCon ，以色列提供家庭JNS.org课程",
+      "title_zh": "在耶路撒冷的NatCon ，以色列提供家庭课程",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "JNS.org",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-03T04:19:12.875174",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian family seminar lecture",
+        "publisher": "JNS.org"
+      },
+      "id": "c0a9342041458ade"
+    },
+    {
       "title": "Thanks to vouchers, Orange’s private school enrollment soars",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbzZnZ1FZSHhlTFNEZHl1OGhHNnRURFB4STllbjlKeVFoQ0E5Qm5EeWNZVlIyajRjbEtpRU9XTXp2eFBKQjQ2U1g1UENfMmtyVF90UXdmSEdUbXFfRzNjQkY5blV6RzhQSmpFeFVHYUhrR2NXSmd5bFpETVRPQlVQTHBfNnlGUTM2X0kxQlVXWXg3VUw2N2VPU3pKM1p5d3NNYmo5cg?oc=5",
       "category": "lecture",
@@ -83,12 +112,42 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-01T04:26:34.066632",
+      "fetched_at": "2026-11-03T04:19:12.874821",
       "extra": {
         "provider": "google_news",
         "query": "Christian family seminar lecture",
         "publisher": "Orlando Sentinel"
-      }
+      },
+      "id": "0d4598c6dacaf6ae"
+    },
+    {
+      "title": "01親子全港學生創作比賽2026頒獎禮圓滿結束 名師專家齊聚見證",
+      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPSkZ6V3BBMnFIZFdZM3psQVRXQ1VoVlRRSE1LWVNjVl9xeDlsOERhV1R3ZjFYU0hDUzcwSmoyalM5MVJuVC1uVzRpb0Ezamg5b0dTQm1BVEJBQ3VyZnhzM0FkeFFadExUTTY0bUNlUGZoMF9vVnhVNTNPazQwUVlKVEdWVU5tcUl1ZXhuR2ZDcExZSzVpdVloTUxLWXFhWW9GRE9NeXJRZHBGMjFPWHZPdXVIbWN4RjBYLWppMy1qZ2hZZ0p4R2cxYVNOQlItSTRzcV9EM09oRjdCV09nenMxbVhmT1gxb3JiRUk0NXJpUlRnQk1Na0Z6UG8za1JncG9LWW1fVU13d3Z3eHp6OEY2OTFGdGEwZ3pTeHJkX3lhYkVCZDhXcmxsVXBoTUdyQnVzRzBiaHZ0aHZjUlhJWkhaVzBuXzV6WkpKVURuS0R5M0pVWkx0RG56MTFnQWZReVVYOXBaZUtHeURMdTFWRk9qbk9Pd08tUkRhMUViTXpmM05uNVdEd0xLUG43ZGZhc0N3aHk0?oc=5",
+      "category": "lecture",
+      "source": "香港家庭與親子講座",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-09-20",
+      "summary": "01親子全港學生創作比賽2026頒獎禮圓滿結束 名師專家齊聚見證 香港01",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "香港01",
+      "tags": [],
+      "language": "zh",
+      "country": "HK",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-03T04:18:41.624214",
+      "extra": {
+        "provider": "google_news",
+        "query": "香港 基督教 家庭 親子 講座",
+        "publisher": "香港01"
+      },
+      "id": "ff93c5a80c74048f"
     },
     {
       "title": "基督教怡保长老会圣安得烈堂 9月20日办“越聊越远之家庭沟通升级指南”亲子讲座",
@@ -117,6 +176,35 @@
         "query": "基督教 婚姻 家庭 講座",
         "publisher": "perak.chinapress.com.my"
       }
+    },
+    {
+      "title": "盲目誇獎隨時有反效果？城大專家向深信學校家長傳授有效讚賞公式",
+      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNSm14VXpSLUd0MjlRZjY4cmg4eW4zN1JUeUliV3JBWTNoeldWa2pzbDE3Sk5URXlKNVNESzJPV1FsNDFRREs4SmdVMVRQaTFWZVFoZTIzNzl5WFVRMW1kdjNMTmFwOGMzTlNvSUl1LUNscG1UMUJ0ajVSQlZOSC1qSUJZRF82ZS1DeXJrOHpiTk41S2ZKWHdYQWhuOGJOYURyMTJ5RFJCQm9lMjZvOVVnelU4RzBiRGYtNG5KTjZOV1BCaDAtV2tLemNna0hkWnd4VENKT1FuRGlFM3JQbHp5R2xZZUtlaXphVHo1WkxXZWhmakVER1BnRHJTRUwwWmFVSG5RSzBySDY5UWpQcUNLWjBTNnZfZ1VCNzc4aVFjUWdNeWdnSVQ3aTVMVEtEYlhpa3Q3dGc3MDdCdGQ0Z3RNNWxOZnFLWXFLMjRMY1pZNXgyLVhaTnVtYXdvdFNoZzBIbUhmcEFrem5pbTI4VzlaVEtWNkVGUkdRTGRiUk1wVjJWWVVxRW5lQ3FBZUQyVXFQTXJXRi0zR3BlZ0NUODZCU1RPS0hNdGJmeGNVT28wV19ST3hmdjdzTXFDc0J4dHU2V2xpZ3RBMGlhNDNwTWJUbFNDcldNSG5KTjVnc3lIUQ?oc=5",
+      "category": "lecture",
+      "source": "香港家庭與親子講座",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-08-25",
+      "summary": "盲目誇獎隨時有反效果？城大專家向深信學校家長傳授有效讚賞公式 香港01",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "香港01",
+      "tags": [],
+      "language": "zh",
+      "country": "HK",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-03T04:18:41.624608",
+      "extra": {
+        "provider": "google_news",
+        "query": "香港 基督教 家庭 親子 講座",
+        "publisher": "香港01"
+      },
+      "id": "abda19539500a93c"
     }
   ]
 }
