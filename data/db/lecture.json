@@ -1,8 +1,8 @@
 {
   "category": "lecture",
   "label": "lecture",
-  "count": 17,
-  "updated_at": "2026-11-09T07:36:55.236786+08:00",
+  "count": 18,
+  "updated_at": "2026-11-16T07:58:39.415935+08:00",
   "articles": [
     {
       "title": "Seis religiosos de Palencia entre los ochenta que se beatifican en Santander",
@@ -380,6 +380,35 @@
         "publisher": "JNS.org"
       },
       "id": "c0a9342041458ade"
+    },
+    {
+      "title": "Changes to the Sunday Class Meeting Schedule",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS0ozb1RJa1lXWUhtckVaNjZrYW9LZ3lIUExvNzVkRTM3M0Zic2x5X0pXVFZBXzZsclROR290Y2FvSlc3VWM1N2xVSjBDR1lKVF9TX0RGeGtJSGhHV0M5UHQ0Q25rLVNxTUxfRG5GMDFWaTdmcGI3YjZJRklSaHFjTDNB?oc=5",
+      "category": "lecture",
+      "source": "Christian family seminar",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-06",
+      "summary": "Changes to the Sunday Class Meeting Schedule www.churchofjesuschrist.org",
+      "summary_zh": "星期日课程聚会时间表的变更www.churchofjesuschrist.org",
+      "title_zh": "周日班级会议日程安排的变更",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "www.churchofjesuschrist.org",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-15T23:56:54.357919",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian family seminar lecture",
+        "publisher": "www.churchofjesuschrist.org"
+      },
+      "id": "84164b6f527104fa"
     },
     {
       "title": "Thanks to vouchers, Orange’s private school enrollment soars",
