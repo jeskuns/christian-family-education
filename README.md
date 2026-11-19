@@ -2,7 +2,7 @@
 
 一个以圣经视角为本的**家庭教育资料库**静态网站，汇集本目录下的书籍、课程与讲座资源，支持分类筛选与关键词搜索，并直接链接到本地文件。
 
-线上地址：**https://jeskuns-family-education.pages.dev**
+线上地址：**https://christian-family-education.pages.dev**
 
 ## 资源概览
 - **书籍（books/）**：41 本，按四类整理 —— 儿童教育 🌱、青少年教育 🔥、父母角色 🤝、信仰与恩典 ✝️
@@ -13,7 +13,7 @@
 
 ## 目录结构
 ```
-Family-Education/
+Christian-Family-Education/
 ├─ index.html              网站首页（导航 / Hero / 书库 / 课程 / 讲座）
 ├─ assets/
 │  ├─ css/style.css        样式
@@ -29,7 +29,7 @@ Family-Education/
 - **直接打开**：双击 `index.html` 即可在浏览器查看（书籍/课程为相对链接，可正常打开本地文件）。
 - **本地服务器（推荐，视频更稳）**：
   ```bash
-  cd Family-Education
+  cd Christian-Family-Education
   python -m http.server 8000
   # 浏览器访问 http://localhost:8000
   ```
@@ -46,6 +46,6 @@ Family-Education/
 
 托管于 **Cloudflare Pages**，推送 `main` 即自动部署（GitHub Actions → wrangler）。
 
-- 线上地址：<https://jeskuns-family-education.pages.dev>
-- Pages 项目名：`jeskuns-family-education`，部署目录：仓库根目录
+- 线上地址：<https://christian-family-education.pages.dev>
+- Pages 项目名：`christian-family-education`，部署目录：仓库根目录（原名 `family-education` / `jeskuns-family-education` 已弃用）
 - 仓库 Secrets：`CLOUDFLARE_EMAIL` / `CLOUDFLARE_API_KEY` / `CLOUDFLARE_ACCOUNT_ID`
