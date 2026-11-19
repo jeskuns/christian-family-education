@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""林前基督教音乐 / 林前家庭教育 · 自动采集入口（复用 Christian-story 管线）
+"""林前基督教音乐 / 林前基督教家庭教育 · 自动采集入口（复用 Christian-story 管线）
 
 用法:
   python run.py full        # 采集 + 生成 latest.json / latest.html（默认）
