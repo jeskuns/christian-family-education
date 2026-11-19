@@ -1,5 +1,5 @@
 window.AUTO_DATA = {
- "updated_at": "2026-11-16T07:58:39.411254+08:00",
+ "updated_at": "2026-11-19T14:11:53.612363+08:00",
  "books": [
   {
    "kind": "book",
@@ -116,6 +116,34 @@ window.AUTO_DATA = {
   {
    "kind": "book",
    "kind_label": "新书",
+   "title": "让孩子们爱上阅读，有一条令人不安的途径。我不能说自己没有心动。",
+   "title_original": "There’s an Unsettling Path Toward Getting Our Kids to Love Reading. I Can’t Say I’m Not Tempted.",
+   "summary": "有一条令人不安的途径，可以让我们的孩子爱上阅读。我不能说我没有心动。Slate",
+   "content": "",
+   "image": "",
+   "source": "Christian children education book",
+   "author": "Slate",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcE01NDFNNkU0NlpyY0hpa0EtUXJkNzUxZklibUNYY0ZUTHBEcXk4Wk9zNHpKNWl5Z1M0cXh0bUtpOU94cUJXQmJnT3psZTNIYU5GTnc5UVpQT00zYkZvYmRNRTgzQjJQY1YtRWh5bjdHMUpCU01jbTloUGV3Sk4wZ2ZJbWluX05NUEY5UW43RWdSVDJwRHBXZ3h4MUtCbmNVVmFfWWZCaTI?oc=5",
+   "published": "2026-11-09",
+   "tags": []
+  },
+  {
+   "kind": "book",
+   "kind_label": "新书",
+   "title": "父母询问孩子在学校读了哪些书，这算审查吗？",
+   "title_original": "Is it censorship when parents ask what books kids read at school?",
+   "summary": "父母询问孩子在学校读什么书，这算审查吗？《基督教邮报》",
+   "content": "",
+   "image": "",
+   "source": "Christian children education book",
+   "author": "Christian Post",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaUFXQ1U3V1FtQ2o4elRGRV9wbVh3N3VyMHd1SmpQMGExY1lWQVgtdlY4dGM2aW03cE1nb1JUUkRvSFZzR19Wb3dJdTNRdTdCdkF2WnFIMEpFNTZEWE5LeTBzN1FmQ2tHMVRJRk9qMVFVODl4S09wdU1OSkNFTUx5amJwQmZCMEhkZHdQb3RMenBnZEdIdnNKQ0QxQlQ?oc=5",
+   "published": "2026-10-25",
+   "tags": []
+  },
+  {
+   "kind": "book",
+   "kind_label": "新书",
    "title": "鼓- Tidbit",
    "title_original": "Drum - Tidbit",
    "summary": "鼓\n2026年11月9日（星期一）\n下雨了\n最近几天，我们收到了全国许多地区降雨的报道，我们认为厄尔尼诺现象已经结束。 实际上，来自以下方面的来电者",
@@ -224,23 +252,51 @@ window.AUTO_DATA = {
    "url": "https://www.postcourier.com.pg/drum201026/",
    "published": "2026-10-19",
    "tags": []
-  },
-  {
-   "kind": "book",
-   "kind_label": "新书",
-   "title": "巴纳书认为世界观的差距解释了为什么许多基督徒认为喜欢这种文化",
-   "title_original": "Barna book argues worldview gap explains why many Christians think like the culture",
-   "summary": "巴纳书认为世界观的差距解释了为什么许多基督徒喜欢这种文化www.christiandaily.com",
-   "content": "",
-   "image": "",
-   "source": "Christian children education book",
-   "author": "www.christiandaily.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVTVDMUJ6aXhfNmZtUzBfeFA2Q0c1V3hwUjZsMzJrUnEyaFNrYVdzSFlHZTdOWU96eWN4cG1EQm1MUFZFYnMyTUpmd3ZXTHgwTkJodUJVLWNzbkdFSXlvNUFsaDFBc29obUdQdjQ4bWYtRmJnWmpJWWo0d3lpSGxieVJfTXFtSjRKUTlsamp5eGpqMWNpWjllOHBtYUtmMFdoRW5YS0w2SHR2R0psa01QT3F5bk1fVGRTeEQ0?oc=5",
-   "published": "2026-08-19",
-   "tags": []
   }
  ],
  "lectures": [
+  {
+   "kind": "lecture",
+   "kind_label": "讲座",
+   "title": "她已帮助2,000名婴儿顺利出生。麻疹疫情让她改变了对疫苗的看法",
+   "title_original": "Ha ayudado a nacer a 2 , 000 bebés . El brote de sarampión la hizo cambiar de opinión sobre las vacunas",
+   "summary": "作者：Erika Edwards – NBC News\n本文是《疫苗鸿沟》的一部分，该系列文章基于数据研究了美国可能失去无麻疹国家地位的情况。",
+   "content": "Por Erika Edwards – NBC 新闻\nEste texto forma parte de the Basada parte de the Basada, una investigación basada en sobre la possible pérdida por parte de Estados Unidos por parte de su ' saddos estatus de país libre de sarampión,一名地中海que este病毒的死伤者重新激化 as fuerza y de fensas de las vaunas bagiles siguen requebrajánd y de demoronánd.\nCuando Roberta Devers, una partera del condado de Lancaster, en Pennsylvania, 实现不控制产前 a una futura mamá esta semana, la mujer – miembro de la commuidad amish y en su tercer trimbarazo – había estado enferma de sarampión.\ndevers dijo que ha atendiedo a docennas de mujeres embarazadas infectedadas con el er virus desde que el sarampión commenzó a propagasse rápidament",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261111-midvife-penn-ch-1229-8f0fe1.jpg",
+   "source": "Christian family seminar",
+   "author": "telemundo.com",
+   "url": "https://www.telemundo.com/noticias/noticias-telemundo/salud/esta-partera-ha-ayudado-a-nacer-a-2000-bebes-el-brote-de-sarampion-la-rcna608924",
+   "published": "2026-11-12",
+   "tags": []
+  },
+  {
+   "kind": "lecture",
+   "kind_label": "讲座",
+   "title": "三位年轻人走向圣坛：坎托尼枢机主教主持的准许仪式",
+   "title_original": "Tre giovani a passo duomo verso laltare : il rito di ammissione presieduto dal Cardinale Cantoni",
+   "summary": "11月11日（星期三）20:45，在科莫神学院举行的感恩祭中，奥斯卡·坎托尼枢机主教将主持三名年轻神学院学生申请领受圣秩的仪式。",
+   "content": "Mercoledó 11 novembre, alle ore 20.45, neella celebrazione eucaristica in Seniio a Como, il crince Oscar Cantoni presiede il rito della domanda di ammission a gli Ordini Sacri di tre giovani 研讨会作者:Rogolo的Samue Peregalli, della parocchia Sant ' Abbbondio (So);Rovenna的Samue Uleri, della parocchira San Miche Arcangelo (Co);卡多拉戈的Giovannivanni Verga, della parocchia San Martino (Co)。\n(原始内容存档于2018-06-25) (英语). Il rito della domanda di ammission agli Ordini Sacri è una tappa importe, nella quale i frentati practionano pubblicamente la volontà di proseguire il comminino verso il ordinato e di continuare la propria preparazione al servizio della Chiesa. (原始内容存档于2018-09-26). La loro richesta viene acc",
+   "image": "https://www.valtellinanews.it/wp-content/uploads/2025/07/Cantoni.jpg",
+   "source": "Christian family seminar",
+   "author": "valtellinanews.it",
+   "url": "https://www.valtellinanews.it/tre-giovani-a-passo-duomo-verso-laltare-il-rito-di-ammissione-presieduto-dal-cardinale-cantoni/37480/",
+   "published": "2026-11-12",
+   "tags": []
+  },
+  {
+   "kind": "lecture",
+   "kind_label": "讲座",
+   "title": "东正教历法中的 11 月 9 日节日：信徒向其祈求健康帮助的圣人。庆祝哪些名字",
+   "title_original": "Sărbătoare în calendarul ortodox pe 9 noiembrie : Sfântul căruia credincioșii îi cer ajutorul pentru sănătate . Ce nume sunt celebrate",
+   "summary": "圣尼克塔里厄斯·塔乌马图古尔在东正教历法中于 11 月 9 日被纪念，并被尊为病人的守护神，特别是被诊断患有癌症的病人。以葡萄酒见证而闻名",
+   "content": "(原始内容存档于2019-03-06) (中文(中国大陆) ). Sfântul Nectarie Taumaturgul este pomenit în calatul ortodox pe 9 noiembrie și cinstit ca ocrotitor al bolnavilor, în special al celor disați cu 癌. (原始内容存档于2018-09-29). Cunoscut pentru mărturiile despre vindecări atriboite mijlocirii 销售, ierarhul grec este invocation în rugăciunile credincioșilor pentru sănătate și aliana suferințelor.\n(原始内容存档于2019-09-29) (英语). Ziua de 9 noiembrie auce în atenți istoria unui ierarh grec devenit cunoscut în n untreaga lume ortodoxă. (原始内容存档于2018-09-25). De numele său se leagă pelerinaje, mărturii păstrate în tradiția biericească ii o sărbătoare onmatică pentru cei care îi poartă prenume.\n(原始内容存档于2017-09-26). Cine a fust Sfântu",
+   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjA2JTJGMzA1NTY2OV8zMDU1/NjY5X1NmYW50dWwtTmVjdGFyaWUtVGF1/bWF0dXJndWwtMjAyNl8tU3Vyc2EtRm90/by1HZXR0eS1JbWFnZXMuanBnJnc9MTIw/MCZoPTYzMCZ6Yz0xJmhhc2g9MTkxYTA3/MmFhNzM1NjFlMzEyOTI4NTFiNThlN2Y2NzI=.thumb.jpg",
+   "source": "Christian family seminar",
+   "author": "digi24.ro",
+   "url": "https://www.digi24.ro/magazin/sarbatoare-in-calendarul-ortodox-pe-9-noiembrie-sfantul-caruia-credinciosii-ii-cer-ajutorul-pentru-sanatate-ce-nume-sunt-celebrate-4024833",
+   "published": "2026-11-09",
+   "tags": []
+  },
   {
    "kind": "lecture",
    "kind_label": "讲座",
