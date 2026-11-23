@@ -1,9 +1,38 @@
 {
   "category": "book",
   "label": "book",
-  "count": 26,
-  "updated_at": "2026-11-19T14:54:25.182636+08:00",
+  "count": 27,
+  "updated_at": "2026-11-23T08:43:49.117351+08:00",
   "articles": [
+    {
+      "title": "Recent Release, \"Mrs. C's Rhyming Bus Rules,\" from Christian Faith Publishing Author Sonya Cunningham, Teaches School Bus Safety Through Engaging Verse",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FcDFfMmgxRXhaMWI4RElRUEdJX1NBTWllRjQ5RkVFWUk2TVdjZHJxOURQWTNLaERTWFBrQUU0cGFhai1BbU9mLUJaWDZ1QjB4?oc=5",
+      "category": "book",
+      "source": "Christian children education book",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-20",
+      "summary": "Recent Release, \"Mrs. C's Rhyming Bus Rules,\" from Christian Faith Publishing Author Sonya Cunningham, Teaches School Bus Safety Through Engaging Verse PR.com",
+      "summary_zh": "Christian Faith Publishing作者Sonya Cunningham的新作《Mrs. C's Rhyming Bus Rules》通过生动的韵文教授校车安全知识 PR.com",
+      "title_zh": "Christian Faith Publishing作者Sonya Cunningham最新出版的《Mrs. C's Rhyming Bus Rules》通过生动的韵文教授校车安全知识",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "PR.com",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-23T00:43:42.029416",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian children education book new release",
+        "publisher": "PR.com"
+      },
+      "id": "9683201a7800e619"
+    },
     {
       "title": "Media urged to champion child rights",
       "url": "https://nagalandpost.com/media-urged-to-champion-child-rights/",
@@ -460,7 +489,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-19T06:10:54.940407",
+      "fetched_at": "2026-11-23T00:43:42.030259",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -518,7 +547,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-19T06:10:54.940540",
+      "fetched_at": "2026-11-23T00:43:42.029039",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",

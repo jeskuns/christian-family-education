@@ -1,6 +1,20 @@
 window.AUTO_DATA = {
- "updated_at": "2026-11-19T14:54:25.177652+08:00",
+ "updated_at": "2026-11-23T08:43:49.111335+08:00",
  "books": [
+  {
+   "kind": "book",
+   "kind_label": "新书",
+   "title": "Christian Faith Publishing作者Sonya Cunningham最新出版的《Mrs. C's Rhyming Bus Rules》通过生动的韵文教授校车安全知识",
+   "title_original": "Recent Release, \"Mrs. C's Rhyming Bus Rules,\" from Christian Faith Publishing Author Sonya Cunningham, Teaches School Bus Safety Through Engaging Verse",
+   "summary": "Christian Faith Publishing作者Sonya Cunningham的新作《Mrs. C's Rhyming Bus Rules》通过生动的韵文教授校车安全知识 PR.com",
+   "content": "",
+   "image": "",
+   "source": "Christian children education book",
+   "author": "PR.com",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FcDFfMmgxRXhaMWI4RElRUEdJX1NBTWllRjQ5RkVFWUk2TVdjZHJxOURQWTNLaERTWFBrQUU0cGFhai1BbU9mLUJaWDZ1QjB4?oc=5",
+   "published": "2026-11-20",
+   "tags": []
+  },
   {
    "kind": "book",
    "kind_label": "新书",

@@ -2,7 +2,7 @@
   "category": "lecture",
   "label": "lecture",
   "count": 21,
-  "updated_at": "2026-11-19T14:54:25.184390+08:00",
+  "updated_at": "2026-11-23T08:43:49.119401+08:00",
   "articles": [
     {
       "title": "Ha ayudado a nacer a 2 , 000 bebés . El brote de sarampión la hizo cambiar de opinión sobre las vacunas",
@@ -518,7 +518,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-03T04:19:12.874821",
+      "fetched_at": "2026-11-23T00:43:23.313630",
       "extra": {
         "provider": "google_news",
         "query": "Christian family seminar lecture",
