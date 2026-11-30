@@ -2,7 +2,7 @@
   "category": "book",
   "label": "book",
   "count": 27,
-  "updated_at": "2026-11-23T08:43:49.117351+08:00",
+  "updated_at": "2026-11-30T09:56:32.513546+08:00",
   "articles": [
     {
       "title": "Recent Release, \"Mrs. C's Rhyming Bus Rules,\" from Christian Faith Publishing Author Sonya Cunningham, Teaches School Bus Safety Through Engaging Verse",
@@ -489,7 +489,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-23T00:43:42.030259",
+      "fetched_at": "2026-11-30T01:56:25.830554",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",

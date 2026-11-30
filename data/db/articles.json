@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-11-23T08:43:49.111335+08:00",
-  "total": 48,
-  "featured_count": 48,
+  "updated_at": "2026-11-30T09:56:32.507523+08:00",
+  "total": 47,
+  "featured_count": 47,
   "categories": {
     "book": 27,
-    "lecture": 21
+    "lecture": 20
   },
   "regions": {},
   "sources": {
     "Christian children education book": 27,
     "Christian family seminar": 14,
-    "香港家庭與親子講座": 3,
+    "香港家庭與親子講座": 2,
     "基督教婚姻家庭講座": 4
   },
   "articles": [
@@ -586,7 +586,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-23T00:43:42.030259",
+      "fetched_at": "2026-11-30T01:56:25.830554",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -1377,35 +1377,6 @@
         "query": "基督教 婚姻 家庭 講座",
         "publisher": "perak.chinapress.com.my"
       }
-    },
-    {
-      "title": "盲目誇獎隨時有反效果？城大專家向深信學校家長傳授有效讚賞公式",
-      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNSm14VXpSLUd0MjlRZjY4cmg4eW4zN1JUeUliV3JBWTNoeldWa2pzbDE3Sk5URXlKNVNESzJPV1FsNDFRREs4SmdVMVRQaTFWZVFoZTIzNzl5WFVRMW1kdjNMTmFwOGMzTlNvSUl1LUNscG1UMUJ0ajVSQlZOSC1qSUJZRF82ZS1DeXJrOHpiTk41S2ZKWHdYQWhuOGJOYURyMTJ5RFJCQm9lMjZvOVVnelU4RzBiRGYtNG5KTjZOV1BCaDAtV2tLemNna0hkWnd4VENKT1FuRGlFM3JQbHp5R2xZZUtlaXphVHo1WkxXZWhmakVER1BnRHJTRUwwWmFVSG5RSzBySDY5UWpQcUNLWjBTNnZfZ1VCNzc4aVFjUWdNeWdnSVQ3aTVMVEtEYlhpa3Q3dGc3MDdCdGQ0Z3RNNWxOZnFLWXFLMjRMY1pZNXgyLVhaTnVtYXdvdFNoZzBIbUhmcEFrem5pbTI4VzlaVEtWNkVGUkdRTGRiUk1wVjJWWVVxRW5lQ3FBZUQyVXFQTXJXRi0zR3BlZ0NUODZCU1RPS0hNdGJmeGNVT28wV19ST3hmdjdzTXFDc0J4dHU2V2xpZ3RBMGlhNDNwTWJUbFNDcldNSG5KTjVnc3lIUQ?oc=5",
-      "category": "lecture",
-      "source": "香港家庭與親子講座",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-08-25",
-      "summary": "盲目誇獎隨時有反效果？城大專家向深信學校家長傳授有效讚賞公式 香港01",
-      "summary_zh": "",
-      "title_zh": "",
-      "content": "",
-      "content_zh": "",
-      "image": "",
-      "author": "香港01",
-      "tags": [],
-      "language": "zh",
-      "country": "HK",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-03T04:18:41.624608",
-      "extra": {
-        "provider": "google_news",
-        "query": "香港 基督教 家庭 親子 講座",
-        "publisher": "香港01"
-      },
-      "id": "abda19539500a93c"
     }
   ],
   "featured": [
@@ -1894,7 +1865,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-23T00:43:42.030259",
+      "fetched_at": "2026-11-30T01:56:25.830554",
       "extra": {
         "provider": "google_news",
         "query": "Christian children education book new release",
@@ -2772,35 +2743,6 @@
         "query": "基督教 婚姻 家庭 講座",
         "publisher": "perak.chinapress.com.my"
       }
-    },
-    {
-      "title": "盲目誇獎隨時有反效果？城大專家向深信學校家長傳授有效讚賞公式",
-      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNSm14VXpSLUd0MjlRZjY4cmg4eW4zN1JUeUliV3JBWTNoeldWa2pzbDE3Sk5URXlKNVNESzJPV1FsNDFRREs4SmdVMVRQaTFWZVFoZTIzNzl5WFVRMW1kdjNMTmFwOGMzTlNvSUl1LUNscG1UMUJ0ajVSQlZOSC1qSUJZRF82ZS1DeXJrOHpiTk41S2ZKWHdYQWhuOGJOYURyMTJ5RFJCQm9lMjZvOVVnelU4RzBiRGYtNG5KTjZOV1BCaDAtV2tLemNna0hkWnd4VENKT1FuRGlFM3JQbHp5R2xZZUtlaXphVHo1WkxXZWhmakVER1BnRHJTRUwwWmFVSG5RSzBySDY5UWpQcUNLWjBTNnZfZ1VCNzc4aVFjUWdNeWdnSVQ3aTVMVEtEYlhpa3Q3dGc3MDdCdGQ0Z3RNNWxOZnFLWXFLMjRMY1pZNXgyLVhaTnVtYXdvdFNoZzBIbUhmcEFrem5pbTI4VzlaVEtWNkVGUkdRTGRiUk1wVjJWWVVxRW5lQ3FBZUQyVXFQTXJXRi0zR3BlZ0NUODZCU1RPS0hNdGJmeGNVT28wV19ST3hmdjdzTXFDc0J4dHU2V2xpZ3RBMGlhNDNwTWJUbFNDcldNSG5KTjVnc3lIUQ?oc=5",
-      "category": "lecture",
-      "source": "香港家庭與親子講座",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-08-25",
-      "summary": "盲目誇獎隨時有反效果？城大專家向深信學校家長傳授有效讚賞公式 香港01",
-      "summary_zh": "",
-      "title_zh": "",
-      "content": "",
-      "content_zh": "",
-      "image": "",
-      "author": "香港01",
-      "tags": [],
-      "language": "zh",
-      "country": "HK",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-03T04:18:41.624608",
-      "extra": {
-        "provider": "google_news",
-        "query": "香港 基督教 家庭 親子 講座",
-        "publisher": "香港01"
-      },
-      "id": "abda19539500a93c"
     }
   ]
 }
