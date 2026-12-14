@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-07",
-  "total": 60,
+  "date": "2026-12-14",
+  "total": 59,
   "categories": {
-    "lecture": 38,
-    "book": 22
+    "book": 20,
+    "lecture": 39
   },
   "sources": {
-    "福音派家庭講座": 9,
-    "台灣親子教養書": 9,
+    "家庭教育基督教出版": 3,
     "福音派親子教養書": 1,
-    "家庭教育基督教出版": 1,
+    "台灣親子教養書": 7,
+    "福音派家庭講座": 7,
     "香港家庭與親子講座": 10,
-    "東亞華人教會家庭": 5,
+    "東亞華人教會家庭": 4,
     "星馬主日學與親子教材": 1,
-    "基督教婚姻家庭講座": 6,
     "Christian family seminar": 8,
-    "基督教兒童教育新書": 2,
-    "Christian children education book": 8
+    "Christian children education book": 7,
+    "基督教婚姻家庭講座": 10,
+    "基督教兒童教育新書": 1
   },
   "regions": {},
   "errors": []
