@@ -1,5 +1,5 @@
 window.AUTO_DATA = {
- "updated_at": "2026-12-14T17:03:52.314034+08:00",
+ "updated_at": "2026-12-21T07:18:09.463916+08:00",
  "books": [
   {
    "kind": "book",
@@ -152,6 +152,20 @@ window.AUTO_DATA = {
    "source": "Christian children education book",
    "author": "durangoherald.com",
    "url": "https://www.durangoherald.com/articles/arts-and-entertainment/durango-events-calendar-36/",
+   "published": "2026-12-01",
+   "tags": []
+  },
+  {
+   "kind": "book",
+   "kind_label": "新书",
+   "title": "基督教教育家史蒂夫·惠特克的新书探讨家庭中的信仰养成 - Times-News - XPR",
+   "title_original": "New Book by Christian Educator Steve Whitaker Explores Faith Formation in the Home - Times-News - XPR",
+   "summary": "基督教教育家史蒂夫·惠特克的新书探讨家庭中的信仰养成 - 《时代新闻》- XPR BlueRidgeNow.com",
+   "content": "",
+   "image": "",
+   "source": "Christian children education book",
+   "author": "BlueRidgeNow.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbEpIZHlHVkhvUUJKYy1oN1E1VnR6ZnRWYVhPbUhuUEZnckUxV0xHSGtmWWJSWWJQUWdZM2NxOXNfRkxjTlRiMXlBXy1HeHpsNENvSlMtTHFYeUQ4ajRhWmM3M3kyVElqZVkyTnRUbU5WSHJSbF81YWt6eVB2ODYyN0I4RW5SU0M4LXRNeDgxSWhMMVk5NWpBWEgyczlzRTFvQUh6MmRsT2JSSmo3Y1M3dlVzQ3V3YUJpbmpnYjQ5ZU5kTERlbExGTEVOQkVYUURYcG5FRF9R?oc=5",
    "published": "2026-12-01",
    "tags": []
   },
@@ -382,6 +396,20 @@ window.AUTO_DATA = {
   {
    "kind": "book",
    "kind_label": "新书",
+   "title": "插图版《新约故事》现已出版",
+   "title_original": "Illustrated \"New Testament Stories\" Now Available in Print",
+   "summary": "图文并茂的《新约故事》现已出版newsroom.churchofjesuschrist.org",
+   "content": "",
+   "image": "",
+   "source": "Christian children education book",
+   "author": "newsroom.churchofjesuschrist.org",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa1ZhbjBWSGlkQTNXcUZaUFUzazh0cHNYVDJEa1d6eWdBcGlwWWNTaHRVcmp4T2stSXMtMG0tLVpUZTF0aVRsRklSbXQ5SjRPZENZc2p1VjJmbjhMdGV4V1hfTHd6c25oenp0MkNCYzNtb29fUzhSM3cyN29NNDRyeXViZmxuTVV5blRaVWx2NENIZU92dnhWMzNKOWhYUVlmS3UyZFg4RVk?oc=5",
+   "published": "2026-11-12",
+   "tags": []
+  },
+  {
+   "kind": "book",
+   "kind_label": "新书",
    "title": "埃克托尔·鲁本·阿格尔 - 维基百科，自由的百科全书",
    "title_original": "Héctor Rubén Aguer - Wikipedia , la enciclopedia libre",
    "summary": "| Héctor Rubén Aguer |  |  | \n|---|---|---|\n|  |  |  | \n| 拉普拉塔大主教 |  |  | \n| 2000年6月12日—2018年6月4日 |  |  | \n| 前任 | 卡洛斯·瓦尔特·加兰·巴里 |  | \n| 接任者 | Ví",
@@ -461,6 +489,20 @@ window.AUTO_DATA = {
    "author": "salemnews.net",
    "url": "https://www.salemnews.net/news/neighborhood-news/2026/11/on-the-calendar-2132/",
    "published": "2026-11-09",
+   "tags": []
+  },
+  {
+   "kind": "book",
+   "kind_label": "新书",
+   "title": "苏格兰女英雄拯救犹太女孩 新书致敬 | World Economic Forum",
+   "title_original": "",
+   "summary": "苏格兰女英雄拯救犹太女孩 新书致敬 | World Economic Forum World Economic Forum",
+   "content": "",
+   "image": "",
+   "source": "基督教兒童教育新書",
+   "author": "World Economic Forum",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUNySjQySnRYMUhJODhuc2llM09XSy1XR25wa1liV0E2TnBJbDhpdlFLSHlHM1Iycl9Bak0ydFZXek1zeDdUMjFPUmh0UHRnTWVkUTZRY0hUSnNhM0R5NG5KRFZiY2ZTNVluVU1JUmJXaVlJdHNDQ0JkM0ZiOWJjZElaRW9PVlVVRVhrOHNrMGxYVndnS2N6NHMtcVhHdXlLNVZHTGtHSWZyV3NtMUVWMEJn?oc=5",
+   "published": "2026-10-28",
    "tags": []
   },
   {
@@ -588,9 +630,65 @@ window.AUTO_DATA = {
    "url": "https://www.postcourier.com.pg/drum201026/",
    "published": "2026-10-19",
    "tags": []
+  },
+  {
+   "kind": "book",
+   "kind_label": "新书",
+   "title": "纳税人在为私立学校的学费提供资金。这正在帮助古典基督教学校扩张",
+   "title_original": "Taxpayers are funding private school tuition. It's helping classical Christian schools expand",
+   "summary": "纳税人在为私立学校的学费提供资金。这正在帮助古典基督教学校扩大规模美联社新闻",
+   "content": "",
+   "image": "",
+   "source": "Christian children education book",
+   "author": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XRVN0LTktcnVzWnhSN1RNRzg2dy0tXzVNczBOcnBNejUwdGlweHU0OGpyNnZPNkF2TlowVlBjZF9sVzYtR2JuSThCMmpxclZsTDFlSFlhNkZVVmg0V0VuTXRNMHN1VmJyX09heEdhQVFVamc3LUE?oc=5",
+   "published": "2026-10-16",
+   "tags": []
   }
  ],
  "lectures": [
+  {
+   "kind": "lecture",
+   "kind_label": "讲座",
+   "title": "第二届基督教「金书奖」入围名单 （9月16日消息）",
+   "title_original": "",
+   "summary": "第二届基督教「金书奖」入围名单 （9月16日消息） 《時代論壇》Christian Times",
+   "content": "",
+   "image": "",
+   "source": "基督教婚姻家庭講座",
+   "author": "《時代論壇》Christian Times",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3d3bWN0SVhsYVhEUVVPYmJ2NHNjblAtSDRiZ185czN1djA5ZXFfTEQzSjNmNFdzS3RHdzRhVlFKMVNBNjZmelljM3VuaHRjM0J2aGFCM2JvbnZQQ0EyVmRfeDcyZDVkUnVWZWEtSm1QeUlMN05PMHhubU80WENpcjhkeDV0cDR3alFaRlljcnNnTVVZT1dxMjRKWWRPdC1yR1dsbE1JSGtfLXJKNnItcw?oc=5",
+   "published": "2026-12-16",
+   "tags": []
+  },
+  {
+   "kind": "lecture",
+   "kind_label": "讲座",
+   "title": "比尔·戈萨德去世，享年92岁",
+   "title_original": "Bill Gothard dies at 92",
+   "summary": "比尔·戈萨德（Bill Gothard）去世，享年92岁——《浸信会新闻全球版》",
+   "content": "",
+   "image": "",
+   "source": "Christian family seminar",
+   "author": "Baptist News Global",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5leHJHZnl6aWdzN2tKUHdLQTU3c2pGOWE3dFB2dE5IcFl0WkM4N3hWWmhGWVFCcXdRS3QyYURESzU0QWdySngzZHBfcWRiV1dDLTJWQUVHa0xFQVFMMmNZYk9RTGY0elE?oc=5",
+   "published": "2026-12-16",
+   "tags": []
+  },
+  {
+   "kind": "lecture",
+   "kind_label": "讲座",
+   "title": "多维视域下的文明变迁：上海大学世界古代中世纪史系列讲座纪要",
+   "title_original": "",
+   "summary": "多维视域下的文明变迁：上海大学世界古代中世纪史系列讲座纪要 ThePaper.cn",
+   "content": "",
+   "image": "",
+   "source": "基督教婚姻家庭講座",
+   "author": "ThePaper.cn",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GQkk0MU1PbXRVYkVTMXVzdE12V09OZGYwSkRPUVZuNG9ZSURBbXY5SUlGSWZWbTlhVVZIcmF5MWRIQ1pEZ01TcmtwRXA1VFEtZ0h5VG9kU3RubDB3X1k4cA?oc=5",
+   "published": "2026-12-08",
+   "tags": []
+  },
   {
    "kind": "lecture",
    "kind_label": "讲座",
@@ -1009,20 +1107,6 @@ window.AUTO_DATA = {
    "author": "omnesmag.com",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY0dncVZGMVhPX0dIUDdWU3VYZkQ4ZHFkX0VTdm5uVks1X3hGYWpvcXFWZGk0SUN5SHB1SDZOT3RvWVRHTHNHTjdOTHRVcHRhZ29Tcm1NZWtIYmM5dkstQ2tqUDNxdmxWc25fYnozSHpvbXIya3dJUVgyY1psNzhpUVczY3kwVjRKS2J5Q05VaVFQUE9IeEE?oc=5",
    "published": "2026-09-23",
-   "tags": []
-  },
-  {
-   "kind": "lecture",
-   "kind_label": "讲座",
-   "title": "01親子全港學生創作比賽2026頒獎禮圓滿結束 名師專家齊聚見證",
-   "title_original": "",
-   "summary": "01親子全港學生創作比賽2026頒獎禮圓滿結束 名師專家齊聚見證 香港01",
-   "content": "",
-   "image": "",
-   "source": "香港家庭與親子講座",
-   "author": "香港01",
-   "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPSkZ6V3BBMnFIZFdZM3psQVRXQ1VoVlRRSE1LWVNjVl9xeDlsOERhV1R3ZjFYU0hDUzcwSmoyalM5MVJuVC1uVzRpb0Ezamg5b0dTQm1BVEJBQ3VyZnhzM0FkeFFadExUTTY0bUNlUGZoMF9vVnhVNTNPazQwUVlKVEdWVU5tcUl1ZXhuR2ZDcExZSzVpdVloTUxLWXFhWW9GRE9NeXJRZHBGMjFPWHZPdXVIbWN4RjBYLWppMy1qZ2hZZ0p4R2cxYVNOQlItSTRzcV9EM09oRjdCV09nenMxbVhmT1gxb3JiRUk0NXJpUlRnQk1Na0Z6UG8za1JncG9LWW1fVU13d3Z3eHp6OEY2OTFGdGEwZ3pTeHJkX3lhYkVCZDhXcmxsVXBoTUdyQnVzRzBiaHZ0aHZjUlhJWkhaVzBuXzV6WkpKVURuS0R5M0pVWkx0RG56MTFnQWZReVVYOXBaZUtHeURMdTFWRk9qbk9Pd08tUkRhMUViTXpmM05uNVdEd0xLUG43ZGZhc0N3aHk0?oc=5",
-   "published": "2026-09-20",
    "tags": []
   }
  ]

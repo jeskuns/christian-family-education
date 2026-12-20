@@ -1,9 +1,96 @@
 {
   "category": "lecture",
   "label": "lecture",
-  "count": 31,
-  "updated_at": "2026-12-14T17:03:52.326512+08:00",
+  "count": 33,
+  "updated_at": "2026-12-21T07:18:09.472580+08:00",
   "articles": [
+    {
+      "title": "第二届基督教「金书奖」入围名单 （9月16日消息）",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3d3bWN0SVhsYVhEUVVPYmJ2NHNjblAtSDRiZ185czN1djA5ZXFfTEQzSjNmNFdzS3RHdzRhVlFKMVNBNjZmelljM3VuaHRjM0J2aGFCM2JvbnZQQ0EyVmRfeDcyZDVkUnVWZWEtSm1QeUlMN05PMHhubU80WENpcjhkeDV0cDR3alFaRlljcnNnTVVZT1dxMjRKWWRPdC1yR1dsbE1JSGtfLXJKNnItcw?oc=5",
+      "category": "lecture",
+      "source": "基督教婚姻家庭講座",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-16",
+      "summary": "第二届基督教「金书奖」入围名单 （9月16日消息） 《時代論壇》Christian Times",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "《時代論壇》Christian Times",
+      "tags": [],
+      "language": "zh",
+      "country": "CN",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:17:23.406993",
+      "extra": {
+        "provider": "google_news",
+        "query": "基督教 婚姻 家庭 講座",
+        "publisher": "《時代論壇》Christian Times"
+      },
+      "id": "7dd05cb182f8e6e6"
+    },
+    {
+      "title": "Bill Gothard dies at 92",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5leHJHZnl6aWdzN2tKUHdLQTU3c2pGOWE3dFB2dE5IcFl0WkM4N3hWWmhGWVFCcXdRS3QyYURESzU0QWdySngzZHBfcWRiV1dDLTJWQUVHa0xFQVFMMmNZYk9RTGY0elE?oc=5",
+      "category": "lecture",
+      "source": "Christian family seminar",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-16",
+      "summary": "Bill Gothard dies at 92 Baptist News Global",
+      "summary_zh": "比尔·戈萨德（Bill Gothard）去世，享年92岁——《浸信会新闻全球版》",
+      "title_zh": "比尔·戈萨德去世，享年92岁",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Baptist News Global",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:17:28.333221",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian family seminar lecture",
+        "publisher": "Baptist News Global"
+      },
+      "id": "df250f0ef238f07f"
+    },
+    {
+      "title": "多维视域下的文明变迁：上海大学世界古代中世纪史系列讲座纪要",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GQkk0MU1PbXRVYkVTMXVzdE12V09OZGYwSkRPUVZuNG9ZSURBbXY5SUlGSWZWbTlhVVZIcmF5MWRIQ1pEZ01TcmtwRXA1VFEtZ0h5VG9kU3RubDB3X1k4cA?oc=5",
+      "category": "lecture",
+      "source": "基督教婚姻家庭講座",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-08",
+      "summary": "多维视域下的文明变迁：上海大学世界古代中世纪史系列讲座纪要 ThePaper.cn",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "ThePaper.cn",
+      "tags": [],
+      "language": "zh",
+      "country": "CN",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:17:23.406832",
+      "extra": {
+        "provider": "google_news",
+        "query": "基督教 婚姻 家庭 講座",
+        "publisher": "ThePaper.cn"
+      },
+      "id": "793c18ee81aa3058"
+    },
     {
       "title": "Henrique Cymerman : Um papa não é só um líder religioso . É um estadista",
       "url": "https://sapo.pt/artigo/henrique-cymerman-um-papa-nao-e-so-um-lider-religioso-e-um-estadista-6b1297744ded98ad679d6eea",
@@ -286,7 +373,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:51:23.561346",
+      "fetched_at": "2026-12-20T23:17:28.333543",
       "extra": {
         "provider": "google_news",
         "query": "Christian family seminar lecture",
@@ -837,7 +924,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:51:23.561510",
+      "fetched_at": "2026-12-20T23:17:28.333699",
       "extra": {
         "provider": "google_news",
         "query": "Christian family seminar lecture",
@@ -873,35 +960,6 @@
         "publisher": "omnesmag.com"
       },
       "id": "cdb9d7894781443f"
-    },
-    {
-      "title": "01親子全港學生創作比賽2026頒獎禮圓滿結束 名師專家齊聚見證",
-      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPSkZ6V3BBMnFIZFdZM3psQVRXQ1VoVlRRSE1LWVNjVl9xeDlsOERhV1R3ZjFYU0hDUzcwSmoyalM5MVJuVC1uVzRpb0Ezamg5b0dTQm1BVEJBQ3VyZnhzM0FkeFFadExUTTY0bUNlUGZoMF9vVnhVNTNPazQwUVlKVEdWVU5tcUl1ZXhuR2ZDcExZSzVpdVloTUxLWXFhWW9GRE9NeXJRZHBGMjFPWHZPdXVIbWN4RjBYLWppMy1qZ2hZZ0p4R2cxYVNOQlItSTRzcV9EM09oRjdCV09nenMxbVhmT1gxb3JiRUk0NXJpUlRnQk1Na0Z6UG8za1JncG9LWW1fVU13d3Z3eHp6OEY2OTFGdGEwZ3pTeHJkX3lhYkVCZDhXcmxsVXBoTUdyQnVzRzBiaHZ0aHZjUlhJWkhaVzBuXzV6WkpKVURuS0R5M0pVWkx0RG56MTFnQWZReVVYOXBaZUtHeURMdTFWRk9qbk9Pd08tUkRhMUViTXpmM05uNVdEd0xLUG43ZGZhc0N3aHk0?oc=5",
-      "category": "lecture",
-      "source": "香港家庭與親子講座",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-20",
-      "summary": "01親子全港學生創作比賽2026頒獎禮圓滿結束 名師專家齊聚見證 香港01",
-      "summary_zh": "",
-      "title_zh": "",
-      "content": "",
-      "content_zh": "",
-      "image": "",
-      "author": "香港01",
-      "tags": [],
-      "language": "zh",
-      "country": "HK",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-03T04:18:41.624214",
-      "extra": {
-        "provider": "google_news",
-        "query": "香港 基督教 家庭 親子 講座",
-        "publisher": "香港01"
-      },
-      "id": "ff93c5a80c74048f"
     }
   ]
 }
